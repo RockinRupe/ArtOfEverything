@@ -2,13 +2,13 @@
 
 Website for **The Art of Everything** (formerly *Art of Artists*), a podcast where brothers Corbin and Carter Rupe dig into how artists, creators and big ideas got where they are. Music is where it started.
 
-**Live site:** https://rockinrupe.github.io/art-of-artists-podcast/
+**Live site:** https://rockinrupe.github.io/ArtOfEverything/
 
 The site is published with GitHub Pages from the `main` branch, so changes pushed to `main` go live automatically.
 
 ## Episodes
 
-The [Episodes page](https://rockinrupe.github.io/art-of-artists-podcast/episodes.html), the page for each episode, and the latest episodes on the home page are built from the podcast's RSS feed by [`scraper/episodes.py`](scraper/episodes.py). The same weekday GitHub Action that updates the news runs it, so a new episode shows up on the site within a weekday of being published. To add it sooner, open the **Actions** tab, pick **Update music news and episodes**, and click **Run workflow**.
+The [Episodes page](https://rockinrupe.github.io/ArtOfEverything/episodes.html), the page for each episode, and the latest episodes on the home page are built from the podcast's RSS feed by [`scraper/episodes.py`](scraper/episodes.py). The same weekday GitHub Action that updates the news runs it, so a new episode shows up on the site within a weekday of being published. To add it sooner, open the **Actions** tab, pick **Update music news and episodes**, and click **Run workflow**.
 
 Don't edit `episodes.html`, the files in `episodes/`, or the parts of `index.html` between the `<!-- episodes:... -->` markers by hand: the next update overwrites them. Episode titles and descriptions come from your podcast host, so change them there.
 
@@ -18,7 +18,7 @@ The menu, header and footer of the generated pages are copied from `index.html` 
 
 ## Artists
 
-The [Artists page](https://rockinrupe.github.io/art-of-artists-podcast/artists.html) and a page for each artist are built by the same weekday update.
+The [Artists page](https://rockinrupe.github.io/ArtOfEverything/artists.html) and a page for each artist are built by the same weekday update.
 
 - **To add or remove an artist,** edit [`scraper/show-artists.txt`](scraper/show-artists.txt). Instructions are at the top of the file.
 - **To add a few words about an artist,** put them on the line under the artist's name, starting with `>`.
@@ -27,7 +27,7 @@ The [Artists page](https://rockinrupe.github.io/art-of-artists-podcast/artists.h
 
 ## Music News
 
-The [Music News page](https://rockinrupe.github.io/art-of-artists-podcast/news.html) is updated automatically every weekday by a scraper that collects news about the artists we follow.
+The [Music News page](https://rockinrupe.github.io/ArtOfEverything/news.html) is updated automatically every weekday by a scraper that collects news about the artists we follow.
 
 - **To change which artists it follows,** edit [`scraper/artists.txt`](scraper/artists.txt).
 - **To learn how the scraper works,** see [`scraper/README.md`](scraper/README.md).

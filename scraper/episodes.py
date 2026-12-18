@@ -50,7 +50,7 @@ from artists import Artist, load_artists, match_episodes  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FEED_URL = "https://anchor.fm/s/b5fbd7e4/podcast/rss"
-SITE_URL = "https://rockinrupe.github.io/art-of-artists-podcast/"
+SITE_URL = "https://rockinrupe.github.io/ArtOfEverything/"
 SHOW_NAME = "The Art of Everything"
 SPOTIFY_URL = "https://open.spotify.com/show/3cyXQL4kBuqOkCgAFvwczI"
 APPLE_URL = "https://podcasts.apple.com/us/podcast/art-of-artists/id1646595706"
