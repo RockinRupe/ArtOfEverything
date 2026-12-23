@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Music news scraper for The Art of Everything.
+"""Music news scraper for The Art of Entertainment.
 
 Pulls RSS/Atom feeds from music publications (plus Google News searches for
 each watchlist artist), tags every story by category (deaths, new releases,

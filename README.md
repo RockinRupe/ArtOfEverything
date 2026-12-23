@@ -1,6 +1,6 @@
-# The Art of Everything Podcast
+# The Art of Entertainment Podcast
 
-Website for **The Art of Everything** (formerly *Art of Artists*), a podcast where brothers Corbin and Carter Rupe dig into how artists, creators and big ideas got where they are. Music is where it started.
+Website for **The Art of Entertainment** (formerly *Art of Artists*), a podcast where brothers Corbin and Carter Rupe dig into how artists, creators and big ideas got where they are. Music is where it started.
 
 **Live site:** https://rockinrupe.github.io/ArtOfEverything/
 

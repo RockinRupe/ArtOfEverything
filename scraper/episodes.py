@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Episode pages for The Art of Everything.
+"""Episode pages for The Art of Entertainment.
 
 Reads the podcast's RSS feed and writes:
 
@@ -51,7 +51,7 @@ from artists import Artist, load_artists, match_episodes  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 FEED_URL = "https://anchor.fm/s/b5fbd7e4/podcast/rss"
 SITE_URL = "https://rockinrupe.github.io/ArtOfEverything/"
-SHOW_NAME = "The Art of Everything"
+SHOW_NAME = "The Art of Entertainment"
 SPOTIFY_URL = "https://open.spotify.com/show/3cyXQL4kBuqOkCgAFvwczI"
 APPLE_URL = "https://podcasts.apple.com/us/podcast/art-of-artists/id1646595706"
 USER_AGENT = "Mozilla/5.0 (compatible; ArtOfEverythingSiteBuilder/1.0)"
@@ -557,7 +557,7 @@ def episodes_page(episodes: list[Episode], top: str, bottom: str) -> str:
     </section>''')
 
     total = f"{len(episodes)} episode{'s' if len(episodes) != 1 else ''}"
-    desc = "Every episode of The Art of Everything, newest first."
+    desc = "Every episode of The Art of Entertainment, newest first."
     jsonld = {
         "@context": "https://schema.org",
         "@type": "PodcastSeries",
@@ -712,7 +712,7 @@ def artist_card(artist: Artist, prefix: str) -> str:
 def artists_page(artists: list[Artist], top: str, bottom: str, image: str) -> str:
     on_show = sum(1 for a in artists if a.about or a.mentioned)
     followed = sum(1 for a in artists if a.followed)
-    desc = "Every artist we've covered on The Art of Everything, plus the ones we follow in the news."
+    desc = "Every artist we've covered on The Art of Entertainment, plus the ones we follow in the news."
     cards = "\n".join(artist_card(a, "") for a in artists)
     return head("Artists", desc, "artists.html", "", image) + shell_for(top, "", "artists.html") + f'''
 
@@ -740,7 +740,7 @@ def artists_page(artists: list[Artist], top: str, bottom: str, image: str) -> st
 
 def artist_page(artist: Artist, top: str, bottom: str, show_image: str) -> str:
     p = "../"
-    desc = artist.blurb or f"{artist.name} on The Art of Everything: {artist_meta(artist)}."
+    desc = artist.blurb or f"{artist.name} on The Art of Entertainment: {artist_meta(artist)}."
     image = artist.about[0].image if artist.about else show_image
 
     def tracks(title: str, eps: list[Episode], label_id: str) -> str:

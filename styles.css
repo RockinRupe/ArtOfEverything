@@ -1,5 +1,5 @@
 /* ==========================================================================
-   The Art of Everything — "Liner Notes" design
+   The Art of Entertainment — "Liner Notes" design
    The site is styled like a record sleeve: big condensed titles, a tracklist
    for episodes, seasons as Side A / Side B, square edges and thin rules.
 
@@ -134,11 +134,16 @@ p { margin: 0; }
   font-family: var(--display);
   font-weight: 800;
   font-variation-settings: "wdth" 125;
-  font-size: clamp(0.7rem, 3.2vw, 0.95rem);
+  font-size: clamp(0.56rem, 2.8vw, 0.95rem);
   letter-spacing: 0.04em;
   text-transform: uppercase;
   white-space: nowrap;
   min-width: 0;
+}
+
+/* Just above the phone layout, the wordmark and the menu share a tight row. */
+@media (min-width: 720px) and (max-width: 859.98px) {
+  .brand { font-size: 0.74rem; }
 }
 
 .nav-links {

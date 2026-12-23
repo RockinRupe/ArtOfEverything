@@ -1,4 +1,4 @@
-/* The Art of Everything — site script.
+/* The Art of Entertainment — site script.
 
    Runs once per visit:
    - the mini-player at the bottom of the screen, which plays episodes from
@@ -214,7 +214,7 @@ function loadEpisode(ep, { autoplay }) {
   if ("mediaSession" in navigator && "MediaMetadata" in window) {
     navigator.mediaSession.metadata = new MediaMetadata({
       title: ep.title,
-      artist: "The Art of Everything",
+      artist: "The Art of Entertainment",
       artwork: ep.image ? [{ src: ep.image, sizes: "512x512" }] : [],
     });
   }
