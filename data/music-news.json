@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:51:15.305258+00:00",
+  "generated_at": "2026-12-25T18:46:09.204017+00:00",
   "days": 7,
   "watchlist": [
     "Post Malone",
@@ -31,19 +31,111 @@
     ]
   },
   "counts": {
-    "other": 193,
-    "legal_drama": 5,
+    "other": 183,
+    "death": 1,
     "tour": 4,
-    "new_release": 5,
-    "awards_charts": 2
+    "legal_drama": 5,
+    "awards_charts": 5,
+    "new_release": 3
   },
   "stories": [
     {
-      "title": "Freddie Mercury Soundalike Starts The Piano Intro To Queen’s Love Of My Life In Chile, And The Second He Opens His Mouth 10,000 Fans Sing Along In Unison",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPUE52RGtyLUJyZWVQY0VkVUV0MDhvay1CdVhqVjE1T1VCc3ZBOE50Qk1fRGFWWks0dWF4OVRQRnNzY09oVUJESnFScnRic1BtZ0E3OTR5SDRjZmZlZUNSdWJJTmRIM3pTalJZZG41aDJKVHlhZXpRVzdtNHVYXzBpLVlZZS01VjlaRHZ2bGQ3dnQ2WE5zR0I3cmt5RWU1ZFUyT0ExbGVxR3FDTEdIUDlXR2NibUdINjR2d1VoMmVDdkJza3cyM3FEekdYelBWVVBvbWNlZDA0em9OblJJVVZWcVhUTnhpMDZFaEphbWJNcExIZjVwWHJZeWIwb1YtbXNVdG5TMGtlSmFPbTBLV1U0bklIQ3VKS3VhNVRyZVlEU01DdjRrLW9nVnFoQkdEYXRCZEZUcXoxVXcySWxrWGk5Tw?oc=5",
+      "title": "Queen's Roger Taylor Shares His Early Memories Of Freddie Mercury",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzgwYU5XLW5fRmlRRzJKcHFmR2Rmb2lQQlk3Rlk0N1U2ckg2QzN0Z25PYTJNcTQ3dWdfTkRFa0xJdEpja1E1WmFVSG03Qkp1QVloa2plRXRMQUxDdXR3bHFIOGw2cDJNWTRWbnF0WmhvM1hmcjZqS3FPOU5vU3FaNFg0eVNNb0k5NDBPOXBn?oc=5",
+      "source": "Nova.ie",
+      "published": "2026-12-25T15:13:37+00:00",
+      "summary": "Queen's Roger Taylor Shares His Early Memories Of Freddie Mercury Nova.ie",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Travis Kelce’s Christmas Outfit Doubled as a NSFW Tribute to Taylor Swift",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcFhLTkFVc3Bod3hWTU1TWFVCOFNqMmV3c3BqVEVpRGVrdmtGZkxJam9RMTV3SWxmelAySjdDNDBuejl6MDY4RS1ISDh4ZWFSNF9VOENtUDZZVjBFT1RSRkc3QU1ab0hJam0yUmU2SVZaTzh5U3dsNzJBXzNuMHZ5Ym9SVWg2ODR4dzFRdlA0UGdDR1JqQ3c?oc=5",
+      "source": "InStyle",
+      "published": "2026-12-25T14:25:00+00:00",
+      "summary": "Travis Kelce’s Christmas Outfit Doubled as a NSFW Tribute to Taylor Swift InStyle",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Inside Freddie Mercury’s wardrobe: The stories behind 8 iconic costumes",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4bkNBMXNjVkdCd2E5Y2JRNUhxTmVieXgyYndocm5PMTY2N2s0WTZJREJFaGJiYmJ2TG01c3lYQnJ3M052ZnNieUJ0UWZXM2FrYjlGdWxfY3lOU0ozRnRz?oc=5",
+      "source": "Vogue Adria",
+      "published": "2026-12-25T13:21:04+00:00",
+      "summary": "Inside Freddie Mercury’s wardrobe: The stories behind 8 iconic costumes Vogue Adria",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Post Malone Stoney 10th Pop-Ups Hit Three Cities",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdUZMNHMyWFpLdGRCcUZkS1B3U2ZDakhyV1dRYlZmeGpMdkotWTd2VC1La0ZXM1BESEdzclpKQUg1Y29NSnp1R1RrQ3g5MzZDb2N0Z3pDWDVTV09aTS1PWEhRenZxOUxTUFdhUXlfbllPVVBDRnNhSl8zd2dkclRCaHZ2ZVk4NGJzeEM4RWZFZktqSWFqZXYw?oc=5",
+      "source": "The Hype Magazine",
+      "published": "2026-12-25T08:46:28+00:00",
+      "summary": "Post Malone Stoney 10th Pop-Ups Hit Three Cities The Hype Magazine",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Meet the fancy dress loving cat - who makes the purrfect Freddie Mercury",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNblFVVWNuY0lqTHZvT0hYcDlJeTZ6ZEdTM05JdlhmdklWd2s1WExIZDF4a25lN3ZFWXpsSW5MR3dCazNNV1ZTTXQ3TlBqTjNTREVqTVh1akhlMzJfZTR6REdZbTJIYmtBWGRGbER5Q1pSVEszanF3YW9pRXI3Vjk0M3RB?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-25T08:03:14+00:00",
+      "summary": "Meet the fancy dress loving cat - who makes the purrfect Freddie Mercury Yahoo",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Breaking Benjamin Revisited Welcome To Rockville With 'Something Wicked' Lyric Video (2026 In Review)",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQkhrVkptNGZCUnpFQVdBaGR5MW9VWXByVUYybDA3V0drNWhrWHdyRnJnYWxNTENtdzlZY3dVZ2M4cE9kZEUwWmpYdmVhSUxiaFNQODdacFlkRUlxQjAwRkpLcXVTck5MV0p3czctcnhrUVJXRXhLdG8xT0NvMU9QRFBXUE9tM0ppcU15WTR3VWVLOTlGb1JfNG9BNmg2dmVLSUlJbFQ4Nl94cGJKakZFaWtlSWF5bW5Qam5DZHB2RklYRDJYU1BNOE5tVzNpWFZ1ZG5nNjVOLVJUUQ?oc=5",
+      "source": "antiMusic",
+      "published": "2026-12-25T03:40:06+00:00",
+      "summary": "Breaking Benjamin Revisited Welcome To Rockville With 'Something Wicked' Lyric Video (2026 In Review) antiMusic",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
+      "title": "Robert Bell, the Blue Nile Bassist and Co-Founder, Dead at 74",
+      "link": "https://www.rollingstone.com/music/music-news/robert-bell-the-blue-nile-bassist-co-founder-dead-obit-1235683433/",
+      "source": "Rolling Stone",
+      "published": "2026-12-24T20:11:08+00:00",
+      "summary": "Enigmatic Scottish art-pop outfit released just four albums over 40 years, but gained cult following that included fans like Annie Lennox, Peter Gabriel, and Taylor Swift",
+      "categories": [
+        "death"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Forget the Christmas Carols, This 1975 Christmas Eve Performance by Freddie Mercury and Queen Is the Gift That Keeps on Giving",
+      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQOXhQZjEwTjZqNm1ENW96UlJKeXBPbUNfRkRHQnVzZTdMSEZRQmdTLVpoZG5nR0dCNHBEY3ZydmV0N1luTmNpQ0NvaXFSUXhCdS1ObDJPdU9iZjhIMFpkWThIOHZCWkxYVFBkMUNzQmIxdkJVN0Rpd1c2eDFPSmtDSllxV2tnUEZzbDV6NGhxaTI1REN3dnpfeEVQckc3QWN5Z05HUWM4ZmY5bTFIYmViRWphNFVfeEtKRUFJYTRBbmRsYjZmd3pzSmp1SkFPOE9TTjJTVmxYcms4eGFXRDc3dUs4bGNXUmt3dmJqeVZaN0U0cnd0V0RDWnhLU1JFR3NfLUhFcG4yQk51ZjlGVjdmLXdTUmE0NW0xdEE1TjZ3?oc=5",
       "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-24T17:12:34+00:00",
-      "summary": "Freddie Mercury Soundalike Starts The Piano Intro To Queen’s Love Of My Life In Chile, And The Second He Opens His Mouth 10,000 Fans Sing Along In Unison NewsBreak: Local News & Alerts",
+      "published": "2026-12-24T19:05:42+00:00",
+      "summary": "Forget the Christmas Carols, This 1975 Christmas Eve Performance by Freddie Mercury and Queen Is the Gift That Keeps on Giving NewsBreak: Local News & Alerts",
       "categories": [
         "other"
       ],
@@ -53,10 +145,49 @@
     },
     {
       "title": "Taylor Swift surprises Chiefs stadium workers with $100 bills after game",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd28wOFM5NVRqUjVNLW9mZEk2cXN4b1NXcUlSVm9FWThiQUdCY3lYcERxWHhSTGNsOUwtTG9PRFpEMnJhem5obm5yQzJ5bUxyQTUyenNOUklxR1ZYWVk3M0F1VDlwMWJTNDYzYWVjSW1MZDU4RlhvcFo4SkYtR2doZVhOR200TWplZDMzbloyVEtPVnBJck1QTVhIb1I3NHZHa0kwVC14cHRGbXNseDF1V2ZnQ2NKMkJTcW9EeUtJR2x6SzZQQk01Wkl2dGRiQdIB1gFBVV95cUxPNTdBYnN3SVJDZVpkaTZKYy1CX0U0aGl1ZHZiT2luZG9GUjhaWDkyWVRnbndWUjJYRXViRk1RNG1vZFE3N1FtYTViTUlqaE1HRWVuRUV0Qk1nbk54Sl9xTWRrMWJVMVdDV0VVYUpheTBnRkU3VzM0ajduajlSR1dfY3VpN3VWNWhxYXFMR0FvbHg4TGw3NVR5SFpPYXhpZzI4dnc3eXJXODdlcHF3Z2x3WHNBeFZEd1hKYXVPV1ZuMW9FcXctT2lRNWhvVUFOT1RielRUMFVn?oc=5",
-      "source": "NBC 6 South Florida",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWXNQMTIxXzBkTXhJZW9ERHVkZExrMDY1ZlhwU3hvRWpTc1J4MXgtemhHcTI3WE5Wb2NMSFFDc3lPV2NQRHFhZHgzbmRUQWVfUW1uY2FoeFVSbUplQnlTOS1GNHptdjd2M0hBbjgxdnBSWnZvYVVXUXEwQ1RvYjJXS2FjNnVZOWlkRVNrZllsbnk1M0VKVDlmV0tOaThKWkxLTlJrczhVOElYNVA4NTd1b1BrcVZNWkU0aWFhTlZJY21CeXBvd2ZuNWNaNldtNkFkV1RqaNIB3AFBVV95cUxPeDlCeEhNay1vNlhFRURGT2djdU5rSlRVcUIxc2NpSE9TazhaTmg0UnZjQUxfem1RSkQ3T2VWVlRuM0VCa0dpa0xFajRNMTFfYkdMSVdITHMxZm5jQkh2STZub09HWWx1QTR3TFZoc1AyQVlpbk01RUV5dnNGRGwyeWtzT0NTOVVjSU55ZVJyOHQ1dmQwd0NyUk9PZlFDNHZSU3A0U2pZQUozaVNBRWNhLXhjOGdWZnpkUzZqRFZSMzBMT0pPTkZiUkpWZ1E3T0lNd1NaWGs0X0s2MEdS?oc=5",
+      "source": "NBC Los Angeles",
       "published": "2026-12-24T17:07:30+00:00",
-      "summary": "Taylor Swift surprises Chiefs stadium workers with $100 bills after game NBC 6 South Florida",
+      "summary": "Taylor Swift surprises Chiefs stadium workers with $100 bills after game NBC Los Angeles",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift gifts Arrowhead Stadium staff $100 bills after Chiefs loss",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRE1Tb0pHVnhQTlZ4SnZwVG9QN3BTSEh0S29yNXJkZ0VrY0dWQnc2T0YwT2Y2QkZuSmxHWlJYZ3ctbEV2bUFnNHZSQjEtRFIyak5qS3lFeGQ1Q0hxWlFLUUQ3RjRxYU9FOEktVjRCUXpudDcxalYzTFYtVUJvLTFKUmdWMEJlZUZKS2VuQ3Jaal9mcVR5ZVZjc05XQ1BaSG8?oc=5",
+      "source": "HELLO!",
+      "published": "2026-12-24T17:05:47+00:00",
+      "summary": "Taylor Swift gifts Arrowhead Stadium staff $100 bills after Chiefs loss HELLO!",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Freddie Mercury Soundalike Starts The Piano Intro To Queen’s Love Of My Life In Chile, And The Second He Opens His Mouth 10,000 Fans Sing Along In Unison",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPUE52RGtyLUJyZWVQY0VkVUV0MDhvay1CdVhqVjE1T1VCc3ZBOE50Qk1fRGFWWks0dWF4OVRQRnNzY09oVUJESnFScnRic1BtZ0E3OTR5SDRjZmZlZUNSdWJJTmRIM3pTalJZZG41aDJKVHlhZXpRVzdtNHVYXzBpLVlZZS01VjlaRHZ2bGQ3dnQ2WE5zR0I3cmt5RWU1ZFUyT0ExbGVxR3FDTEdIUDlXR2NibUdINjR2d1VoMmVDdkJza3cyM3FEekdYelBWVVBvbWNlZDA0em9OblJJVVZWcVhUTnhpMDZFaEphbWJNcExIZjVwWHJZeWIwb1YtbXNVdG5TMGtlSmFPbTBLV1U0bklIQ3VKS3VhNVRyZVlEU01DdjRrLW9nVnFoQkdEYXRCZEZUcXoxVXcySWxrWGk5Tw?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-24T16:50:16+00:00",
+      "summary": "Freddie Mercury Soundalike Starts The Piano Intro To Queen’s Love Of My Life In Chile, And The Second He Opens His Mouth 10,000 Fans Sing Along In Unison NewsBreak: Local News & Alerts",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Taylor Swift Surprises Arrowhead Stadium Workers With Christmas Cash Gifts",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeTRzTmJETHhfOWpiMHBSSVB4M3NDU0JHUUItTlpjbGtEeDYtSUNkcGh1aGdoUjN6MmlXLW1sa0NuYVh4anlyRUxfOEhGVFRBR2ppU0VkNFBGeGJLZ1YwYVZ6RkVaank1RGZWbHJObW9WODhvT3dpU24yTGl4bDljV3BJcXRXSDJSUHN3ZHRDVG1MZVFyX1RpUXprQUY4VEZyb01IV09rQ2ZXd00?oc=5",
+      "source": "95.7 BEN FM",
+      "published": "2026-12-24T16:36:26+00:00",
+      "summary": "Taylor Swift Surprises Arrowhead Stadium Workers With Christmas Cash Gifts 95.7 BEN FM",
       "categories": [
         "other"
       ],
@@ -104,6 +235,19 @@
       ]
     },
     {
+      "title": "Breaking Benjamin Announces 2027 Tour With Starset, P.O.D. and Filter",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWTRFYXJMU1ZzeFFTR0xxaEVOajdMUUdaeU1oQ2FQZnd2anBoRE05SWlMMlRncU0yUXl5S0VGeEtkdTR4cUZZZi03cEk3cTM4WVdyODZjNHZ2RTlXMTNUN0NUaWMwd3BwZkd1dTY1SFUyRm56cXBRTmxraw?oc=5",
+      "source": "TicketNews",
+      "published": "2026-12-24T04:23:14+00:00",
+      "summary": "Breaking Benjamin Announces 2027 Tour With Starset, P.O.D. and Filter TicketNews",
+      "categories": [
+        "tour"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
       "title": "Drake Faces Judicial Pushback In Appeal Over Kendrick Lamar’s ‘Not Like Us’",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVlpyaUVfcERXRTVmWmVXUnN2c2dmdlNoNFJNV0k1V0tHVXhkZkFEOUpJY2hRbW5vZjV4UTlQUjlWZ1RocGJxNjRkX1I2bjBTMlpycFhhZjhPRXUzMmhmU0FRMnFOWkhJODl1dmotbkV4TkZZN1RFeDUwZXRyS0tzM1ZNMHlWbTNxUnpnT1dTczRNTkpfQUp1eUdfOA?oc=5",
       "source": "LEADERSHIP Newspapers",
@@ -114,19 +258,6 @@
       ],
       "artists": [
         "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Post Malone (Musician)",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Haml2TjlYcG84Ym5aZXRZdkhwdUR0b1MyUGYxb3FldnZqVU9jZFBjb3dRd3J4dDFlWjJnaFZ5cVloSmVrNVZxSTJaLUJ0ZGJVQlYtQWZ3?oc=5",
-      "source": "Rolling Stone",
-      "published": "2026-12-24T03:16:15+00:00",
-      "summary": "Post Malone (Musician) Rolling Stone",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
       ]
     },
     {
@@ -156,6 +287,19 @@
       ]
     },
     {
+      "title": "Adam Lambert on What Queen Wanted From Him When Singing Freddie Mercury: 'They Didn't Want an Impersonator'",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSW5yYlZRME9GRlYwLVpxMlpuby1qLXE5SWN0LTZOV1hlNFBCUm1MSzZMLWlvLUFRMmhHYlQtSllERXptOGwxR3dPSzdMY3ZhMGU1aFo2NUhvQmVMTHdQX2pfcFlweFB4UllVMFR1TUNHT2FyQ1BhMS1NRmJuZzYtbHFYTUxhSlBsaGlCem5tU3dzN1FhTmJCQnhKRkNIcWhyVGFUaFNWYlBVOFAxN1pOUjhvYVFLTWVmOFhpV2xhWGNmdlVKb09EU0Y5dmNZVmdEU3kxNUtJdmswb2ctbjJlZEp0THFwcG4zbjZ0YTBpYWg?oc=5",
+      "source": "Ultimate Guitar",
+      "published": "2026-12-23T23:46:46+00:00",
+      "summary": "Adam Lambert on What Queen Wanted From Him When Singing Freddie Mercury: 'They Didn't Want an Impersonator' Ultimate Guitar",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
       "title": "Taylor Swift handed out $100 bills to Arrowhead Stadium workers after Chiefs loss to Patriots",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORFhXQVQwQUljU3ZjUlFkb291eUNNSFBQTW1YT2l4VFJZQ3RFYXhEUjdzQ3l1MHhXMG9BQnJPRkN2ZG5sek5TekhNWXRzZkRlbTBSSE8yMDRXWUhSN2ZuVzhzTC1SYU1HVmgydExpYW83VFg0b2l2aFQzaEs1TzEtaXZvTFdKaF9IUE95dW0xYjhueVRHb3E5UlAzOE55TlJ0bkswLUJ4OE1pQ0dvRGdIRDVROGdhZw?oc=5",
       "source": "Fox News",
@@ -166,6 +310,19 @@
       ],
       "artists": [
         "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Kendrick Lamar and pgLang Exit the South Park Creators’ Film at Paramount",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdmNVM2FXSUtOZjF4ajZraWZSckg2OEtSbWhyZFhia0ZGSF9aOTlDT09xWWx0U09zcElOTEtwTTFNbnVIVExQN0tNcHZReEZRVVBvaEFPMWZaeWkzNjNEMi1MT2lqRFM1Y1M4bldUeHNOQXJ1MnRzQUVTdHhZNTFLNlVjN0pnbE1rMVIyOVR1WmhIcHNQMHk2MjJMN1BqNXB4Nlc2Q2lwR1dfSk5hN3MyNlBfckZHbTA?oc=5",
+      "source": "The Hype Magazine",
+      "published": "2026-12-23T22:55:29+00:00",
+      "summary": "Kendrick Lamar and pgLang Exit the South Park Creators’ Film at Paramount The Hype Magazine",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
       ]
     },
     {
@@ -182,19 +339,6 @@
       ]
     },
     {
-      "title": "Kendrick Lamar's pgLang Walks Away From 'South Park' Duo's Untitled Comedy",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGJLNHh0dnBsOElqMVNSUFc2TEJIVjk2V1EyNVRfM1g4V0JPOXhjZDF1bWIzZ3BseVBsNlhuVExDYm5vdUVfUlQ5V1BEYUxFeXpvZUI0Y1BadTRrbThBV25HeVJzZTBYTXlWUWMwdWJfT1AzRDJ4c1FvM3NIME10VVE0WjI0bklrX2xwTkxrTi1VQ0xGeHlRZG8ybE9nQmdpcGc?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-23T22:15:19+00:00",
-      "summary": "Kendrick Lamar's pgLang Walks Away From 'South Park' Duo's Untitled Comedy Yahoo",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
       "title": "Chiefs workers reportedly receive holiday bonus from Taylor Swift",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05OV8ta2NULWFIZUo4UFR5OHpiME1qbFlWZy16LW5IYTE2MGJPZ3Z0R0Nka1FQYXVsRTJuUXJocE5qVU1LbDFDRXJrNjJzOXNIWDB2eG00OVI5WExiQ0gwMmlHUkZFdlVKNjZfbW42a0cwR0VnZjJSRU1jc3F4QWc?oc=5",
       "source": "ESPN",
@@ -205,19 +349,6 @@
       ],
       "artists": [
         "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Kendrick Lamar and pgLang Exit the South Park Creators’ Film at Paramount",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdmNVM2FXSUtOZjF4ajZraWZSckg2OEtSbWhyZFhia0ZGSF9aOTlDT09xWWx0U09zcElOTEtwTTFNbnVIVExQN0tNcHZReEZRVVBvaEFPMWZaeWkzNjNEMi1MT2lqRFM1Y1M4bldUeHNOQXJ1MnRzQUVTdHhZNTFLNlVjN0pnbE1rMVIyOVR1WmhIcHNQMHk2MjJMN1BqNXB4Nlc2Q2lwR1dfSk5hN3MyNlBfckZHbTA?oc=5",
-      "source": "The Hype Magazine",
-      "published": "2026-12-23T21:32:58+00:00",
-      "summary": "Kendrick Lamar and pgLang Exit the South Park Creators’ Film at Paramount The Hype Magazine",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
       ]
     },
     {
@@ -299,6 +430,19 @@
       ]
     },
     {
+      "title": "Caitlin Clark’s New Taylor Swift-themed Nikes Are Coming Out Soon — Here’s the Best Look Yet",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN1JhOFI0WU05bUgzb3BnY2NFbjg5SjJMeS1iSVNVYVItakZqUm92UURHRHNfN0x1RHRPeHpRLUZpUGFpRWRMRDdLaF8zVk9FOFpjb0VzSUcyU3BpUDRxaGVGa3p6Z1ViQ3VYSGJuYklkTW0xVXY5UDFKeHJ4M0RQVWRoSlVmdzNmZDR5N19DVnBiWkkxUXR4bGFXa0c3cFRKZmVsdXhPd0xleHlrLXY2WnFjdWhsRzJQYzNRX2p3?oc=5",
+      "source": "WWD",
+      "published": "2026-12-23T18:20:30+00:00",
+      "summary": "Caitlin Clark’s New Taylor Swift-themed Nikes Are Coming Out Soon — Here’s the Best Look Yet WWD",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Ozzy Osbourne thought Post Malone was a 'postman' before unlikely collaboration",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0RPUEtzSWY3Ujl0M1VwbEZXWnoxcEpIbmlDZ0N4Y2Z6MURrM1owTnhNcDZrclQ5RERxT2Jhb0JlTm9wTGZRbUJMYWZPbFd4SEdQbHhoWFozZzNZZ0o3bEQ3VXYzM1VqTGhMbnd2bW9EVkt1NUFVZ0NObXlSaGgxTw?oc=5",
       "source": "Yahoo Lifestyle Canada",
@@ -309,6 +453,32 @@
       ],
       "artists": [
         "Post Malone"
+      ]
+    },
+    {
+      "title": "Taylor Swift’s ‘Toy Story 5’ Song Wins Phoenix Film Critics Award",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYUcwR0ZkakR0ZGhYbHYtcHNoRjFoWHhjM1dOY3pXcWhidjMwMEhLR2dRR3d1V3FXQ2tlN3g4SVdzd0JsS1Z3YkZlRW5NdDdrdmV0NHJyT0prUmpRdEFBUC1TdVJPek9ucXk5S1Y2U2RPZnpZaVpDQXhLeHZhaWY2YTE4enJ4RUJnTlBQSDZSLUJpOTNBU2NCR1MwMzJJX29pckdGX2Vn?oc=5",
+      "source": "Backstage Country",
+      "published": "2026-12-23T17:43:41+00:00",
+      "summary": "Taylor Swift’s ‘Toy Story 5’ Song Wins Phoenix Film Critics Award Backstage Country",
+      "categories": [
+        "awards_charts"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Releases Official Christmas ‘Wintry Mix’ Playlist",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOXoxS3RNM1U3aTdtRWJCTndqM01lcEFvX3ZERWt2dDBHaG1RYzRjcHZXOTRrUWhDUjJDUzR5Nk9hamo0OHN1SkxLT0duTV95LWQzR1p0X1Q2SHd4Ry1oMEdPMFBldzA5M2duWkZZOWVrYlZEZHRiamJaV1ZlTy1SM3VrREMzX05zUEFLaFhqMlJyM0NqdFBLR2lwcTZmMHc?oc=5",
+      "source": "Holler Country",
+      "published": "2026-12-23T17:18:00+00:00",
+      "summary": "Taylor Swift Releases Official Christmas ‘Wintry Mix’ Playlist Holler Country",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
       ]
     },
     {
@@ -374,19 +544,6 @@
       ],
       "artists": [
         "Queen"
-      ]
-    },
-    {
-      "title": "Imani Imani records “slideee” in behind-the-scenes studio footage shared by pgLang fans. : Kendrick Lamar",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jbi1XQlVOWjR1SFZLZmw1OUVQSTJTU2JyT3VXRThCYUI2T2FBbkE0SlV3VjJhOHB5Rk9CczloNkNTQTZ0a3dNQkc0RktqYzRaTlR0djZMdmFlV2V4cjBZa0NxVmExNkFSX0prYWg0eFZHOURNZGI0VQ?oc=5",
-      "source": "Complex",
-      "published": "2026-12-23T14:10:02+00:00",
-      "summary": "Imani Imani records “slideee” in behind-the-scenes studio footage shared by pgLang fans. : Kendrick Lamar Complex",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
       ]
     },
     {
@@ -468,6 +625,32 @@
       ]
     },
     {
+      "title": "Taylor Swift Makes Sports Illustrated Cover, but There’s a Catch",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX2pES0tPSjd0MDlwWXNwLWdfUlVocUEtM3h1dm9RZVdHaGFtc0N5YS1jZ2pWMW56OHVBOEtxSjJVOWUzX013OEtlYXRURUpWakVoWmo2T1Q3Uy1SU1BYTmxrWnE5NC1haGVDeFg2Z1VpU1pBWkFaeVRXcFR2ZlNBWTgxZjNmZGpGX0NBVG1HN2Jzcnd5?oc=5",
+      "source": "Yahoo Sports",
+      "published": "2026-12-23T10:06:07+00:00",
+      "summary": "Taylor Swift Makes Sports Illustrated Cover, but There’s a Catch Yahoo Sports",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "The strange intimacy of celebrity estate sales, from Diane Keaton’s nail clippers to Freddie Mercury’s mustache comb",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMmNEbWdyNzh6RWZZMFBkbVVmRUQ4cnZIeG8ySmhoSTNuRkVJLXRHM25qQTRWMklEMTJrc2NFTHVCaDk0NFMyOThEanZ0RUZUYnpaZUdMT01OUU5uaDJRdUctYzhZMWZoMFJiUGdqNE9MR3dTX0JkUk43M0ZydlpUVVhMQQ?oc=5",
+      "source": "CNN",
+      "published": "2026-12-23T09:25:05+00:00",
+      "summary": "The strange intimacy of celebrity estate sales, from Diane Keaton’s nail clippers to Freddie Mercury’s mustache comb CNN",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
       "title": "The great, the fine, the Post Malone. Indianapolis 2026 concert highs and lows",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNakQ0Z2ticlpXZkFMMHVWQkpRZzU2NU0wa1cyZi1vc2RHZm9uaUlEOFNVVDZ2Mm1HSlhhNk95R1BIb1ZRYlJrWXFXdWM0V3cwYzA1VzdmQmJRdXpyOU1PczREeUc5X3Z5TF9MY29rZGVGeWRTdXJjR0g0eDh4M2dNdE5xQWlxYS02NnQ4SHhrenV6a0RLdFFMTEZ6MmFiZWVxWGktUzNPdmJrZUQ4QTZfcEpOZERXUEpzMVhsOUFjRl9pVExGS2s0YWhzYjE?oc=5",
       "source": "IndyStar",
@@ -478,19 +661,6 @@
       ],
       "artists": [
         "Post Malone"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announces 2027 Tour With Starset, P.O.D. and Filter",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWTRFYXJMU1ZzeFFTR0xxaEVOajdMUUdaeU1oQ2FQZnd2anBoRE05SWlMMlRncU0yUXl5S0VGeEtkdTR4cUZZZi03cEk3cTM4WVdyODZjNHZ2RTlXMTNUN0NUaWMwd3BwZkd1dTY1SFUyRm56cXBRTmxraw?oc=5",
-      "source": "TicketNews",
-      "published": "2026-12-23T04:35:51+00:00",
-      "summary": "Breaking Benjamin Announces 2027 Tour With Starset, P.O.D. and Filter TicketNews",
-      "categories": [
-        "tour"
-      ],
-      "artists": [
-        "Breaking Benjamin"
       ]
     },
     {
@@ -559,6 +729,19 @@
       ]
     },
     {
+      "title": "Travis Kelce, Kansas City Chiefs Suffer First Loss With Taylor Swift in Attendance",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORll2R3FVWjFRN3BURjJEVG40a25ubWpLdmNrTW9aNUxkTGUwMGc4RVBVckZmb2ZuZmsybmtTNG9YdGJiRy1BQUM2MjJ5NmFqd3RRU21FN1Z4cVVmSFdOUlFIVHFVRUtoSFZtWENSNjBYblVxVXlwTG9JMXdlY1VGM015YkhfS25lc2g5bQ?oc=5",
+      "source": "Yahoo Sports",
+      "published": "2026-12-23T01:05:53+00:00",
+      "summary": "Travis Kelce, Kansas City Chiefs Suffer First Loss With Taylor Swift in Attendance Yahoo Sports",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Kendrick Lamar’s Life Story Is Being Turned Into A Children’s Book",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaFhXX1FzcURmMDRLeFlMUXZyd2xtSHRINTBMM3ZjVVJqMUJyQnhrY1gwZUR2ZmF3ZHhBVjFkT1dWakkySzQ5d3FKY3U0dUJGYXJxZGlRRDJBZDk1OWpFWnVEdzNMUmcwUjZ5R05sUEc2TTJqYTdIREwxT2p1QWpDbmgxZUtmWi1sX2RjdVY4eDhsYkdtN2g0bnRSdG5uQy05YXc?oc=5",
       "source": "That Grape Juice",
@@ -585,19 +768,6 @@
       ]
     },
     {
-      "title": "Post Malone – Maintain",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vMzdOYUI5ckl0emQzMjAyY2RlakUzOHk2V3VaMS1SbG13MG54TVFLOU9BQVZNNU9jQjFRUGZYdU1TUzBBa3I2VHhfSzVZY1ZULS1pVEZNNEdvamhwVmVHelQzdFlVczFE?oc=5",
-      "source": "TrendyHipHop",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "Post Malone – Maintain TrendyHipHop",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
       "title": "Jhené Aiko – So Good (feat. Kendrick Lamar)",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT2JyXy1vSUVJVC1lUERYWHJ3dG1TWDQ3dHBKTlVyZDRzeDRmVHE3cmNtb283VkF5TTVtNGRkNDhNbE94T1FxMjhJMmdtTXpvWFhmdmpYOHo5MnAtYXdOOGFCX2p5X3BKWE5jUkI3ZnItckZEbjZYM01odkVQcUs1Qg?oc=5",
       "source": "TrendyHipHop",
@@ -616,6 +786,19 @@
       "source": "Entertainment Weekly",
       "published": "2026-12-22T23:52:40+00:00",
       "summary": "Taylor Swift’s choreographer awkwardly addresses pregnancy rumors: ‘I can’t really speak to it’ Entertainment Weekly",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Makes Unexpected Appearance on Magazine Cover",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUXBMRV9zS3RnME5DdzdqVGdQUENXOHdxRUJxR05MS19lTFRITEVnTFg2NEJET1pzVi1obzllRVFBS1oxclN4YXRlbVF4SXlxck5nMklQYlYzZWJ5SDE3dVQ1OHROUnFXaE81Y2pVZnZGQnU3X1JvYXRhMXU4VHFPRW5qZXFEWHAzaHVqVmFHV2JYUmNzMEI2dG1fLXVnWW5ZYXk0eG9zNThrX0I2eDFF?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-22T23:02:43+00:00",
+      "summary": "Taylor Swift Makes Unexpected Appearance on Magazine Cover Yahoo",
       "categories": [
         "other"
       ],
@@ -650,13 +833,26 @@
       ]
     },
     {
-      "title": "Taylor Swift’s Reaction To Travis Kelce’s Costly Misfire in Chiefs’ Loss To Patriots Sets Social Media Ablaze",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWk40QWo3TjRiYjZ6dEFzSjd1NnVmSUxlUEtMQUJOVHNoYmVtSjFjcWxTQ1c4VnlVdF9iZWdVdnk4OGJYT3JKSzVjMWRjajNLdmNsSzVrek40dElBYlVDR1U5Nm1oelVoLXNFX29yeFRZYWJpZkYzN2FNWjlFN3JENndVeGl5R1VEVGxYTkdGcHZGTjhsUGhHTVpyMzhkNUdDNGhzR1cyT2NrcUNVaF9PTFZTQk9mYV9kM05zM1I5bw?oc=5",
-      "source": "ClutchPoints",
-      "published": "2026-12-22T21:37:35+00:00",
-      "summary": "Taylor Swift’s Reaction To Travis Kelce’s Costly Misfire in Chiefs’ Loss To Patriots Sets Social Media Ablaze ClutchPoints",
+      "title": "Swifties Doxxed a Reporter for Reporting About … Taylor Swift",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmxQSWJBdUtjaGtjc1ZoalFmZy12d0pHTTJfcDlYTHZDSXk3SnI1eDg2ZXE1Zlh2QTMxakFDMEdRb3c2WUkxR1ZycFFwdTIyc05Tc3FqUDlqaVpmQ1pqWXZhMEJEcDlpYVBHTVZsODF2dWpQdzlHMGtDMy1CVXJTaFBxOHhYTWZra0hz?oc=5",
+      "source": "Jezebel",
+      "published": "2026-12-22T21:34:08+00:00",
+      "summary": "Swifties Doxxed a Reporter for Reporting About … Taylor Swift Jezebel",
       "categories": [
         "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Supports Travis Kelce as Olivia Rodrigo Tops Charts",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPTks2OGVfUFJDYmpLVURSTlhIamM2dXdBS2FqSGNrMmJRRHhvRnRIbXdfcmNYZWtPSVlZNEMzZ2pVOWtfY2RzREJaZ0ZJX21uU1NFYjVtZ2ZsTlBINE54M210OXV6NWRnQzhHeENwbElPdw?oc=5",
+      "source": "PinkNews",
+      "published": "2026-12-22T20:40:19+00:00",
+      "summary": "Taylor Swift Supports Travis Kelce as Olivia Rodrigo Tops Charts PinkNews",
+      "categories": [
+        "awards_charts"
       ],
       "artists": [
         "Taylor Swift"
@@ -668,19 +864,6 @@
       "source": "Yahoo",
       "published": "2026-12-22T19:39:10+00:00",
       "summary": "Taylor Swift’s Missing Ring Turns Heads During Chiefs-Patriots Game Yahoo",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift’s Choreographer Spills The Beans On Pregnancy Buzz",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcHdhRFV1U05HaklGcFFSSnAwSjFFN0tLbFNmdVl2QndIdHFFaTc2ajNLRlEzZXlZckJrNTZMQmVUYlBsbEpXV3FDZWpmLTBCRVV0RWFSVzE5WnVfb28xbEhzVjB5MkRiblpOZDVWOHY4X25OR0pHdGhsYzN0eXpIeWxfTVBjbzBqNHlvbHcyeXhVQlBuWHY1d2RDY0xZbXdKd3hiYlhzTWYtQmFYOXlkVWNMbjFZRTdDblJzM3ZuWWcyYzhEQUZSalVn?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-22T19:36:41+00:00",
-      "summary": "Taylor Swift’s Choreographer Spills The Beans On Pregnancy Buzz NewsBreak: Local News & Alerts",
       "categories": [
         "other"
       ],
@@ -712,6 +895,19 @@
       ],
       "artists": [
         "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Taylor Swift Controversially Featured On Knicks' NBA Championship Magazine Cover",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFRaQVk4Qk9vRzNvSFBrVUd3bncxZnkySUN2Nks4cXJoRm5KUlltRGZvQjU0S3A4VWxUNFpwRjF5S2RYUHdyOTVkTHFoYXkwZU1CUGtGMjVpRUw3dXNsMjdlTk9nYWFTcm1fa29uN0JGZkVNUXdoS09DTlZaaTUxRGduYlkxUEdCaW9UM2VMMWpwTHRSdWpvTXNwb0Q0dw?oc=5",
+      "source": "Yahoo Sports",
+      "published": "2026-12-22T19:25:22+00:00",
+      "summary": "Taylor Swift Controversially Featured On Knicks' NBA Championship Magazine Cover Yahoo Sports",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
       ]
     },
     {
@@ -767,6 +963,19 @@
       ]
     },
     {
+      "title": "Choreographer Mandy Moore on Taylor Swift pregnancy rumors: 'Everybody’s talking about it'",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdWdlR1dNY0N1WFVPWXpWQkRZN2I5RnRka2Z1MHpyMkJiSFpiaHhqSzQ3Nm4yRHhJcmN1ejV4OVBaYnh1X3p5MWk1OE9vOHBONlAyWFM3UWxaNFBkcVR4bmdtQmItUmlPTGl1UXgwVHFzMHJPWExNYkVnZDIySkJTaG1FQ25CZkxreTRKampYSmI5cV9zSm5hblUxeGxTLTB5SG9adzVVb3dpVEVDZGZNZG5MTDgtNUZUdkRTNkRobm9qOUJIVDlMdlBaSzUzdw?oc=5",
+      "source": "The National Desk",
+      "published": "2026-12-22T17:30:00+00:00",
+      "summary": "Choreographer Mandy Moore on Taylor Swift pregnancy rumors: 'Everybody’s talking about it' The National Desk",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Taylor Swift makes controversial appearance on Knicks’ championship SI cover",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPekZXZ1g2THN3SHdVVmItTHBLWk9EZUtIZmI3U2s0YUFLQ3VnamJLZkVuajlGRFc5Y0xBOWdBa2Fnc1VRZ2lYTkZsTm5jdzh5OVVFaFR0SnBKS3BTb0M0TTA5MjYzRU5EUXEyUGZkQkxsMHRJd0dfcnp5Q1ppZV9zWm5UVXdlbUhfdkdsWmlOODdDZ0JCeUVzMDh3U3VpNjh3QW9XcmJvLU1QM2ppYlQ5ekxlVQ?oc=5",
       "source": "New York Post",
@@ -780,16 +989,29 @@
       ]
     },
     {
-      "title": "The Last Song Freddie Mercury Never Finished(480P)",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbncwTWZBcDRhbXJ2dldvUzFtLW9hRE85bnV3SU5mXzhpN2dqeWl6OFJ5OTJfNy1DZ1RkY0F5c2k3Wk45VEFxcGl0bXE0TjV3UGRJeUY2V2xZUkhuLWhQRzNiVzhRUGlhSFpLQUZ3R0tZUm4xT2hsSklhVlhzWnJ4RDdEYy03QXBPMF9VYXNuT0Zja2pldjFrTzAweU1HNmZiOXQxMXN6dENCNVk?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-22T17:03:14+00:00",
-      "summary": "The Last Song Freddie Mercury Never Finished(480P) NewsBreak: Local News & Alerts",
+      "title": "I Adore The Sweet Parallel Between Taylor Swift’s Latest Game Day Look And Her Wedding",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnRHZDVEbkFyT01XWGdEU3AwRUFUODNUbTV2X2xkS0s3Snh1MEJwOG04RmJGQ1QwN3ItNm5IaEFzVnVBcy1McDdCN204ZEhSS3NmTjQ0RXhJaUJHc3I4Z1NMVXMtRjlfTk1LUzF2U280RnF6MW9GZzAtcE55MjBiU01Ha3NMNE9rU2xHYmlnLUhDRjl6VGhDUTJEcFdtbi1qdUpN?oc=5",
+      "source": "Cinemablend",
+      "published": "2026-12-22T16:51:53+00:00",
+      "summary": "I Adore The Sweet Parallel Between Taylor Swift’s Latest Game Day Look And Her Wedding Cinemablend",
       "categories": [
         "other"
       ],
       "artists": [
-        "Queen"
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift & Travis Kelce’s Early Christmas Gifts Revealed as They Approach Their 1st Holiday as a Married Couple",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcHdJMlBQYWZlb0p1MHJoRE5lV3RWOS05UjBSdTFEX0tYa1BPRWZ2T0NDVGFnSGRJNjEtZnh1TVl6THVkN2ZTWHhDN28zUXJSU3FhSHVDUHdoa2wxLUk5d19mbjVhOHdWM2ZFdHJ2LXZtU0FUX2dERm5OQmlGNVRPbU1UYjNNanZoN3VKZHpwdlh5U3RRYlI3ci1BdWtEN2d2cEcydURKd2FiUQ?oc=5",
+      "source": "StyleCaster",
+      "published": "2026-12-22T16:50:53+00:00",
+      "summary": "Taylor Swift & Travis Kelce’s Early Christmas Gifts Revealed as They Approach Their 1st Holiday as a Married Couple StyleCaster",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
       ]
     },
     {
@@ -807,10 +1029,23 @@
     },
     {
       "title": "Watch Taylor Swift Cheer on Travis Kelce at Last Kansas City Chiefs Game Before Christmas",
-      "link": "https://www.billboard.com/music/music-news/taylor-swift-cheers-travis-kelce-chiefs-game-holiday-video-1236411889/",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVDJEbEthZl9SejE1ckxqeDJOakRPSHVsQ2JIak1NQWhoSEx4c01pdlF5Y3FYNmtXLW1WaWlwbm03eXFBeUNOWDljc0tZejNFajRBaEFVamZzVjhzRW5Qc1ZFR2hSc2tvYWRWUzV2T3ZUOWQtYVRsVi04OGRodkxHbmxyU0drdklmSDFvaGZSRXh3OS1sRzNrYzFSVVM1M2Fra3ZfNlU4UTYxRW95WnZ4b3FRYw?oc=5",
       "source": "Billboard",
-      "published": "2026-12-22T16:33:34+00:00",
-      "summary": "The singer sported a bright, festive red jacket.",
+      "published": "2026-12-22T16:34:14+00:00",
+      "summary": "Watch Taylor Swift Cheer on Travis Kelce at Last Kansas City Chiefs Game Before Christmas Billboard",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Kelley Curran Listens to Taylor Swift Song Before Facing Off with Carrie Coon on ‘Gilded Age’ (Exclusive)",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFVKMGxVQ1JkOFF6Yjd4YTNITEtFdlZHQXpuODN0UVRVZF91bHlNbDAzOGJmOWJpbXNfUC1oNDMwNkx1YXFEdTNOLWlWREYtVU9EZFFSMTFyNjRSdy1uUnNqVHZrTUFsUHhVYzFQUVEwRFlKb0NGQlNDS2s5VGVSZUNSRkJZZ2VXS2F6OG9PdjlqeTAzTHJoX2lJQnRtd1o2cVk3cg?oc=5",
+      "source": "People.com",
+      "published": "2026-12-22T16:18:52+00:00",
+      "summary": "Kelley Curran Listens to Taylor Swift Song Before Facing Off with Carrie Coon on ‘Gilded Age’ (Exclusive) People.com",
       "categories": [
         "other"
       ],
@@ -858,19 +1093,6 @@
       ]
     },
     {
-      "title": "Why Freddie Mercury Left Half His Fortune to Mary Austin ❤️ (720P_HD)",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQempYbGFFcl9XU1cybVZIVHdnT3hQSGJJczFGM3JJRm90V1I0RFM1dTZ5T21HV21nUl9BWTd3RmVnX25YT3pQZjNOZlJXcGZEWE4xRTJ0ZGFxSkluRXNIcVVlbkZfNEtkN3UzdnRUVjJLX3RvQmRrUm84MlhxNVZIYjQ3RExrbHlVdGtsMDhRcmpCVVhoMnp3eW42Q0NtSVpQdVE2d1ZrM3dDYi1yaTRhRWRTbWdUbW1sQUZDdzlB?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-22T15:32:41+00:00",
-      "summary": "Why Freddie Mercury Left Half His Fortune to Mary Austin ❤️ (720P_HD) NewsBreak: Local News & Alerts",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
       "title": "Taylor Swift Has a Subtle Mrs. Claus Moment While Supporting Travis Kelce at His Pre-Christmas Game",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLVNlcG1YRndfVU10bU50RXg0aUYzZUpMRmdjekdEYXJhaldsT3NJSW9la2NSN1ZnaWZ1NHpodnFDQUFkaTJaUjhDQjBzMXh0MXVQWGJwOExRWVl1UTJaNTF2WFliX2x6aWcwNmsxdVZpX3VKVzBOU3UxTFl6YTMxbVpHdmNwY3dJVTlrT2lIZWdUelFDTzZsS2t5RUZGTTNtWTNEREkxVFdER0ZqRDVxRmY3VlpjUXM5cG1fVU1HY01mXy1oUkE?oc=5",
       "source": "Harper's BAZAAR",
@@ -897,24 +1119,11 @@
       ]
     },
     {
-      "title": "Kendrick Lamar Exits Film Project With South Park Creators",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOGZNZjVsZDlMb3hWVDRvVTktMVJnZGVDWTZibmM4YVBiLUpwdndJMjBfVG1MVGQyb1M5NGNJR1pHcW1JSFlSb3dTWGVzTElYT09NX3FUdmJ6Z3pLaVNNaE1EUjlTZTYxUXlUYWNndFVVbUVYSGkyREIzN3loeWdmUHpvM296cUlBNGs0Z3JhNDVfTjZjSW04aDByeHpzY1ZNd1JJ?oc=5",
-      "source": "Effingham Radio",
-      "published": "2026-12-22T13:37:21+00:00",
-      "summary": "Kendrick Lamar Exits Film Project With South Park Creators Effingham Radio",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Taylor Swift Fuels Pregnancy Speculation With Another Oversized Outfit at Arrowhead Stadium",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM09JOTJ5NGhZSWJTUC0xaU9Jajl6aDljLTRITl83UVBRQk9wMnBmSkVfREtFS0VuV1JHRlVCOUM0QjcxRVFNbzlGLVl4TGc4Ni03UmVoSUE2YzA1Z3BhQm00VTByOHBVYnFmdVdRVjJXQzdVOTd2U1pMNEVvdVJ4M20weWFjenFTcUJ6QmZyamVEY00?oc=5",
-      "source": "Heavy.com",
-      "published": "2026-12-22T13:31:49+00:00",
-      "summary": "Taylor Swift Fuels Pregnancy Speculation With Another Oversized Outfit at Arrowhead Stadium Heavy.com",
+      "title": "Taylor Swift Bundles Up in a Wintry Look That Has Special Tie to Her Wedding With Travis Kelce",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45WURnWFFPRVFJNmFhUU9tVHVlZG43OW5QVDJKVlVDcVVBQ252TWw5Tm93YllmZDB5eGFHdzNEd1NEbmE1UTFYdWU5N1FkS1hzS0ZKNlZGU3g3SVliNDVLdzN2Y1JmaEtKZTdyWFRkRWxfR3pfak05SHdCZUVxQ2M?oc=5",
+      "source": "InStyle",
+      "published": "2026-12-22T13:17:47+00:00",
+      "summary": "Taylor Swift Bundles Up in a Wintry Look That Has Special Tie to Her Wedding With Travis Kelce InStyle",
       "categories": [
         "other"
       ],
@@ -923,11 +1132,11 @@
       ]
     },
     {
-      "title": "Taylor Swift Bundles Up in a Wintry Look That Has Special Tie to Her Wedding With Travis Kelce",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45WURnWFFPRVFJNmFhUU9tVHVlZG43OW5QVDJKVlVDcVVBQ252TWw5Tm93YllmZDB5eGFHdzNEd1NEbmE1UTFYdWU5N1FkS1hzS0ZKNlZGU3g3SVliNDVLdzN2Y1JmaEtKZTdyWFRkRWxfR3pfak05SHdCZUVxQ2M?oc=5",
-      "source": "InStyle",
-      "published": "2026-12-22T13:17:47+00:00",
-      "summary": "Taylor Swift Bundles Up in a Wintry Look That Has Special Tie to Her Wedding With Travis Kelce InStyle",
+      "title": "Taylor Swift’s Reaction To Travis Kelce’s Costly Misfire in Chiefs’ Loss To Patriots Sets Social Media Ablaze",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWk40QWo3TjRiYjZ6dEFzSjd1NnVmSUxlUEtMQUJOVHNoYmVtSjFjcWxTQ1c4VnlVdF9iZWdVdnk4OGJYT3JKSzVjMWRjajNLdmNsSzVrek40dElBYlVDR1U5Nm1oelVoLXNFX29yeFRZYWJpZkYzN2FNWjlFN3JENndVeGl5R1VEVGxYTkdGcHZGTjhsUGhHTVpyMzhkNUdDNGhzR1cyT2NrcUNVaF9PTFZTQk9mYV9kM05zM1I5bw?oc=5",
+      "source": "ClutchPoints",
+      "published": "2026-12-22T13:15:44+00:00",
+      "summary": "Taylor Swift’s Reaction To Travis Kelce’s Costly Misfire in Chiefs’ Loss To Patriots Sets Social Media Ablaze ClutchPoints",
       "categories": [
         "other"
       ],
@@ -949,16 +1158,16 @@
       ]
     },
     {
-      "title": "Inside Freddie Mercury’s wardrobe: The stories behind 8 iconic costumes",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4bkNBMXNjVkdCd2E5Y2JRNUhxTmVieXgyYndocm5PMTY2N2s0WTZJREJFaGJiYmJ2TG01c3lYQnJ3M052ZnNieUJ0UWZXM2FrYjlGdWxfY3lOU0ozRnRz?oc=5",
-      "source": "Vogue Adria",
-      "published": "2026-12-22T13:00:34+00:00",
-      "summary": "Inside Freddie Mercury’s wardrobe: The stories behind 8 iconic costumes Vogue Adria",
+      "title": "Kendrick Lamar Exits Film Project With South Park Creators",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLUFiRzJFQUhCZnlzTndUcWEwR3hmYTBsaExoajgxY0xQVlpqM1lhQlUxeERvMGNodlhPTFozc3g4SHMzUWp0SVJVeWhyWEJUOHNSV3JDc2NUb1J2elNIVzZwMU1jaWp1UGNudF95a2RQdk9XeU1TRXlEWXhUZE5zMF9fd1JBOXIwRXI2aUNwU1JSSmxKUVlNLS1UWFBTNE0?oc=5",
+      "source": "103.9 Wayne FM",
+      "published": "2026-12-22T12:56:29+00:00",
+      "summary": "Kendrick Lamar Exits Film Project With South Park Creators 103.9 Wayne FM",
       "categories": [
         "other"
       ],
       "artists": [
-        "Queen"
+        "Kendrick Lamar"
       ]
     },
     {
@@ -1105,6 +1314,19 @@
       ]
     },
     {
+      "title": "Taylor Swift wears red coat to watch Travis Kelce and Chiefs at Arrowhead Stadium",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkN0cV9KVERXU1hRVkhTMVlINkZDU2VYY1NjMV9HaWd3aHFmQnFXUDhMc0VrcnQ3VTlRVkI5VTExNktqdEdzdVBPS2tRd19kRHNFSjBrXzBUOEpqemNFblhYTXBvRk93eGpraERIcE8xcFJJVGNxbFc2QWJJY2Y1N0lQNENTd1ltT1VLWHpTU2YxZ9IBkgFBVV95cUxQdjJnbEFlbDhlVWhXbURoT24zVXU2NmpOanVqQWNPSm80cmY0bkhQYWRZb0trOFNjODZPQmpyYnVKVmk4YXd2SDZlQkczSFlXSTVlTFBLdFFZVVJ6OG4wNlE4NTBWeG9SRXR4UEZDVHZCNGpXS3ZfZnEzVGIxN3NFN3drWFBZeDhGZUNnQlowRFowdw?oc=5",
+      "source": "Kansas City Star",
+      "published": "2026-12-22T03:09:52+00:00",
+      "summary": "Taylor Swift wears red coat to watch Travis Kelce and Chiefs at Arrowhead Stadium Kansas City Star",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Taylor Swift cheers on husband Travis Kelce as Chiefs face Patriots",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQU5ZbVZyZllILUJzakRmR3RzclRjcnBZVGkyXzM3OUJ0amRWODFSZ1NPc01PNzJ2S3I3dGoyazNqNUM2ZG83Z1ZwaXlGdnJiUWsyWkwyd1V4YTVzZjNCRV9TNHZGc0dyRXN4TnNsUWxVblBEQ1FwU0lneWdHeEtPMVg0UkM2dXcwMy1QdkEtSS1pNFJDZmI3dGlZLTJxYjdmUGN0M2dKeXNZNnVuRUtleS1ha2c2Uk5pN3NFV3IzRjlERFlV?oc=5",
       "source": "USA Today",
@@ -1144,11 +1366,11 @@
       ]
     },
     {
-      "title": "Kelce & Taylor Swift’s reactions as Mahomes’ toss smacks Travis in helmet go viral",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPLVNNS1ZuT3BQZmlRa21aQkIxR2tVeHp3MmItY1A1V2NDOFpNS3d3WFlmcGhjZmRzN3I4NDFxdG5PSDRoeHM3aVZzckJmNk5GaHZEMC1MZmtEZ2M2Rm5ZbS0yNkdhLXVTRU5aMDVfbHRsczNqMW56SE8wdlFwSDI0ZFNNLVrSAYQBQVVfeXFMT2MybTNkYXpjNkxXSXdFRGRlN1VhSHVjSWdXWGM5U2xRZ2FENzFhRlptZjF0dWViU2x6VlNHcjFQSjFEdFNCcFlOYkhwbzdYc21oT2ozZUFYdWRkTW12OEFCS1NFR0hnVkprTmRiRmJKdzhKbFdqOVJyYkVQYXltYXRzUmFO?oc=5",
-      "source": "Kansas City Star",
-      "published": "2026-12-22T03:00:10+00:00",
-      "summary": "Kelce & Taylor Swift’s reactions as Mahomes’ toss smacks Travis in helmet go viral Kansas City Star",
+      "title": "Is Taylor Swift at the Chiefs game? Status for 'MNF' vs. Patriots",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbElHWnJ5TUJJenN0eHdLczlVS3ZLM1ZCZVJxVjRBaS1JMWF1VGo4b1AySE5Vc0prLS15QW5aTWhrVW1KVF9lWUtDZUsySUFJc2x3Zkx6c1VsV21BM0NodnVLVHRlV1cwblZiX25aX0tZc1IxbFpHQkxYLTJKbEtxRXRXYUVleHJWV210eVRBem1Mcm50elNQUlJKUm43Y1U4VVV2UXEwR3lCaVI1RDk1cUZuSmF1dFdLOFpuMXZMNDhIanVzMV9vLThGcWpsWHRCQlZvQWdvd04?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-22T02:48:00+00:00",
+      "summary": "Is Taylor Swift at the Chiefs game? Status for 'MNF' vs. Patriots USA Today",
       "categories": [
         "other"
       ],
@@ -1222,32 +1444,6 @@
       ]
     },
     {
-      "title": "Taylor Swift wears red coat to watch Travis Kelce and Chiefs at Arrowhead Stadium",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWkN0cV9KVERXU1hRVkhTMVlINkZDU2VYY1NjMV9HaWd3aHFmQnFXUDhMc0VrcnQ3VTlRVkI5VTExNktqdEdzdVBPS2tRd19kRHNFSjBrXzBUOEpqemNFblhYTXBvRk93eGpraERIcE8xcFJJVGNxbFc2QWJJY2Y1N0lQNENTd1ltT1VLWHpTU2YxZ9IBkgFBVV95cUxQdjJnbEFlbDhlVWhXbURoT24zVXU2NmpOanVqQWNPSm80cmY0bkhQYWRZb0trOFNjODZPQmpyYnVKVmk4YXd2SDZlQkczSFlXSTVlTFBLdFFZVVJ6OG4wNlE4NTBWeG9SRXR4UEZDVHZCNGpXS3ZfZnEzVGIxN3NFN3drWFBZeDhGZUNnQlowRFowdw?oc=5",
-      "source": "Kansas City Star",
-      "published": "2026-12-22T01:51:00+00:00",
-      "summary": "Taylor Swift wears red coat to watch Travis Kelce and Chiefs at Arrowhead Stadium Kansas City Star",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift shows off her Chiefs red in amped up ‘Monday Night Football’ moment",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRVFXLW5VSTlNc3RlSllVby1BZ0Fvd1NqUFQ3Tm9FemFVUHpRY0pocWxoZFpVZjJ2UDlldVEtX1VoSkxSZUwxZ1NPRnVGMmh0UGxZb3pwZW5VVVNkRjRybGVaWlVSdDZBZk5zR19mbGJhZFlvS0wxbnY1Tkh1UDQxSTN3QUFqOFFNZkV4R0FBSHRvcllBX3Rkd3RyRC0xYjg?oc=5",
-      "source": "New York Post",
-      "published": "2026-12-22T01:49:00+00:00",
-      "summary": "Taylor Swift shows off her Chiefs red in amped up ‘Monday Night Football’ moment New York Post",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Taylor Swift Was Just Spotted at the Chiefs vs Patriots Game!",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTTM4ckRRUkRKRE54bVVzdUpZekFvTkJGSTVxVnBrTHJ0V1hoZnJCS0oxcm1YaHJsMkZSZjRybU5acVY4RGhSdjhYY1ptTWlVRlUtVFpibElkQ3I0QUtlUXAyR3VaUTlFQ1VFeHFtU3FVWEZkRnJRcUtObEYxZlBTTkYxUm9Ca0w0dHl5X0Y1cjFsNjJSTjRNTjR3?oc=5",
       "source": "Cosmopolitan",
@@ -1258,32 +1454,6 @@
       ],
       "artists": [
         "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Forget Gel: Taylor Swift Makes A Case For Trying This Elegant Manicure Trend Instead",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRDl0ZUZnTzJiZnhVN0JTMV8yVUppdzVpZFhDSDVLOEJORlltdXFYMjRMeElOczhPd2Q3WVd5a2l6eXdqcWVIOURYTk5IMTJqR0x3d0t6Z0RSQVJRWVQwRG1UdkthbFFlTDhEQVNVTmhZWEowUkdFOVpMNW03ZS1LdnVkLXlZWUpQS0pUTVdGVGg2SWQ2YjMxS2RtSXVKTW1ONkR5RQ?oc=5",
-      "source": "Glam",
-      "published": "2026-12-22T01:00:00+00:00",
-      "summary": "Forget Gel: Taylor Swift Makes A Case For Trying This Elegant Manicure Trend Instead Glam",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Adam Lambert on What Queen Wanted From Him When Singing Freddie Mercury: 'They Didn't Want an Impersonator'",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSW5yYlZRME9GRlYwLVpxMlpuby1qLXE5SWN0LTZOV1hlNFBCUm1MSzZMLWlvLUFRMmhHYlQtSllERXptOGwxR3dPSzdMY3ZhMGU1aFo2NUhvQmVMTHdQX2pfcFlweFB4UllVMFR1TUNHT2FyQ1BhMS1NRmJuZzYtbHFYTUxhSlBsaGlCem5tU3dzN1FhTmJCQnhKRkNIcWhyVGFUaFNWYlBVOFAxN1pOUjhvYVFLTWVmOFhpV2xhWGNmdlVKb09EU0Y5dmNZVmdEU3kxNUtJdmswb2ctbjJlZEp0THFwcG4zbjZ0YTBpYWg?oc=5",
-      "source": "Ultimate Guitar",
-      "published": "2026-12-21T22:36:18+00:00",
-      "summary": "Adam Lambert on What Queen Wanted From Him When Singing Freddie Mercury: 'They Didn't Want an Impersonator' Ultimate Guitar",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
       ]
     },
     {
@@ -1365,19 +1535,6 @@
       ]
     },
     {
-      "title": "Taylor Swift’s Chiefs game-day outfit fuels new pregnancy speculation",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcHRYc0szR2ZsNUU4aGVzcmxROC1XV2xITTQwYzBEM0RQQU5PRWpjX0pmeGNEaGhrZHUzcFpLMVhoQXFDX3hscXdjS09IWVJWQkdfbnh2dzB4S1hsUS1QOW4yOWhNVVAwRVBvTGt0OXQyekx6bkhXZE50TF9NM3B6dWkzQ2hsUTMyaXhlVUw0UlRoci02MjR1WHJCRVlXemFueVJjMGNQNl9mdW1maUdLZDFKOTF5bHZ2RXZtNmxfN0FzRkQ3Mi1MbmNDMjJsQdIBzgFBVV95cUxOVU1tZ3dUX3Vxc1htQ3A3eGszRmJhT1lhdnBrYkNmQXdLNENOMDc1bFNGdzFycWNFVkR3UjBudXg1cS1CWVltVG1jU1BnV29KZjhEWC13Z0dnNUtiVHFpTXE2aTc3U0JpVkRZZ3U4ZHJNOGdrQTJTd1JIVGlkQnlUNGk0VTVDSndiNWdqUTNJVlA5NVhsckltRGk5d0I4SXEyS0d1S29Ta3k4anI5RVRodEFlX1dwR1Z3NS1YU1VZVzVRZjBnV2VHMlJ5c29VQQ?oc=5",
-      "source": "MARCA",
-      "published": "2026-12-21T19:09:00+00:00",
-      "summary": "Taylor Swift’s Chiefs game-day outfit fuels new pregnancy speculation MARCA",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Kendrick Lamar's Life Story Has Been Turned Into A Children's Book",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWjJvd3FZcXZvNHFDNEVDZzJPcmFJUmZTR3hzTy1HQU5za1BpcHBISkttQUVSTWJjVE9WNjVjME44LXc4QlZZcDJ1NHNmeHRhQ3hGdWJmYWVHUGRzcEYxdHFYVENTMm1VSW5HTEJrbEdieXlRUFhIWi1CejZVa0QtOFpvMA?oc=5",
       "source": "HotNewHipHop",
@@ -1409,6 +1566,19 @@
       "source": "NME",
       "published": "2026-12-21T18:36:50+00:00",
       "summary": "Kendrick Lamar’s movie with ‘South Park’ creators no longer going ahead NME",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Money Trees Kendrick Lamar Meaning: Temptation in Reverse",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uWjVibmNjQmY5Z2xQb2FCaHlCU3VPZF9PT0pHZ1NFMU1WbnhsUTlGUkxJZmpRRFowQVVxZldMRXZiNTRWd19nOTNKdkxvRjlDOEJoM19ZcFNua3ZrazZaUlIyTzNMRmF5UGc?oc=5",
+      "source": "neonmusic.co.uk",
+      "published": "2026-12-21T18:15:00+00:00",
+      "summary": "Money Trees Kendrick Lamar Meaning: Temptation in Reverse neonmusic.co.uk",
       "categories": [
         "other"
       ],
@@ -1508,6 +1678,19 @@
       ]
     },
     {
+      "title": "Kendrick Lamar’s pgLang Exits Film Project With South Park Creators",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjM2MzdIMTJKVXhkRFVhd1RfSXNWQ2hSM2QtSDRQdnR3b05Dbng5ekRaT2lEUjVzbTcxYUZYOTJnbXRFcmFjaXJ0SlhhWXc2TXdMNmVCWlVOaTJWZWluYUxiS3otV0s4eGp1empzRldmd3N5NW5MNTdPQnQ5SjhkQTdUcEtXRDBKdUtHZUdLMGs4dGdCbEJ6cGYtbmpzMGxmUkE?oc=5",
+      "source": "Music Industry Weekly",
+      "published": "2026-12-21T12:20:37+00:00",
+      "summary": "Kendrick Lamar’s pgLang Exits Film Project With South Park Creators Music Industry Weekly",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
       "title": "Kendrick Lamar and pgLang Exit Paramount Film Project",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYThETndYaUQ2VVdhZlJsNHRNRUtwbTRTZ3cwR1c0c1dlMk1Ub3V1RDc4cVRLWDVUc21TbG1yZ0REaTFBY3Zqa19GbnNOT0FzWi1GZkdVcWN6dXRnZml6eko1Uy1WRnFrLUxTc0hraEN4MF80ek1POVhtakJIWWFobGZmNTlnWUM0OVNTVHJydjktMjFlNlBmWWpsaWM0MlExMkpsZ0RwaEVSc0xkemJOVEd5MzFqa0U?oc=5",
       "source": "KarloBag.eu",
@@ -1573,11 +1756,11 @@
       ]
     },
     {
-      "title": "Kendrick Lamar and Dave Free Leave Paramount Film",
+      "title": "Kendrick Lamar and Dave Free Exit the South Park Creators’ Film",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN1IyR0gxRWxsc1U3ekhfMXBISER5Z051RkNiNTlmckJlcnR3Mkh0OWk1ZU1MUThuRU8zWERCQjFHaEFYZmpneVh6bjV5Nnc1XzlvZlZ0dkpTNEFwemxPVHR6eTV5MWd6MjdHWndwLVFDc2hQTVQycWUwWlE5eURQTTVOQWlSOWVKZWp3NnZwVzNCMzY2QXdkQkM5dERqVFp6?oc=5",
       "source": "The Early Registration",
       "published": "2026-12-20T18:00:00+00:00",
-      "summary": "Kendrick Lamar and Dave Free Leave Paramount Film The Early Registration",
+      "summary": "Kendrick Lamar and Dave Free Exit the South Park Creators’ Film The Early Registration",
       "categories": [
         "other"
       ],
@@ -1612,16 +1795,42 @@
       ]
     },
     {
+      "title": "'I've never seen a musician work harder for an Oscar': Criticism mounts for Taylor Swift amidst awards push",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkRSdjZpdkZQNmRBRVBwUWh0a25KeGVFYmZxS2k2bzd4MTVTQkZxR1NBQ0lMbjdYZEZEVi1kdnliN3RSdm5xN0g2LVJKUW4tNURLOXdiQmRtTEZsNFBMWkZrNUEzTFNMdk1seVhCYlBRdmhseXhFMXVsNmpwbkhnbGNUYzRuNzBfcHIyal9DVUJ2czdlRFZWSi1KcElXMzE0M2p5SjhPVko1eThYMmhYaWdJOTZ2TnNwT2lEVHY2OXBWanpSOHBrY0RBMFo4M2dfeGlEajFtUklNS0Jk?oc=5",
+      "source": "thecomeback.com",
+      "published": "2026-12-20T11:47:01+00:00",
+      "summary": "'I've never seen a musician work harder for an Oscar': Criticism mounts for Taylor Swift amidst awards push thecomeback.com",
+      "categories": [
+        "awards_charts"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Kendrick Lamar Exits South Park Creators’ Long-Delayed Upcoming Film",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT2x3UXRKRGZWQWpHWlZqM09lSzFZSjNUaWJtdXY0Zlp3SmNCWnFnWVhsYXNndVNJZjRrZ2NzMG5aQzg0WE0zckgwdDVEeU54SnJRbHM5d09heVZyYTlKSTYyZHZNbm5kNFltd3JUZ2lHY01WbTYtQXJlcTdFazFISExTeFE5WFRaWmVXa05WdkhmM21VdHdPSEp6cHo2aTjSAaQBQVVfeXFMTWtLZWZ0cEc1NUwxVlg4U0xGaEkwM1NZU2ZtUFhia0E5RFBFdU4zcVpOTS01ZGJXSkNsUk9oU192N2o1X3dha1ZGT1ZiSEdDTUVqTDhtRjhYYk5mdm1mOW1Vc2ljZF9kMjVVYUtYRGVuRU10M3ZHLWF0LTFYWXlQTGNYcFpJeS1iNmxGQldKZHJ6TjYyNk93MG9wQ0pzWktFYWg5cVU?oc=5",
-      "source": "mxdwn Movies",
-      "published": "2026-12-20T05:45:29+00:00",
-      "summary": "Kendrick Lamar Exits South Park Creators’ Long-Delayed Upcoming Film mxdwn Movies",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDBLM3FwNHlkZTVWaFdaNHR6RHpnRTFVTVBGb2k1eTJXMFZLeGdmWXJ6dWNNRll6UGE3SVRMaFhXdnFUSjl6emR1eTBxYm5sSkxmcFhlMWREZTcwcGtNTW1YYVphWG95a1lBRXR6YkFsV2RudG5SUzhtZTY5RVZpZi1JOUR2QnJTYnBIQUY4RTRtNzBNMU9Gc2pSbWdnMEdwWUw4NzcwMUY1ZnJWRVRXWTJPdVl3bVU0Q3pwVWlsbzg2Y2NCQkE?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-20T10:31:57+00:00",
+      "summary": "Kendrick Lamar Exits South Park Creators’ Long-Delayed Upcoming Film NewsBreak: Local News & Alerts",
       "categories": [
         "other"
       ],
       "artists": [
         "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Post Malone",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUS1WTzZSVnpzbFY2aE0zZUMzejQ5RDBHWko1TVg5bUZaOFhPS3lsS2dRbk1HRDJlaGV5VWduTEJOYm0zRGNxcXhqYTBpVVhiY0FIS0ZpYmZZblBjNDM4c1ZNNkctb21ZQXpnbElrN0Q0cW5rQnNvTnBjQVVldlhEQzU5RWN0NS1oS0Rzcmp0YnFtT1N4X0x6Q0JrWVRrTkZqUmhlQUlnTXdrT3gtWWVIR2lKVEhoV00yOW1zNmZHZExJSjQ0NG1HZE91cEV1TVU2WktERl9XNkhyWi1Ia0E?oc=5",
+      "source": "Rolling Stone",
+      "published": "2026-12-20T00:22:29+00:00",
+      "summary": "Post Malone Rolling Stone",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
       ]
     },
     {
@@ -1638,11 +1847,24 @@
       ]
     },
     {
+      "title": "‘It was a nightmare’: Writer of Taylor Swift hit piece reportedly forced to flee her home after death threats",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdUhzWHNFYjVYMEVHOHYzWEtIbWhERkUxUUNQRWdJQlVIdmpoZVFqVXY0UWktazJXZ2lZM2I0RHNYRlVlcFAtM1FqbFdFS2VOV2FCNF8xdHd1cEx2ZFA5MTFVdHR4UmhEV25LeURsSzkxYllrUElnbWFLUnBFSHNvZDEzTWhrdjdKMmhseGxjTEhtSHBWcFNaeUx6RVNaOS1pYjRsRGJfcllZRzVMZFpxVWQ1c3k?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-19T22:58:51+00:00",
+      "summary": "‘It was a nightmare’: Writer of Taylor Swift hit piece reportedly forced to flee her home after death threats Yahoo",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Kendrick Lamar exits South Park creators’ film",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeEpyOTJpR2c2cmdZdC1oS1ZWN1ZJcnRqYTVEM25HR25JZDgwYjRXZmMwbTdEblFYSVNSZTJxMUJrbUNvUGw3NURlbUNsSEROTkhQS3lROUQ4bHhMbEtBXzkwcGFvRnNNWFJkMGtuMGZHUEZ6Y1k2SWpVSFAzSDVuS3JDWFFPZw?oc=5",
-      "source": "Medya Press",
+      "source": "MedyaPress",
       "published": "2026-12-19T22:45:00+00:00",
-      "summary": "Kendrick Lamar exits South Park creators’ film Medya Press",
+      "summary": "Kendrick Lamar exits South Park creators’ film MedyaPress",
       "categories": [
         "other"
       ],
@@ -1687,6 +1909,19 @@
       ],
       "artists": [
         "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Kendrick Lamar and Dave Free exit Paramount film from South Park creators",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqQVJ1S2Z0WnNZRjkxcWRYUk5LNnhIcEJsc29YWGllb2pqbkl6bFBMeTYwZEVQZVZoMHdaR2YyYzVVaVp2NUt5MW9yeGUxcG1OaHVLMjdVNXEyYmVrczBNZl8tbkNpdUVOeThSM3phbkZKVWZlZjVYbjRUbFg?oc=5",
+      "source": "Inquisitr",
+      "published": "2026-12-19T19:38:15+00:00",
+      "summary": "Kendrick Lamar and Dave Free exit Paramount film from South Park creators Inquisitr",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
       ]
     },
     {
@@ -1749,6 +1984,19 @@
       "summary": "Kendrick Lamar Rolling Stone",
       "categories": [
         "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Kendrick Lamar Exits ‘South Park’ Creators’ Movie After Creative Split",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOakN1OXFuWkFMZFp4NlhTTTNvUmtYZ3BmTks4N3Q1em5sTzJmem8yYzNxcTBPWTVZYVFoS2U0SzhiSkxFdVNYdjdmeXc4cWVUVHVDX2NQNmVuZ2xwNEZHcjQyZHROYlM4QmNIM1BKUGZyUUlXcWI3QWhFQThKZ3dIM1RDMGdLSjh5TDR5VTJna2VxRjFwWUdKV3BNbWtfcERmMlQ0em8tRlExamRHVzA2OXdDbDNyMnVK?oc=5",
+      "source": "That Grape Juice",
+      "published": "2026-12-19T15:40:00+00:00",
+      "summary": "Kendrick Lamar Exits ‘South Park’ Creators’ Movie After Creative Split That Grape Juice",
+      "categories": [
+        "legal_drama"
       ],
       "artists": [
         "Kendrick Lamar"
@@ -1820,6 +2068,19 @@
       ]
     },
     {
+      "title": "Taylor Swift and Travis Kelce Baby Rumors Take a Wild Turn as Insider Floats Controversial Theory",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX2phNUR6bTdoZ1AxaU45bVlYTHlJTHZCRFpRbkRUcGg2ZmJVZHpDc1AzNDRQOEJmYnJkcVhPbTlGcnZucFhRYS01bVlrbmlNOHBsR1g5dTY5UnNIZEdVdmpVYktfYXBPdWQtQTAtMGY4OHAyWVFOWGxIcnhET052c1JyYlBUUlBEcVhEelZmeUpqUHFJQ1NHcA?oc=5",
+      "source": "Heavy.com",
+      "published": "2026-12-19T13:37:26+00:00",
+      "summary": "Taylor Swift and Travis Kelce Baby Rumors Take a Wild Turn as Insider Floats Controversial Theory Heavy.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Writer of Vanity Fair’s Taylor Swift hit piece forced to flee her home in the middle of the night over fan harassment",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ0xRWkJCSElsVWtrN0R1UXpGUnl3aEZrSEZra09JbHpOQzE1bmQyUU9nUFlzSXJDVXJIeDdOeG1zTHJJV1UzcUppOXBfZTdPUXMyeXFGZHdTZXdrSlJ5M2pBQmhWWGh0bWJfVXVFMmlmVWlaQjVScFFzZ2xhVGNkTUpjcXFEd1IxNWtEMzRaSUdoQ0FNRFQ1aE4zcHIzcUdjNFZmMGhXdlJrRDV2ZG9PX3NiWVZqUjZUWkhQcXAyaGJFN2NSMDBfODd5enZ6TkNUMEJISDhR?oc=5",
       "source": "Page Six",
@@ -1846,6 +2107,19 @@
       ]
     },
     {
+      "title": "Kendrick Lamar, Dave Free exit ‘South Park’ creators’ film",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WaTAzanpzelVTQjdDSGhaRXh5OGV0andmUVJFaTZGUUtQTnlIZE9LUlM1NWxzTUFSUkJxX0d1MURoTmdoR1hFWjFleExPdFVMYjRpREFiLUUtRUlxNjdlemFXSVdNSU5BS01XNm1BTnJZY21NUW1TUGhLa1Q?oc=5",
+      "source": "Daily Times Of Bangladesh",
+      "published": "2026-12-19T11:00:01+00:00",
+      "summary": "Kendrick Lamar, Dave Free exit ‘South Park’ creators’ film Daily Times Of Bangladesh",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
       "title": "Kendrick Lamar exits film by South Park makers over creative differences | Tap to know more | Inshorts",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcFBibzRNZkRXd250NTcyTzFJcXUwVzhiVjBwcHRZeXItX01QaEFfVzhHMVZJTFBxSGpFeE80eGVUWnl0Q0hmSTduOUFLajNNcWxQbTYyY2FXSTE0Nl9IWUlIcUJUQ0h5UVBSOXNwZWdxYkJ0c21GcXp6aXgwZzZZSjUxNzZWV3dYR2tUeWkwMHZHcF93RjVmM0hwMNIBoAFBVV95cUxPRWd4NFNxYl9CZEtTZVc0ZDJZSFZQSjhoRXQ1T3p4YXdPcTdVaTdTRGhibnBSMmV0VGtRVGt1bVltVUhCU0pyOWVEc2lZUFRFdnctRHdnMWcwaDFMdGlVUTNmNmlJYm1nV2ZGaTRKdXFHQlgzY3pjWVFsQ05mS3RuYnI1Y1pTTjMyd0pPeW4yZFV4SHByTENnbXlUTnh2aUlJ?oc=5",
       "source": "Inshorts",
@@ -1859,11 +2133,11 @@
       ]
     },
     {
-      "title": "Kendrick Lamar steps away from 'South Park' creators' new movie over creative differences",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUERKdGlNbm1fc1Njc0NuMnBBWk5sZXhpM1NNRnM1MXZsRGsxZlB5aE9Ha3RWdVZCWWZnSUoybEd2WWdwS2FndjRsVm1rYTFEZ2FZQkx4VW8zdUk3QzdtaFVsVXgzQVQ1eUNoanZJN2hDbUc4UUJrSGo5Sm9udWJkWTJyeGt2NTE1Qm9sZ3pFa3RlcjRhLXpOSi1wQm5aTVhWdy1WdjdNSlBUUk0wVHVpSGZBSkZ0ZEpsbGtUQWZjR25UWERPeXhUX0wxdzRuUzJsTW5ZODZiZ04zRFpQQjlsMlBaa1hSNS1U?oc=5",
-      "source": "ANI News",
-      "published": "2026-12-19T09:53:00+00:00",
-      "summary": "Kendrick Lamar steps away from 'South Park' creators' new movie over creative differences ANI News",
+      "title": "Kendrick Lamar Exits Upcoming Film From South Park Creators Following Creative Differences",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNT0NnaU5icU5OQzVZRzNiX1hTandvX25aVUJieURqUmY3ZHROay1SVndsYjBYa2xEQ1pYR0RzTjZtRHVvZDI2QzN0UFFSR0NoaDU4RG1iNHlsanlmaEhHRDN3YVF2M25HeUk1QnZXanlKQkpESWFuUkFockZKY0pvanpOOE1OeVI4S01XYzhHVldPc0ZPN1F6Y25PTTNEZzBDTkZPOXMtUHB2OE1aemRyaFZWcVF6d01fa0o5UFJsME1GSnkwZWZ1ZFB3SldFSU5PZjNXVlMwYzRBRHJEaDBWcUY0anBvS1dwVTRQNnpLWE5ycGc50gH6AUFVX3lxTE53WnphaVBaQ09PbWljcUxWc2NteDByMmFhYlpqYnUyMU9lUTVWYnZVeWhDQmJnQWZmU2RmUmI1MlVRN3k5QW5leTlzd2NZVmxwRDAtSW82alZReTBHT29tMS1jZ1VKajR4TjJBTWdfMndiQzc5NjVwRFdMNHJJa3VXVzV3YXJnMzlROHBOYWIzTzZ0eExSb3hTS1FIYVFwYlhoendrZURhcWhGOW53SVVsWWxFRDBCVFJhanQ1LVQwOTRscmJjdzZGeE94REZ6NHV6dmxES1doRExNa2wtQmFEcHI1YlhLcUJwR0FUUG1FSmREc3pvWFdMbFE?oc=5",
+      "source": "Republic World",
+      "published": "2026-12-19T10:21:12+00:00",
+      "summary": "Kendrick Lamar Exits Upcoming Film From South Park Creators Following Creative Differences Republic World",
       "categories": [
         "other"
       ],
@@ -1903,6 +2177,19 @@
       "source": "Hypebeast",
       "published": "2026-12-19T08:16:24+00:00",
       "summary": "Kendrick Lamar and Dave Free Walk Away From the 'South Park' Creators’ Movie Hypebeast",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqNVg1anpGSm02azF4aGlEVE4ySml0STc5VHJiQ19hVnEwbVFLMmZKakFwY1FKazZpdU9LQ1BwbWtnUkNhc0xEX1FuZFdaZXI3dFQtRWp1dUhId0ExeUp1RGhlVVZqUQ?oc=5",
+      "source": "IMDb",
+      "published": "2026-12-19T08:00:41+00:00",
+      "summary": "Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone IMDb",
       "categories": [
         "other"
       ],
@@ -2015,11 +2302,63 @@
       ]
     },
     {
+      "title": "Kendrick Lamar and Dave Free Exit Paramount Comedy Feature",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14UGdaTGxuZ2JyamZvUkVZLXpUaVVXMTMwY3AtWTNwc2xER0llNnlPZ2dTUTVPY055S2E5VjMtNVVJN3hBaGtVN1oxcnZCT2ZCMjdkek8ycV95bzdlZ2x2YlZn?oc=5",
+      "source": "재경일보",
+      "published": "2026-12-19T01:51:57+00:00",
+      "summary": "Kendrick Lamar and Dave Free Exit Paramount Comedy Feature 재경일보",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
       "title": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdm5LTy1oR3YxT0lHY2c5c25DTENWZzJGTTFBN3dCTDVKZzZWSWw2clZrOUxJSl9aQ1l4Z0l4SlhlOGdSMTJZMGtXZS11Zy1yYjg1VGMtTGxuUHl2a0VsOFhLUVpoeWxoY3dxdGRRSDh2MTRnampERl8wbFdta1Fpcnc1WEhtUUZv?oc=5",
       "source": "Billboard",
       "published": "2026-12-19T01:51:41+00:00",
       "summary": "In Canada: Taylor Swift, Bad Bunny, Drake Top Canada’s Most-Searched Songs on Google in 2026 Billboard",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "‘South Park’ Creators Lose Kendrick Lamar as Their Long-Delayed Movie Hits Another Setback",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcTJueEppWUtDSkk0dU1pTFNkRUhnVjl1eHBGcXF4M1pkSEtIRHNmMXlQbnRfd0NjYWNPQXFmVnY1VVRWRkk0VjV2dmhIbjZ4d1NfZ1UxM3VUQWtEbVBoY3UwQTFCNF9wOGk0d1cyMFdBVkk4elFJdGJHaXdLdVhxczFhalIzME5QZnFGOHFxTEI1VC1jb2R5MlhsZmJyRGd6enY3MnJKYW1EdTBmeTlYMDJxT1Nud0NLNldzbXZiMWd6SlByNUxXQmpmWkI5eFE?oc=5",
+      "source": "Netflix Junkie",
+      "published": "2026-12-19T01:19:00+00:00",
+      "summary": "‘South Park’ Creators Lose Kendrick Lamar as Their Long-Delayed Movie Hits Another Setback Netflix Junkie",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "NewsBits: Kendrick Lamar, Justin Timberlake, Tamar Braxton",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDNWZMTTE3WkUwcDVpQzVsd0IxZlU0NnQyY05XSUhNQlVmWW1iNGxSdjBfdkhYZHVCU0lxZTVZYVZ2Ti04bUVadWpCZl9Qdk1SLTJlcg?oc=5",
+      "source": "EURweb",
+      "published": "2026-12-19T01:00:52+00:00",
+      "summary": "NewsBits: Kendrick Lamar, Justin Timberlake, Tamar Braxton EURweb",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Taylor Swift Reportedly Has One Strict Rule For Travis Kelce As Pregnancy Rumors Continue To Grow",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRnNkamtfYU9DMFJVOVFfSHNTME5oZUJUMDM0ODJDQVpVdUlkQm5yRi1ZUDVtaTdtdllKX0FsNWY4cGFWaWRDTFY0OVA2ZHB4dTFWXzNLbndSeF9OWEl3TkJUNXFCZGZhWHhxY2ZtT1F3Yk84My11UDBvZElNTzlHMUx6dkNRbk9KVTkxZ3ppaHVaT3dabS1IZVBfV3Q2SmpxZzJEQ3l2VW9mVlpqY1dibEhaNk9IMHVJUHkzWmxhdk1CN05sVzJFNklWYUhWb05lRTZv?oc=5",
+      "source": "NDTV Sports",
+      "published": "2026-12-19T00:39:37+00:00",
+      "summary": "Taylor Swift Reportedly Has One Strict Rule For Travis Kelce As Pregnancy Rumors Continue To Grow NDTV Sports",
       "categories": [
         "other"
       ],
@@ -2038,19 +2377,6 @@
       ],
       "artists": [
         "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "“Welcome to Beverly Hills”: Taylor Swift’s former Beverly Crest home finds buyer",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU1R0SGplbGZwRlVBT2FicTdITU9vX2E0YnVKeThYbEpiRTZ4cEg3SGtRMEdHNkUxVlgtXzhEVGdMR2FVY0pBYWlWM1Z2R01BQ1VDMC0zRmg3dVh3LVE0TWVMUnZrOTVYY0RiMzBQSUp1aGhuNWZ0SVB0TkJReUwyWHZSRDdYYU5mdzQ0ZHJTaw?oc=5",
-      "source": "The Real Deal",
-      "published": "2026-12-19T00:02:00+00:00",
-      "summary": "“Welcome to Beverly Hills”: Taylor Swift’s former Beverly Crest home finds buyer The Real Deal",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
       ]
     },
     {
@@ -2085,6 +2411,19 @@
       "source": "Baller Alert",
       "published": "2026-12-18T23:54:28+00:00",
       "summary": "Kendrick Lamar Officially Exits “South Park” Creators’ Movie After Years of Delays Baller Alert",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Kendrick Lamar quits ‘South Park’ movie, so what happens now?",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXUVVhcFZiZzV2dmd1S19nRWdhNTB6VldtSWdqMHlqOEtOQTU2LVppOF8xX3hJUnpFNU9MVGY2YjFjT2VxeklkRUxSc2MyVHRfWloxWm16V0Z5VUkwWkdrZmh0NURYX19jNXY5Q0FCZGw1Tl94NTRLTWNlbw?oc=5",
+      "source": "Rolling Out",
+      "published": "2026-12-18T23:40:13+00:00",
+      "summary": "Kendrick Lamar quits ‘South Park’ movie, so what happens now? Rolling Out",
       "categories": [
         "other"
       ],
@@ -2158,6 +2497,19 @@
       ]
     },
     {
+      "title": "Randy Newman Reveals Taylor Swift’s Reaction To His Song About Her",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdHduV2JNWkN4eDFsS0xUcWhBS1RZMHJQR2I3eXdJYWJlNk5UbXFfTk9kNUkwRlJXRzVhOWlJNHdseWhMZ3pKb1BqRXgwVEdxVVViY19aWmlnc04xU1A3WW5DY2NKYlhlY2RXV2ZvNXplcHJGX1JWeVpmckJVcEM4V3JTZTFXT0sxS2plN05YRks4MVNvYkxaYTRlMkUzdG4tcmlDckJMS1dWUQ?oc=5",
+      "source": "SheKnows",
+      "published": "2026-12-18T21:59:00+00:00",
+      "summary": "Randy Newman Reveals Taylor Swift’s Reaction To His Song About Her SheKnows",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Inside Music Nights with Post Malone in Los Angeles",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGZELTl4dHZScVd4RnVSQ1dhWExaSGxWZDZtaFhUYnZLTVpTaW9RWUVOcHM5ZGJCLVdwT0w5aFBCcFRWV215a0tVdDJEa0dveFZIaGctRU9DT1pwcXJmZmRzLVZMNHFpbmJIR0JYeTVsU0xidlMwMGQ5U2Roc3pwU0tKQVQ2OTBBQlgxaXhvWFBlMlpSTmw0?oc=5",
       "source": "blog.youtube",
@@ -2184,6 +2536,19 @@
       ]
     },
     {
+      "title": "Kendrick Lamar and Dave Free bow out of the South Park creators’ movie",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCRFpINVVhQzRVUlo2Y0dEMXlhbW5qYTRKMzRZNlpRMTBJc0Rab0F2N3UxMlZFOVk5cXkyTW9VOVdnQ2RSaTBnUEE1Q3lRQ1VE?oc=5",
+      "source": "Digg",
+      "published": "2026-12-18T21:17:59+00:00",
+      "summary": "Kendrick Lamar and Dave Free bow out of the South Park creators’ movie Digg",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
       "title": "Kendrick Lamar Exits Movie From 'South Park's Trey Parker & Matt Stone",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ2sxRnFwRHpZYlNJVXZTZ3NZdGJQUWUzenl6enlqWnVxdXR3MEw5MTZxLWlSdk5HaEJfLUpYQ3VPczE3VHlfc0V1STJDdFVNZDdhS1RNZmpZakZBRTR2Ynh5dk13LTEwazBNZGItWXA3MGtDM2dnbzdENENaSlB4SGZ0RGQ4dDJBbkxDS1QxZjJNc3gtQ0xTb3N2VU5DSnRpd3ZuQl9qcEV3MXhiaDROSXY2N0psRGc?oc=5",
       "source": "Variety",
@@ -2197,16 +2562,29 @@
       ]
     },
     {
-      "title": "Why One of The Greatest Songwriters of All Time Compared Taylor Swift to Paul McCartney and Bruce Springsteen",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOWlIT1UzbjZjbFVTNDQwU0pRMnFXcENqcUYybXJFamlZMFJOQnRaOVhmWXM5c2JCU0FHaG8xS0R5VWNKM2wxa3VfUFNjckRJWUt1aTlxWnlzeklNNEVvWXZHbjNBMVZ1UDU1dE0wNjI4N3lFU2lJVlhNYmRhRmxFaW1ZcFp4czROa3dtQkNvbi1LWDJBRlE5eldDZE1NTThlcV82amNpdjlBWDd6VnA4RDJQMG44ODZ5SG11WE5nVjIya0V3MGFlRGZFV2ZDUmlydF9DRWRDRXlFQQ?oc=5",
-      "source": "VICE",
-      "published": "2026-12-18T20:26:40+00:00",
-      "summary": "Why One of The Greatest Songwriters of All Time Compared Taylor Swift to Paul McCartney and Bruce Springsteen VICE",
+      "title": "Kendrick Lamar's pgLang and South Park Creators Part Ways on Long-Delayed Paramount Comedy",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNW9JTC15ZzhKQ2hIVmVlNUIzeXNBZ05fNkc5eGVETUpzeDJWRzZpNzRPbFhOMHJTZEhaNExULUEyZjFoWEVUQklGQXJEX0toMWFlWXFyQmZMX2thS1pXdU9ISXRFbUR3dkhpUU9iWUJRSGlndV90MUotTWVZMWxISXB6SE1NRkp3eWNtYmczNkd1TEVROFRaRzR0ZWgtYTBYay15aQ?oc=5",
+      "source": "Blex Media",
+      "published": "2026-12-18T20:50:18+00:00",
+      "summary": "Kendrick Lamar's pgLang and South Park Creators Part Ways on Long-Delayed Paramount Comedy Blex Media",
       "categories": [
         "other"
       ],
       "artists": [
-        "Taylor Swift"
+        "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Kendrick Lamar Exits ‘South Park' Duo's $100M+ Paramount “Slave Comedy” Over Creative Differences",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaDF0MkhwWjNOVkZxNHF5TFlwUk96Y2VEZGVrVzZucTNUaVJBQm5QSlRDbmlBeWMybzRLMkhJb2JxdHBCRjRadS1KVWVJZHBLcFZNVGZGNmdsYkdBQ0VwYUIyOUtkcjgxZG1OSkJmTmNZdGFlWXRiMlkwOXFXbDdPSVRPZjVSSnQ3bERMMWdnVGpxSXUxUXNQQU1sOUJfVzVveHA4NEk3VTJ6blNGT3R6aHJBRTlaSW5sYm5tRFpTUE9iUXcyRWo4a2ZMOHh1MW16ai1udWdicHpOdW51Y1BNckoyYmc?oc=5",
+      "source": "World of Reel",
+      "published": "2026-12-18T20:40:50+00:00",
+      "summary": "Kendrick Lamar Exits ‘South Park' Duo's $100M+ Paramount “Slave Comedy” Over Creative Differences World of Reel",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
       ]
     },
     {
@@ -2272,487 +2650,6 @@
       ],
       "artists": [
         "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift and Travis Kelce Once Surprised Chiefs Workers With These Generous Christmas Gifts",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1Fka3U5ekJzcWFQQzRuYkx0cEtySjFuMG51czdIS0x5akQxalBwcTctM2o5UFpXalhNcEJKSGo4R0ZQZVlYYVdaek1hSW85dEZiNGRpbi04cTJaVWQ0cmhtNk13SkNkdl9IWDdKSmlsQmx6TjdKRVVMU2xTZTFiS2t2cHJSTVFmbU5EUEtUNDNueFJsRG5NNlh2ZzJPRDF6?oc=5",
-      "source": "InStyle",
-      "published": "2026-12-18T17:00:00+00:00",
-      "summary": "Taylor Swift and Travis Kelce Once Surprised Chiefs Workers With These Generous Christmas Gifts InStyle",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Randy Newman: Taylor Swift Is on Paul McCartney, Carole King's Level",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdFZhYTlLT3BEYUF2WjhEbTh0SzRMVkwyZnJ0TW9FLTFtNEszbGtacEoyNHVIYkxzb0RrbW1kTVp2ZGxLT19vbUVqMFJVRHhlbnZQSDhlWWhVSXJWLVhCMVdyU0MxQkVpOU5KbnRXaDFnVzRWc3c4MlNIQmZuMEgybERtVmRrMXI5WjV5QjlnbGFfd2xHd1RjNlVvMklIRmZTY3k3aURyNTdBdkFfS3lOVTFsTQ?oc=5",
-      "source": "Billboard",
-      "published": "2026-12-18T16:21:44+00:00",
-      "summary": "Randy Newman: Taylor Swift Is on Paul McCartney, Carole King's Level Billboard",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Randy Newman Releases New Song About Taylor Swift, “Take Me Back (My Night of Glory)”: Stream",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUjhRMnVNUzRWSzZmSFhNVFI1ZndjdmJlMGxpWXE1UHYtSkt1RzVROWNwMUt1MFNabVB1VG1pU0dDMDVDcDNzcHk3TlM5b0l2R0lFUHhtS2hCWlpjZFFXMGxUREdVaXYwdEwzR04zcW9UVVh4VTBkRkFiY1BKQlFtSkhnUWNVSlVwcjVpUVZnSlhXa2ZoM29BQXl6NzJzQmVHUHItLUFiWU12bms?oc=5",
-      "source": "Consequence of Sound",
-      "published": "2026-12-18T16:00:58+00:00",
-      "summary": "Randy Newman Releases New Song About Taylor Swift, “Take Me Back (My Night of Glory)”: Stream Consequence of Sound",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Appears In New Brittany Mahomes Photos as Baby Rumors Ramp Up",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGtYXzFRcVNEVXlLZHpfTFdCYmFaUHNxZGY4NHlSb0dIQXpUUGZMTVBYR3NOOHdvN1hqY1hJdzVpb29FamE4TkprclRfQ1hyYURQbjN2S1BMREh2ZGtycXpzbVR3NXRaZU04dzRvSER2Wm96MHJHWHl2Y2pEMUZNY1Z0NktTdHBUbzNPWTRWMlpLVk4wbjdmMDVnNG9uLWdqQlhiWlVuZzl3SFFSNVNZbmRraTJQdE0?oc=5",
-      "source": "Sports Illustrated",
-      "published": "2026-12-18T16:00:00+00:00",
-      "summary": "Taylor Swift Appears In New Brittany Mahomes Photos as Baby Rumors Ramp Up Sports Illustrated",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Drake Admits Kendrick Lamar Beef Almost Turned Him Into a ‘Recluse’",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQzc1RlRnMWstaHcxUzkyN3ZKOFRPMjFsWkNfdUthTmJ6ZHVYX3Y2WnZ4S0ZpQUFXV0Rqekc4SG1NckNsdFdGYjJSd01HTENoVjQ3bjJRNV9pRnljX2hmdEV5VXEwdGVMWXdLWm1NbG9hSDVrbEhRM05LVnFzb2hsMnRWSDQtQURySWRxbzlRb3dzcE9ocWxaNVdoMUNqRTcwd2JjUkUzSVB3QUItWEFnTlV3ZkJGMHE3VXAtdTRoTG8zc1JUX2hBbkx3?oc=5",
-      "source": "DancehallMag",
-      "published": "2026-12-18T14:08:56+00:00",
-      "summary": "Drake Admits Kendrick Lamar Beef Almost Turned Him Into a ‘Recluse’ DancehallMag",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "No one is working harder for an Oscar this season than Taylor Swift",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEc2Mjk0eDg4NDFZRjhiTWZTMEZicWFNY3VMaHBuN281WkM2U3ZwdU9fdkFZVTlFU0pNazR1NXlQMEg5YU5mOFo5SGpRd2c0aXlfemN1cndwTWJMOGhUZ2N1U2tObG9rYk5XTFZWQnJQcUV5Q2dkQXd4NGNpc282cExGZGM3MmlYdWxBVTRPcVZmQ19BenMxQnVSbDZCWFhMSFhZNHZKOUxKdHROVHJwQlVZdE52NFhY?oc=5",
-      "source": "Los Angeles Times",
-      "published": "2026-12-18T14:00:00+00:00",
-      "summary": "No one is working harder for an Oscar this season than Taylor Swift Los Angeles Times",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Randy Newman on His New Song About Taylor Swift: 'I Wanted to See This Phenomenon Up Close'",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQkhhM3MxTjlPMFI1QXV3VW1vVEdINHZ4NmpYaEc5eVZsNmxYT3pLSDZIVWhkNmxGSTFaUXA3enFWcG9KVnFZclRiWEJnOC1aZ08xQmdidUJKbWlwQVJNUXo4UDJydEtIMUZyc2szckhrYjZ6RFdwcG5OUmMtelcyVFVqYXAtcGR6N29DcDBTSnA2REcxcmdQTU5RaUxfcUNrQjJHbTlqQXI?oc=5",
-      "source": "Rolling Stone",
-      "published": "2026-12-18T13:59:10+00:00",
-      "summary": "Randy Newman on His New Song About Taylor Swift: 'I Wanted to See This Phenomenon Up Close' Rolling Stone",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Post Malone Is Over The Moon To Welcome New Baby Girl Into The World",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPakF4SW8wdGhBSG5zY2E0aVVQZGpvSG5LU1ZOaXBySzhRc1pBU192ZlhzXzlGTVNwbDYtSlRNU2VFeVdzR2VGb2I1TnZzQTdBVnFvNWxiMWRLOHc3bTJ6TFM5c3BTd1lhd1pGajlQNlBFYzFvME0tbktoaTBiSzlCdXBnczhGSEE?oc=5",
-      "source": "rollercoaster.ie",
-      "published": "2026-12-18T13:58:47+00:00",
-      "summary": "Post Malone Is Over The Moon To Welcome New Baby Girl Into The World rollercoaster.ie",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Drake reflects on impact of 2024 feud with Kendrick Lamar, says it nearly turned him into a ‘recluse’",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaEpRa2t4eENFbFdNLWdERWktc2IxOXhWRE5zanY4MDVhYXFVdXRzblBHWF9Ha1VUN0xzejJyQW1TN0Y2SmJSQVZlR2d1Si03cUxfMkY5dWdUd01tMDIxT2F6c0NneXlfd092V2tiYmN4UUdlWkU0VkJqWVBwY1NiMlNhOEFiaFZRRmJLWWxjekg2NkdMZmt5djc5cmVoNkhyYXd0LWg1MkNPRmhZeDdaUnNLa0c2TTgwS18wb2FGcnhmOUltTkdZb0paS182Nm80?oc=5",
-      "source": "The Express Tribune",
-      "published": "2026-12-18T12:41:35+00:00",
-      "summary": "Drake reflects on impact of 2024 feud with Kendrick Lamar, says it nearly turned him into a ‘recluse’ The Express Tribune",
-      "categories": [
-        "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Taylor Swift’s White Dress Era Is Over! She Just Wore a Festive Take on an LBD at a Chiefs’ WAGS Holiday Party",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nZ3NiTkl0SXp3VUxoUTZvQkt3cFNxdVVoVFJIdDZoVlFoaHdSQzNjMTBCcW8tVjlWTGhiMmdrSzg3bVM0bHA5NzYySTFabG9rQklIcUlUQkZ6WEFvM00wNzU4U29DOHlXYjBKREZCWEhmS2UyVDliLWgzX3dqX00?oc=5",
-      "source": "People.com",
-      "published": "2026-12-18T12:30:00+00:00",
-      "summary": "Taylor Swift’s White Dress Era Is Over! She Just Wore a Festive Take on an LBD at a Chiefs’ WAGS Holiday Party People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Sacha Baron Cohen lost Freddie Mercury role as he didn't take it \"seriously enough\"",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTmRZSVZtV0d0Z2l6aUtTYnYxeTNXT2syZUJsMlZWdUxwaHhRWFhvbnEtQmpBelpGMkx4VlM4VTVkRnNoZjMwYmtvYV9WRGhMRld3VGdLUk1BYmZUQzhrV0x0NUZwQXpoU2pvdHZRVWxmTF9sNXlnWnpYZzFSQUxKZ1Y4R0UzRE5LRHVfWWxRVVBFQUthNHBhRTVId0tlWFlvVnlESVNnNm9hZzg4bFdFbzZHcVZSblFnWTRQQnRQbkVwYmZwUG1SOXU5UQ?oc=5",
-      "source": "Entertainment.ie",
-      "published": "2026-12-18T12:29:05+00:00",
-      "summary": "Sacha Baron Cohen lost Freddie Mercury role as he didn't take it \"seriously enough\" Entertainment.ie",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Swapping Freddie Mercury for the world of Dungeons & Dragons",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNEdoWWdMTzVka1dwTURHTE1LZjBtdjdBVU1TSV9mMVA4RlpoMjhTQm9mNjd2WTAxeG9IelRNcG5LSEhlT0s2Y0RCdkZJWS1UR29HVThxbGxWTzUwTVNDazJGQjBLWEN2V0FCSERWZzJWYVA0MlFpT1FNS09RdlpZM0xKQm51S0JEbk5aVk1sYml1OFNCU1d4UlFidUJhSDR1YkZnb0ZUa1FmX3c?oc=5",
-      "source": "SussexWorld",
-      "published": "2026-12-18T12:05:00+00:00",
-      "summary": "Swapping Freddie Mercury for the world of Dungeons & Dragons SussexWorld",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "How Endometriosis Became the Taylor Swift of Medicine",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKaEpyMEJCT3RvaFlvVlNiemkwTWlxc05sU2NkRFhaX3RkbDBPSFRjbFRMQm1UZ1BuNkF1djlNcnZROTdUVERhaDAzb1ZjVW1MSnlSTWYxcjhOTVFTa0pHRVJzMDJaOGJJU29BbkpkdWRMOEl3UlpWSw?oc=5",
-      "source": "Newsweek",
-      "published": "2026-12-18T12:00:00+00:00",
-      "summary": "How Endometriosis Became the Taylor Swift of Medicine Newsweek",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Brian May pays tribute to 'the greatest' following 'unexpected' death",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZWtUSXFkM3FPRUdMblpFQkFvY2l1UkZGRXNvV08tZGh5Q1lvN3dUazBQalhnZExBTmw3RHJZMzNDbGYxajQxMWpoOUlJdFF6TFNPYUFxekExTHo1SXgzMlFiNnRxZnZGNmJKTEJhODgtZ3liTmhOLVZzWG1lS1c2Q2dTem82VlhaUTlv0gGQAUFVX3lxTFBPOU5hVTd3Z25qM0NnTFZMMTQtLW1Qc2hMSUM5cTB6RENJQUhEeUZuYTdaWTBHUlFrTUFYSnRmVkFKRDlJVElSTHpuZzNqeXdnaVp2Wm9xdVFsZkJnemI1dkQ0eHhWZ0lrTVlpdWVDdm5zcUdHUGtsY1poZ0xCT1JtNlBSLWZpcDlTbDVRSm1OMg?oc=5",
-      "source": "Daily Express",
-      "published": "2026-12-18T10:47:00+00:00",
-      "summary": "Brian May pays tribute to 'the greatest' following 'unexpected' death Daily Express",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Queen’s 1973 debut: Why Brian May prefers the original demos",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVEJwYTE2WDllRHc4Q0gyVzZISTNORUhLcENEZUtqVTJnSDFGV1lqclZtUnJhX2lpVXBWRE13QmRyNWxfaXhXQXdmZTdFc1RMckN4aGtTYkY2X01HUWI4UnNPVnpydXNPeWVLRGR0dnR1YW81TFJTNXNUQ0tnRVk1V1RkdnZsc2tfcmx4bnlJeERtZw?oc=5",
-      "source": "Far Out Magazine",
-      "published": "2026-12-18T10:00:00+00:00",
-      "summary": "Queen’s 1973 debut: Why Brian May prefers the original demos Far Out Magazine",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Ohio Commissioner’s VIP Post Malone Tickets Draw Ethics Questions After $250K County Sponsorship",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQUYxYW1IZFBTczd1T3hLTEdDRG95MUdDSEVYMUtDc0t4c3lMY05xaWYxUFU2YUhyVWFwZkFpaTl0UmQ2QURzSzJKcXNaSXY5OFRLNnJSMVo5RjJNNDY3eHZXZnU1ZkhrTUNibi1OS1dGRk9HV0p1U2J5THo3aUZsclZB?oc=5",
-      "source": "TicketNews",
-      "published": "2026-12-18T09:20:59+00:00",
-      "summary": "Ohio Commissioner’s VIP Post Malone Tickets Draw Ethics Questions After $250K County Sponsorship TicketNews",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Taylor Swift’s Stylist-Approved Baggy Jeans Are Easy to Pair with Boots This Winter — Get the Look from $31",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWE1BUUdrUmFxUVE1bS1NVldfd2h2c2YxQnVYck5nWThSdXdzaUpmV1U5ajZCbUl3NjV2VlpHOHhWU2JXNkFKXzVUb0pfbnRNWTBlSERpVjQ0Q3lGek5OTjJDNnFCNU5mNGw4ZVVESXllVUNSRkZoNHVqdXlqRFF2a2dR?oc=5",
-      "source": "People.com",
-      "published": "2026-12-18T09:15:00+00:00",
-      "summary": "Taylor Swift’s Stylist-Approved Baggy Jeans Are Easy to Pair with Boots This Winter — Get the Look from $31 People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Fortnite Winterfest 2026: 14 gifts, Post Malone and video games",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQi1mbDAyQk5vTEUwMnJ3TFVZdW9zQ2huNndZc0ZMcVEwd1I1aXhSRkh1dW8xY0JhREtRRVVVV1JLaW1fLW9JSld0UzV1emdxc1R2TGs1czZ3SElqbkt2N0kzTGZFWVNMbmpRRldoVzhPNjJhNUR1TFEwYzlndWhtbjQtOU9XazYtUHR6SEhBTW5FbGg0Z19oaA?oc=5",
-      "source": "Observatorio Blockchain",
-      "published": "2026-12-18T09:00:00+00:00",
-      "summary": "Fortnite Winterfest 2026: 14 gifts, Post Malone and video games Observatorio Blockchain",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Post Malone tried to give him a beer 😭",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTc3ZENrcFRNZ3hjS0pGTGllNUhOakJSbzhMOWl1ODVzRUNkMmZ4Y05zRmd0eVpSeF94MGo3dTV4MDM4d295UENBbHh1dEh1T3FIaWUzUUhlOThJMm9wbGFKbHQ3Q2R6SmRFd2dSbGNWeW82MnRGZTlwTHRvYjNCMXBvMkUtWmhSaV9rSGNaZG5fU3pFdklWeDNjOA?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-18T08:05:58+00:00",
-      "summary": "Post Malone tried to give him a beer 😭 NewsBreak: Local News & Alerts",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Interview | Queen Guitarist Brian May on NASA's New Horizons",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU1BGTFB4cjRsN0xxZXhjdDJDalVqSUk5QVJGZGd3NGtORE1ncTFlWDZNR0xlZWFXUG8xNUNsamxPbjZXMEVlWTdoM1V2Z2FYbmtoMW5tVDFfLWtUMTU0WHdBa3pNSHhDZ2M0ZWtLQWRFcl9NOHBtV0lVczhmbzZyeg?oc=5",
-      "source": "Britannica",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Interview | Queen Guitarist Brian May on NASA's New Horizons Britannica",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "QUEEN Release Limited-Edition ‘THANK GOD IT’S CHRISTMAS… AGAIN!’ Vinyl – Brian May And Roger Taylor Give Their 1984 Festive Classic A Rock ’N’ Roll Makeover!",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOc25CYWxCMEZKeDBsSzhocFNjNG15UUFRSFRiMHN5aG81SmVmcHlvSVBzaENhTDJ4TF9GdmdMcDFuLVFDTDV5RjF4SG95cnRCLUlaem54ZzI1R0RiUWVVVjhqTWtLY2YwZW1wRWptaDl1TTcwbWJXcl92M3FhZGNhTm4zZ19DZ3VORFdJSWxLazhzMFF1SU5qTHdlQkc4emphcVA0Y0NBU2tIQVg0dHFZY1BteU5NNnctUXQ2ZEZsVGt2Qldnam1UOUhyTVBzZEIwV3B5QTlvaGx4YVVJekNtVUtmLXpkbWJiU0JUSHVxc1pxSDlKa29jSnJZTVFQVzk0MXpQdkt6NGplaDhQQl9Z?oc=5",
-      "source": "theriffreport.co.uk",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "QUEEN Release Limited-Edition ‘THANK GOD IT’S CHRISTMAS… AGAIN!’ Vinyl – Brian May And Roger Taylor Give Their 1984 Festive Classic A Rock ’N’ Roll Makeover! theriffreport.co.uk",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Kendrick Lamar’s pgLang Exits Paramount Film With South Park Creators",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV1NleXl0OEJZV3FPejlwcXV4TklMY2k1MWRpeGhyMWlUak0zS01RQW80SmlITDBLRW5LZm9lLWZJMTRORVRiclRLZVVHYTJlOTkwOHAtZjNtektMSENmanUtMVZRcnV1THhJVV9aYURnU0cyWkZaSUhrcVJJQTdTQS1ZMjk4WVN6S2ZF?oc=5",
-      "source": "AllHipHop",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Kendrick Lamar’s pgLang Exits Paramount Film With South Park Creators AllHipHop",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Kendrick Lamar Net Worth",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUVN5N2dFNUx3Wk45cWhZWG1VcTJaTDVnU1J3OTYwMV9iYTlGWkFuY0tmWmhmdV92WnlLUnl4Y3M2b0lJTU9lQ2JENEpkWklfNXMyOTAycktWb1h0QTJwRDhJM0MxaVJHZTByTTVReUJrUHB0cWs1MFlCdUVjampoZGFJaExHSXlKNlVYdHVXYWRwbnZRMnRKRDBoNA?oc=5",
-      "source": "Celebrity Net Worth",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Kendrick Lamar Net Worth Celebrity Net Worth",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Brian May transforms 157 acres of farmland into a flourishing wildlife sanctuary",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVDJkZW5KZW1zUXNxcm9MdTBvdEFNLVdwYUV1QnpKVlpQMVNkOXVmQlBYUXhuT3lmQU1heUpocTdobklKS0YxempMU0lpWG5XLVl1MnU4WksxM3ZNdGJ3ZzVJQndaQXdDNS0xbXAtalJ6RDFVTU1sVlFPT0lPSUNYVS1CcXk3R1B0RE91VTFmdl9hcGp5X3M0XzdBUjJtOXdQcGg4ZmVRemRKeUE?oc=5",
-      "source": "FlipItMoney",
-      "published": "2026-12-18T05:53:44+00:00",
-      "summary": "Brian May transforms 157 acres of farmland into a flourishing wildlife sanctuary FlipItMoney",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Queen guitarist Brian May began transforming 157 acres of farmland in 2013; more than a decade later, his",
-      "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxNQkQtUnQxeXZfTjROSk9FOXVfS3JDUHBydzV1ZnJoWXN2UE5IamtlN05SbVc0ZEhfQ0I3clBka3ItZkpRbXBOVVdOT3UtUkppdHFYNkdDLUtzOFI2MEx5TXlhSVRNMF9EMF95c0FiRzZ1RlZHeE0tRDJ3RUN0NzRnOXZMTU5fenUxZDZ6OFgtY1dYWE1Fd18zYmVuVDNkbnFQNnFuazFWYU5qSGhlT0VxLUtESFAxVHF1bksxNkRhaGdWU1RXMkEwSlF4ZEY5b2lqb1VXWFBsdHEyVGpBU2tRNS1sWllULVJ2czlEa1VHbTZOSDdQMk1SV1F0ZklubGI2X1FBNklKRHlwa2lNSDAtOHNqa0R1RFNpdnR0Z042cGg4a0xSLTREcTN1V3Axb3YtRmlUaDNzTDNMNnpUa2N5eF9JdEhGT1h6SVBzSkJ6Rm5XX29wai1mVWZCNnQwbkxURmFOczNsbTE1S0xRUzloQ3h4b1NJZXFvaVZrQWUxRXI0NmozdWlkMFI4R2ZWV0ZRa09pWHBqNkpXVEVQSFRtWnRR0gGnA0FVX3lxTE91Y0pSYjR0YjF3ak5KODZWSjk3NG80ZmVjN080ZV9vNjdLc0pIMXJfLVhQVEdtU2ttTUMzRkh2QmZfQ0ZBcjgzbVM5Qjl6azBaVGlmZjlwbDFIR0I3cmJWWlhfVGlMUVp1QVVUTFhaVzcxU1ZlX2kzWDRReG9KNDdiMjZHX1hkbnhONlFMLVJHVGNSZWhhUnpmbzZtcUtsTXdyY3NlV1E1Q3BRY0xBc1gyTWhGQlBKU3hRbU5LXzhaM3ctV3dRUy1QTzhwUVlkY0dSQzZkNVRvOWNEcFYzTlZXdTlRVklfdkpSVmhwMGFXemtCajRjUDAtaEszSDhtcWRYLTEwY1oyVTZMNUJGVVE1T2x1NjRqV2ZqQ3JVU0twT2lnc21aSTgyeXZWX2NFYlIxc2pYWkFDQnJoYkc1TmRVdlIzcTZManRNczlYSUl2d2V5RjMwYnFOcEdrUk1YOEQ5Ym5OeExqSno1N0dvdEwyaVdVazBRS0NobTNHMlBYY1BCUzBUcHNrQWNmS3Y5ZGJuVnpSUDVicE5KalU2WmEtS0owME9yYw?oc=5",
-      "source": "The Times of India",
-      "published": "2026-12-18T04:44:00+00:00",
-      "summary": "Queen guitarist Brian May began transforming 157 acres of farmland in 2013; more than a decade later, his The Times of India",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Post Malone rocks Winter Classic jersey at Mammoth game",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ1ltZ2gyaV9ndmlBYjJHb1VmWmpoa0hraHhaVGJ5aVRBYXRCUWZoNUduUEM3TFoxeVcwdHpVeEx0a1R1dTBiN3UwM3hRbVhtSHp6QUxfSWNEMnktM1Axa1VJSjZqb095eUg0MVFPT3lEZk4zSmpzZDYyazZOdVlkbkcxX0dKR0FZSlJkV2lQcjROOEg1ZjYySDR1ek1WVXM?oc=5",
-      "source": "NHL.com",
-      "published": "2026-12-18T04:40:51+00:00",
-      "summary": "Post Malone rocks Winter Classic jersey at Mammoth game NHL.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Queen's Roger Taylor and Brian May Honor Live Aid Promoter Harvey Goldsmith's Legacy",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OeUtjcVpKd0g0aXRuUFpaZ2x3XzRYQzVWLUdOZkFPYXo1TmRfblhDb0ctX0U3Q0VzUVdoRVhXUG40amp2cUxTc0NSal9lUEtpZE5USlJTNmNfVHo3WHhaczhMN3hFd3NoeWdYelBjczhfcDNoSHZ5ZGIzZmNmUQ?oc=5",
-      "source": "AOL.com",
-      "published": "2026-12-18T03:48:00+00:00",
-      "summary": "Queen's Roger Taylor and Brian May Honor Live Aid Promoter Harvey Goldsmith's Legacy AOL.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Post Malone Teams Up With Gylee Games For Sci-Fi Western Card Game ‘Sundown’",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYXlqRVRxMGw2LUdDcUpXcjdlakg1b2xRQThsajdNb2RqYktpUk53ZEg2UEw4bjdoOXdGemFNV3g5bXE5V2VQUmVXbXh5SncxaGo5S2hOUmVEU01kWWFmNExQT0t2TjA4NEZmalJFZTgyNUN6eWpXWlREN2JjSjhRWDhkTHVuQnBqVkRKM1dhM3pING9hNU52U2dsQXNST1BoNl9iNmk3cV9oZ000Rkg4blFCZFNLQTg?oc=5",
-      "source": "That Eric Alper",
-      "published": "2026-12-18T00:13:39+00:00",
-      "summary": "Post Malone Teams Up With Gylee Games For Sci-Fi Western Card Game ‘Sundown’ That Eric Alper",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Post Malone – Boy Bandz",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3S2RHaDVOUUZUUHVlQXFabGVsbWNLY01DcHNPNzhDRXNyNWktaGdYa1Nwb2hXdVItREk5eW8xY1U1RFdzVmU5WnBDM2NEa0ZJQ2d4YTBQOElGMHdBb3F5SnE2dWN1MVVkZ3c?oc=5",
-      "source": "TrendyHipHop",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "Post Malone – Boy Bandz TrendyHipHop",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Is Coming to Kalamazoo and GRD Wants to Give You Tickets.",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42V1hQVVZ3TWdVOEZXelUtdWdrRXpFd29JYlJIblB6Z0x0Vm5hWHo3VllYQlF3WWFvYjI0OUZpRDM2d0REdEgwSW9taHFyQmhBaVpDWU9iT25JQzRZc2paVWlEYw?oc=5",
-      "source": "97.9 WGRD",
-      "published": "2026-12-17T23:41:02+00:00",
-      "summary": "Breaking Benjamin Is Coming to Kalamazoo and GRD Wants to Give You Tickets. 97.9 WGRD",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Brian May’s opinion on Gary Moore",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0Sm9iLXQyM1BTX25GSVVyNVZOa2FCYkpJQkpkaWJBQ1IyMExweXJ2RTFiZlVZc2ZOYlg3Y1lpdmFEZnJmRDU5YWVodTNyQmh6R2x4djNVWlF1NlNQbXNxQlFMSDVxQUVwZEdTZzNUY9IBdEFVX3lxTE00NnE0Z0F6eFVoMkJlOW1tVzk4VjFUVVBKUFVVMVBGb242SkpnMUgydlpFNFRWNVFzeEdQWlB1TGt5Slc4WEl0eVpzLUcyeVBEbmliSU1FSGd0a3ktdjdUWkEyck13aG8yZzY0bHJEWVVvb2lH?oc=5",
-      "source": "Rock and Roll Garage",
-      "published": "2026-12-17T23:04:06+00:00",
-      "summary": "Brian May’s opinion on Gary Moore Rock and Roll Garage",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Taylor Swift leaves another piece of her single life behind as she embraces new chapter with Travis Kelce",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPelc2OWtSMEtfY3Zra1YtU1pSaFdVZmtEZFI4LWpaREM4VXFkZEJ1RWMtakVIZlZVNWZmbWV5dmFBSFZxY19rR2tfdEZHRlk2VklwdVFaTVlPLTR5NXBOcHk0NXZqMkVibjZzWWRzRUNET05GNVd5NUFBSkNHTktQdUJMT0tmTzBvVmoyQjZKcXJ4bVpWbmNfbm1UZl9tOUYyMTZ0R2JWNThzV2RkcHNWWW15dlp1NjVFWmZIOGcwd2RXMlBVaWRKaHQwRnl3bEg1cnZvbWRad3QyQzlWeEoxT05fbEFYLTNyVzc4WTFZenB2c2FPb3BST2VwLW45QdIB_gFBVV95cUxQNk52dVg3dFg5WHJpalU0UG9vWWt5RFpZQ3g3T0hvWVF4VnZ4MnI4a2NoTi1XMHNsZ3k0eUdhYlJpb3pCXzlKaDFRUnRUZ1h5dFdMWDVObmhSS0JST19fWE5Ic2k0RzFIa0dpMVRkajFWcDZZTUktTm5QTDh6M2otb1ZjU3Z2aDFTUS1JbEJzTUtENmVaVnVrQ3FucW9rTWZuMjVuUjluVmpfQTY2X0VJWkwxaHRCdTh5Z29lSDVoS2dvVllqS19xcldnNDFTUk42VlRGTU10YWMxMEJVMTBJckY5LXZDd2pfdlVsWk1MVW90UW83OEFBOGRRRmtGQQ?oc=5",
-      "source": "MARCA",
-      "published": "2026-12-17T22:02:00+00:00",
-      "summary": "Taylor Swift leaves another piece of her single life behind as she embraces new chapter with Travis Kelce MARCA",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "The L.A. Home Where Taylor Swift Lived While Writing ‘1989’ Just Sold for $6.9 Million",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZUotdjBjZ01zTWtKb05oUkdWMW1sdlhXdWVENi1IajNtZ2Z2M0swdFZzY0hnd2hjT0ZnWGgycHNNTlBBUDZIZkJucjBuSnduYXhEYjdIQVk2SHNMVm03UHBvb1hjUmIyclNRT0tDblhBa2ZGSFNUbDJVb1dzZE5fQmhvWFdfbzVkVnhISDJDYUt3VndXT1lLSjE4Yk4ycTlmMnpHQzhLV0xMTTVsRWgwejdtbi1MckpScl94aTFqd2FTZXR2Z08xZHZ30gHPAUFVX3lxTE5VMUstZFBNWkg1b1FXTktnd3Faajh6b2Z2MG40OEg1OHdMT0tYaDJiYUVJdEtlUHZWRHFLME5xaThsVGhjZWI5MHpid1plUWFwYUswWVlIVW1GNmV3TENUV0NDYXBvTWRTWG01ZUd4R1pkelRjZUstUEFvaEx2alVfa3daS3JsZ0RuUmRNOG4xeDhHb2pWTXpDOE9nYTZldVNLRk1yR29BTG1hMXdNeWozOHNxU2Z3cnR1Y3R3WXA4dXc1azNpWTR0QkNjVEdISQ?oc=5",
-      "source": "Mansion Global",
-      "published": "2026-12-17T21:48:00+00:00",
-      "summary": "The L.A. Home Where Taylor Swift Lived While Writing ‘1989’ Just Sold for $6.9 Million Mansion Global",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift partying with Chiefs WAGs has suburban moms on edge & which sports franchise won't kill you?",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3JPMDZPYy15UkdVaWhxYWZYSzE2RTBEdTFsUWRSbFEzRDJRM2ZneUFic3E4bHZ4NUpXLVMzalBBWmFZSXlKcWJRQXdtN2NySlN5ZUQ0ZUlxUXkxanZjTmNCTTZicjJSZDlxblMyWEZncHpRQVVsUU91RDM0TzFBUUxxVElZSmJ6QkhJYmNpZDYyaXdlNERLQ3A2ZlZ6MmdpQVZVV2lnRkVLcklvZjc3U1RUc1JGN0o3WWZsSjE1UQ?oc=5",
-      "source": "Fox News",
-      "published": "2026-12-17T20:45:49+00:00",
-      "summary": "Taylor Swift partying with Chiefs WAGs has suburban moms on edge & which sports franchise won't kill you? Fox News",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "On These Taylor Swift, Jason Isbell Rumors",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrbEdPczl2TEpwcmthZ0MtdDZ1N1dUNzZNY1F4d0Z4Sm1xZExpWFdjQ1dWSmFyQkVZcFVtRU1TMVQ1TGdnQnRqYVhhUWNNWmlJZUlRZ2pOdURlTUJ1WERBV2tqUDhDWnRzMmN1TG4tSEZRNjZRdG1EdUstZEdZdw?oc=5",
-      "source": "- Saving Country Music",
-      "published": "2026-12-17T19:37:31+00:00",
-      "summary": "On These Taylor Swift, Jason Isbell Rumors - Saving Country Music",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Freddie Mercury soundalike gets 10,000 people to spontaneously sing Queen's 'Love of My Life'",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQTc3S3EwTDRuUGVhV29XakNwREFxSHVHWjhsSTdObWhVNDF3eWNoV2lleUgyd0s2Z29fMXRZSEVsUUlId1dJYXRLcVFLSUF0RF9mMTg5c1luZ3FHQzROekpRbi1xN19xbXFXNC1PbDJDTmpEU21YYjk5WFNfNXRtMkJEenktQUlFQm9TdV83UktVclE?oc=5",
-      "source": "Upworthy",
-      "published": "2026-12-17T19:26:04+00:00",
-      "summary": "Freddie Mercury soundalike gets 10,000 people to spontaneously sing Queen's 'Love of My Life' Upworthy",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Brian May ignored Ian Hunter’s career advice — and he’s glad he did: “It gave me my life”",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeHN2dlNTSXNRNlRMd0xLYTc1ajRfN2FxZFJid1FlUEQ0SFJ1aDB0dWpjZ1BMaXM4MmVYWjJaZFZob1JBZlo2VDlfUzlTZWNjdER3b09oNkk3WDFoN0dJNDNCSFZETWVoMGdwakJ4Q05pS3V3UDJWOWlnMXd4cmlKVGxNY3R1UF9kcVZ5VTRnTzVmd3E1anc?oc=5",
-      "source": "Guitar Player",
-      "published": "2026-12-17T19:14:45+00:00",
-      "summary": "Brian May ignored Ian Hunter’s career advice — and he’s glad he did: “It gave me my life” Guitar Player",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
       ]
     }
   ],
