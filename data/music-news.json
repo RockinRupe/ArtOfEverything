@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:03:52.799737+00:00",
+  "generated_at": "2026-12-30T19:39:09.395405+00:00",
   "days": 7,
   "watchlist": [
     "Post Malone",
@@ -31,19 +31,617 @@
     ]
   },
   "counts": {
-    "other": 153,
-    "tour": 2,
-    "new_release": 2,
+    "other": 145,
     "awards_charts": 2,
+    "new_release": 2,
+    "tour": 3,
     "legal_drama": 1
   },
   "stories": [
     {
+      "title": "Travis Kelce's Favorite Christmas Gift Was Not From Taylor Swift",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX054QUNIMkEtbE9rSTVBTFA0cHU2ZHRqT3dlZUpmSExiVUJlQ0ZqY20ya3d5bURlc2lGVTRXdUNyU1g2RGFEQ1RrdmFmQ0diVEMwSjk0T3Mydi1UcTQxNWlqZjJzMmRpTnV0SERYR3Brcy16YldfUFExeXc4dm1qZ3NtdG5yWGt1VFkxNFV0TllLeGxZT1p6Z1JwODg2anlyaXpyN00xM1FLWlRtcURaUmtR?oc=5",
+      "source": "SheKnows",
+      "published": "2026-12-30T19:18:00+00:00",
+      "summary": "Travis Kelce's Favorite Christmas Gift Was Not From Taylor Swift SheKnows",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone and Alesso Headline Delta Center's New Year's Eve Bash, but Trains Stop Early",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQlYwaWtidXVQdmsxZERoU1JKbFBXQXFWU0RibGh0OFMxX1c0Qlhab0hNMjk4ZEtCZkdNSnJ3X1ZmNzNzZEZaNVJZcEo3cS1SUEE5MUhYLUhmemZMbVIwdmppb3lyRVBFbHRubllPVlo1TENuOHFLZ19TN0FkN3BrbGxSSmtqOEFUWEVwQXpORzJQZkVnaGlBb3Vvbmw0aEFGQmczSlBlQVg0VUY5T3g5VWNhSjFIUTRBV1E?oc=5",
+      "source": "Hoodline",
+      "published": "2026-12-30T19:02:21+00:00",
+      "summary": "Post Malone and Alesso Headline Delta Center's New Year's Eve Bash, but Trains Stop Early Hoodline",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Travis Kelce Details 'Sweet' Gifts From His & Taylor Swift's First Christmas As Newlyweds",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNemxCcjdxcFBNemY0WWFHVm5xOERIOGdSeUlncFFsZXRtU19tYlozOG94ajdEc0o0NWhLcUtYc0k0UHY5VjhkUUVXLUR2Q0FXRXRnS1A5UWk2NkJnZlVFSG5tLXZIeUxxZEY2WFZDUVoyUm1ZNGppemwtTzFCSURzcnpCUW9RSHhHNHp1ZHA4dmE5Z084YzhORzdrM0pIZ1lnQ1I5SjNMVkxnOVpfcHlrbXdCTkg0ZzlZX3FjMmVqVkgwaTlUOHJqUENqSk1kUXp3Wnc?oc=5",
+      "source": "Rip City Radio 620 Portland",
+      "published": "2026-12-30T18:51:00+00:00",
+      "summary": "Travis Kelce Details 'Sweet' Gifts From His & Taylor Swift's First Christmas As Newlyweds Rip City Radio 620 Portland",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce reveals 'sweet' Christmas gifts he and Taylor Swift received",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM0x1eVJyTzZpVlJGQndKZjNKckhHSXc2eEFhNk5PbTU0SU5lUjVjUzNnXzNtSW5KQWplc2t1NFBRbEdZdnpERG5adjZyRk9sVE1qdUw2WDVHcE01VGh3S01oNTZmNEs5S2F0R0FvY1pHZjlETmp5bUppRnZBZHQ0RXZmcDhMMzE4dHJmRDM3TW83dEFuUnhrdWJFZ1FqLTZOeFNBLVdDck5MdDFwcTZCbVIyTUJSM3NXb2c1aUNlczBReEVMOF8wbnFaTzU5RlU?oc=5",
+      "source": "USA Today",
+      "published": "2026-12-30T18:24:00+00:00",
+      "summary": "Travis Kelce reveals 'sweet' Christmas gifts he and Taylor Swift received USA Today",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Nikki Glaser hints at Taylor Swift and Tom Cruise jokes during 2027 Golden Globes",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZUV4X2hzam9oazhBbnMyTUdfNXA4UjFJc3E3djh5RThoTW1sdXA2TEJUbUNUTUtHZjVQQ3QtblRWT214UTBGa3RCSUxtT3FHenRKYnVUUGhURjB2cmZfbE9oVTNPOWRDZE5FWUJjRjdBdWM0RjJCMDRrdkZ1THZ6d2tYWFhFbGUtcVRPUmJn?oc=5",
+      "source": "Entertainment Weekly",
+      "published": "2026-12-30T18:21:53+00:00",
+      "summary": "Nikki Glaser hints at Taylor Swift and Tom Cruise jokes during 2027 Golden Globes Entertainment Weekly",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce Reveals the ‘Sweet’ Gifts He & Taylor Swift Got From Family on Their First Christmas As a Married Couple",
+      "link": "https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/",
+      "source": "Billboard",
+      "published": "2026-12-30T18:05:51+00:00",
+      "summary": "\"Papa Swift got me a good one,\" the tight end shared.",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift and Travis Kelce Christmas Gifts Revealed",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8td2xzQXlNYTRtRTVDREhmNUxRX0FrV3JvU1ZPMDg1cF9zYkQ3aGtRQzhjQVZ3eUp0ZFRn?oc=5",
+      "source": "Howl.Link",
+      "published": "2026-12-30T17:35:51+00:00",
+      "summary": "Taylor Swift and Travis Kelce Christmas Gifts Revealed Howl.Link",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce gives shout-out to Taylor Swift’s dad ‘Big Scott’ for this Christmas present",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HMTFiUGNUakhPdFEtc05Da093amRYZXRjd09zQnNmTjdKb2VPYTNWTVkyalRQWGlqN3duLTUzclhZakdzaV8taE5BVE5zTWpwSmpKb21FNE1wQ2U4Z0x2ZDBZQWdRU2NXSGxFaDBSejRvMk9JSmF1NmwzZw?oc=5",
+      "source": "Entertainment Weekly",
+      "published": "2026-12-30T17:17:50+00:00",
+      "summary": "Travis Kelce gives shout-out to Taylor Swift’s dad ‘Big Scott’ for this Christmas present Entertainment Weekly",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Kylie Kelce Jokes About Taking Her Kids to Stay With Taylor Swift and Travis Kelce",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLUlqaVVfWTBzM0tKQkpnR2JwU2phZ19uLUlQQ0xGbTVYVWlMc2cxQmh3NkV2RktXZlAyV2ZqNTlMUEFxRVV4SERBX1RySnQ1M3pCQWNoZlJheW9ISzRfSVJFYnlMNVRjYzJja2YzWUgwMFd5bXhQdXdOb3NzNjExeW9Xa3M4dw?oc=5",
+      "source": "Complex",
+      "published": "2026-12-30T16:55:10+00:00",
+      "summary": "Kylie Kelce Jokes About Taking Her Kids to Stay With Taylor Swift and Travis Kelce Complex",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce Reveals How Taylor Swift’s Dad Won Christmas This Year",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPamtqZXg0NW16djRPTllIOU80Uk5semJxRWo0eUtOZS1rNmJlYnRvX2NEQXBucmpnRmVkYXdMa2hsN1B2WEtwZUlkZjhRU2ppYmlFS3Vua2E2amRiMDhsZzBwTmhJdE5wbHM4NVF1N2pfUVJva0hXSDZ6YVp3WjkyVk1OamdIQjNsMXc3aXNjTUhXUQ?oc=5",
+      "source": "Complex",
+      "published": "2026-12-30T16:36:05+00:00",
+      "summary": "Travis Kelce Reveals How Taylor Swift’s Dad Won Christmas This Year Complex",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Recapping Travis Kelce and Taylor Swift’s top-7 moments from 2026",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdnVmd2YzUWhSUHE4Sk9jZ3VzT3p0RlR4U3RzbmlzazdnRDZjWFBueWtWOWp0YVJ3Z21rbEswaktGQllXYTVHX2lEREhGMUhWNGozT3kzc2ZuLXQyWGFmZl9uZEo1RkRVMDRsTmVhWVZQZzZaLXNzLXRFOXhRbno2alNHZFhhOXhzQnRvWnV3c1lrUdIBkgFBVV95cUxQaWRGS2F4Q2ZVeXdGSERRYUVlMnJxRTBla2lkbk00WThYQnNxTzlieXNOSU1OUFNrRDlJYmNPZk0tOEhxMWliMzd3RmVCWnYtZUJVdHpYd0lGSlRlcF9ZbVNuRHVxbXl6VDE3ZmU0enkzUnB4RVc2VzY1SjJZM3ZfWjhob2tlNzZBNUdCNU5KZFViZw?oc=5",
+      "source": "Kansas City Star",
+      "published": "2026-12-30T16:26:09+00:00",
+      "summary": "Recapping Travis Kelce and Taylor Swift’s top-7 moments from 2026 Kansas City Star",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "The Christmas gifts Travis Kelce, Taylor Swift got to celebrate their marriage",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUnFyMk5sWWhudHQtYjVKN0ljRjVJQVZ3TEptak92cThOaXZzR1p4aHFsaWdtTTY1dHdJQ05lMmpvM2cwVVdnRGRTdUcyN29qZ0xyYXFxQzNfNTBjT2Z6VlJsTC1BRjhGZ1F2amI1bGNTeTVCalFyUHNkTnQtQlNiWlluMC12WDF4RmV0WUJsT0xVdmhXZGh3TUxhblcwdEZDYUItTHZxd05TeUdaWVRmZHBOa3ZlUQ?oc=5",
+      "source": "New York Post",
+      "published": "2026-12-30T16:22:00+00:00",
+      "summary": "The Christmas gifts Travis Kelce, Taylor Swift got to celebrate their marriage New York Post",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce Reveals Sweet Gifts He and Taylor Swift Received for Their Marital Home",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGRCNDRHOW1OYkY1d1B6RUlkeFNBSWZaVjNXNVBhWUMzR3JIS0Z5bk13WmdqTW9GY2w3ODhvWFdjRnVvM0p5SkxETGtIUEtGRGdONkdqd2xPcDMxa0w1d0JjUnJtMmZXejQ4R2l0a01BQk1aMTdYekp2d3lUV0lUdlE4OXluSXBWak9CWnBtdlBLekVKM2NRS2JEVVF2SGZscF9zdGZFRl9LUQ?oc=5",
+      "source": "Realtor.com",
+      "published": "2026-12-30T16:06:53+00:00",
+      "summary": "Travis Kelce Reveals Sweet Gifts He and Taylor Swift Received for Their Marital Home Realtor.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce Reveals His Favorite Christmas Present—and It Wasn’t From Taylor Swift",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMnJOeG4xMUZYN2FSRHNPZ05mQWNVeEgxemwtY0xLZ2pJLVRUT3JVTHNkdmE3MGZueVNSWHluVFhsN25kNkNHMGJvTmI4QWhteTJnUXVyNlpnN0NJa1JielE0bHp4UGdxWnlsSWV0NHUtTHI2alJrbWxycGpNa21TTGZCeW1SNXR1YlMyY2JWUklmN2hibWdoWkZoRFRGQmR0VkYtdXhVQlU?oc=5",
+      "source": "E! News",
+      "published": "2026-12-30T16:02:00+00:00",
+      "summary": "Travis Kelce Reveals His Favorite Christmas Present—and It Wasn’t From Taylor Swift E! News",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "What did Travis Kelce and Taylor Swift receive for their first Christmas married?",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNkxLeE1FeDdnYnFpb011LXBMVml2ZVFGYi15ZV9KWS1kNVpOQkctZTVmcmh2d2tyWE4wWnNBbmtjbTNFd1EzYVp3ZEQ0VWE4SWZ3cnA5MkQxMElReUJGSHVPZ0JidTh5U1lfU21VVmhNdjFwX2tHbEUtWEstaGF3MzhNQnptMkV2ZFZCZ0pLZmFXcEt3SjZTZ2dwQnpnalFReVM4?oc=5",
+      "source": "HOLA",
+      "published": "2026-12-30T15:50:05+00:00",
+      "summary": "What did Travis Kelce and Taylor Swift receive for their first Christmas married? HOLA",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce shares heartwarming Christmas news for he and Taylor Swift",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KN1VWT3FzQTl3OGxMV2hEYU9sUWVBNUtpajBfc2xjbG5Fby1tTXE3ZWozQ05JTmdGRTcwMjFia1FFVFF5MHJvLUxqRWRteENweFVIYzBKOEotMUFSSzU2UXNldzc2c0UweHU1aFJpemRZTFE2V2d2M1gtT2ZYTU0?oc=5",
+      "source": "The Comeback",
+      "published": "2026-12-30T15:40:23+00:00",
+      "summary": "Travis Kelce shares heartwarming Christmas news for he and Taylor Swift The Comeback",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce reveals ‘awesome’ gifts he and Taylor Swift received on first Christmas as husband and wife",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbDE0Q25KRURUcGFlbXNsNkZXczdRMjJYMkpFOUU2UFgyanlhbC1xS2pVLTY0dW5lc3BxU2FvNXBiVV9CVFJGTUMwZ0NuekpFT213WW1WVC02ejBFQWh6MG0tTDFTNzQtWXRsU3JLcUh0bmF0MFlhWlJjeURNbEdzaHBCOGJUT0dzNHVCMkJTQ3F5N0t0b2dFQWZKNHJzS2ZsUkZHM0pKMTJPdkxHa0EtV2ZyN1UxV2hvZC1hVmxJVk1wTnRaUUZISlFtb0xCcjhw?oc=5",
+      "source": "Page Six",
+      "published": "2026-12-30T15:14:00+00:00",
+      "summary": "Travis Kelce reveals ‘awesome’ gifts he and Taylor Swift received on first Christmas as husband and wife Page Six",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce Reveals 'Awesome' Christmas Present From Taylor Swift's Dad",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd192Zk12a2NjbmZic1N0M0NYRHJiaTNTOUlQcHJ5aHhjanFKanBZV2RTSy1yQ2Zscmd4LTg3N1pJVmcyQVpYczQ0TDVpelN2b1VudkNwXzFfQzBBNGU1dXdJa3l6elRWSXdnNmc2cjlVWklfQTI4MWJHUTNheXV0cmJB?oc=5",
+      "source": "TMZ",
+      "published": "2026-12-30T15:10:58+00:00",
+      "summary": "Travis Kelce Reveals 'Awesome' Christmas Present From Taylor Swift's Dad TMZ",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "The Adorable Gifts Travis Kelce And Taylor Swift Got For Their First Christmas As A Married Couple",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT21CLTRYal9QZWZwOUctMEI5U3FrM1VtMFU3TWFtc1lWemtwSmw5bTQ0Z3pXMzBsbnNwQ1hybmdEYzRwRllMOWs2bEFSbzZhNXJCSS0wT1JXRFdscmhEYkxITlRqR1VoWEJ0QUgxSU82TlZXeWRILXltT1RuV0llMnNMMDBQT3dQRzVZY2tVWFh2X2xCaHFGYWRhemhfMjhCeW1BU2J1OXlnSlRhNTlZT09xUmg?oc=5",
+      "source": "Cinemablend",
+      "published": "2026-12-30T15:04:02+00:00",
+      "summary": "The Adorable Gifts Travis Kelce And Taylor Swift Got For Their First Christmas As A Married Couple Cinemablend",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce Reveals His Christmas Gift from Taylor Swift’s Dad",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRy1fdm9WSENodmhZamxaUl9kUjFnRm5Fak9FMFJ4UENDSUpZZzVydlZTc3RoUWx0OWVWSjI3alBncFFtZE05MXRRTGVhVmRfUFFMSWRsMFVHYkdmMWd4cWdqckVBb3d2MEN0NENheUxEcS1GaE0xRW9wNlNzOWlEaUtmeF8tdVh3dGlZUlNvNVQzVTdqUjVzZjlFVQ?oc=5",
+      "source": "Extra",
+      "published": "2026-12-30T14:54:02+00:00",
+      "summary": "Travis Kelce Reveals His Christmas Gift from Taylor Swift’s Dad Extra",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce Reveals What He and Taylor Swift Got for First Christmas as Married Couple",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNanhGM0dMbTNoc1Q4SWV0UWFYaU5GakxpUHVhUG9TMHdZNHN3YmJNVDFvRlh5ZHZ5NktNZzVWNnBKM0VUeU11eE9hUE10YkNvT05LNUlfWG9VbFRuZEd5dmNmZTJqU2VXVkZGQVF3Z0xIZjM4WGJ0SUZpcktLRDhvOU1QM29qM3M2R18tV1dwMVRVUEF2?oc=5",
+      "source": "InStyle",
+      "published": "2026-12-30T14:48:06+00:00",
+      "summary": "Travis Kelce Reveals What He and Taylor Swift Got for First Christmas as Married Couple InStyle",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Queen guitarist Brian May believes aliens would prioritise saving animals over humans",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObE80clRNTGpBbkxoWXJGTkZIMURORUE4OGZkeFAyYWhGV19DdWw3NHhYSUlmMUdFMm1COWJjd3lQTUMxRG5Hdko5cG9XT1g5bzUzNFJNNE9CdmxNdmI3ZklNam83bnJFNVZOWTZ1NGlZcDl6M3RMeGROQlE5Q3VSWGJnblRLNi1nX3JvVDl6OW5kU1RhWDV2bzlZaHZoaW9fOUdhLXRmWGhxcDExbVpKcWtVdzFNejh1NUdrZENWS3NNV0JKZ0c5UU5YaDU?oc=5",
+      "source": "Contactmusic.com",
+      "published": "2026-12-30T14:15:00+00:00",
+      "summary": "Queen guitarist Brian May believes aliens would prioritise saving animals over humans Contactmusic.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
+      "title": "Taylor Swift, Zendaya and Lainey Wilson top the celebrity weddings that defined 2026",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzA5UVdvb0Z1VXg3ZXo5V3lhUFlvb0hDUUs4bDJkbnZvRGxFcnRWSFdlQkJBTHY3WXUtVjdyS283bXNHWUZxdmoyN1labnZ6WV9wMGxJRWl5dnJVNTlldTVnQ09iY2FpOGJGb2xzdkJfZVJ5SjRSbVNKSTZSYXZiU2JQcnA1Y3dBMjN0VF9kZ0ZXN21mbnduUl83WVdNMGxJQkdTX2lsemxBb2pC0gGyAUFVX3lxTE9KWWh1SFRHS0VUdl9PdGVQMEZ3X3dlajRUNlBPN2lTTnlkMW1wRDFGdkQ5eXVISmFwX2RRR2wycjZJbHlBaXk1RGlhb005dXg0WURuZHFpLUhfeVZ1Y2tEUmYycUU5eU93WUwwQWtuc1RScVRaWUxGbUNQS0s5U0RRY3paQkVJYW4wRjhrREZIZ2RqYzd6Z2VRdWNjcnVtclhNUzAwT3RSTTA1RVFyT1ZqRWc?oc=5",
+      "source": "Fox News",
+      "published": "2026-12-30T14:00:13+00:00",
+      "summary": "Taylor Swift, Zendaya and Lainey Wilson top the celebrity weddings that defined 2026 Fox News",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce Reveals the ‘Awesome’ Present Taylor Swift’s Dad Got Him for Christmas",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWE0U2hJdDVxNHlkZVJzeWNwUjRfaDI2MmRRcDRUMVVvSVB1NmUzMWJvRGZqWDMwMTEyd0ZVdnNScXB6ZEhVZzFreTMxQ1lZSG9SbjJPZ0NkLWpVQ2xkeHVWVTlxVXFESW5ObktYay1NWjRZZnVITVBXYjEyVGgzNWpndHpGQVV5U0R1bmpsdF9SM0hCY2xlTVh2MVM4WGFRRXM0eWJB?oc=5",
+      "source": "People.com",
+      "published": "2026-12-30T13:50:13+00:00",
+      "summary": "Travis Kelce Reveals the ‘Awesome’ Present Taylor Swift’s Dad Got Him for Christmas People.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Travis Kelce Shares Touching Gifts He and Taylor Swift Received for Their First Christmas Married",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmpBdGttMlR3UkpyX185dUJjSy0xTUMwNk14N05rSjdJQzFIWk1BSHdNU3lvbkRmVUstYzhTT2xLNUN5OWhBSjhWcWh4VDlzU3BOR3RYNjE3QlR2MnRQUld0dFFQaXBMNTZaZUE2WDVtSDBTVnc2c0ZPWDl6VGJKaXNnYjFhcEQ1UEpqcFczVGJiUV9yWUxlSjJjZXZRaEhPQ2hvZVNObG5wZ1NsWDZqYVpwcElYRVV0REVaUFBtSlotTGs?oc=5",
+      "source": "People.com",
+      "published": "2026-12-30T12:22:42+00:00",
+      "summary": "Travis Kelce Shares Touching Gifts He and Taylor Swift Received for Their First Christmas Married People.com",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift’s dad won Christmas, giving Travis Kelce the ‘best’ gift",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1FUYTVMZ0dQRXd0SkszQ1pvdVhLMHpSZm5KN0h6RlU1YVZSTVM4WFltdUtiTnlDV3lzTTl1R3JWWm8yZnRVOGN4MXVnNGpBeHVNM2t2NFkxRkllM011a21NOERDdklCNFBIOHJ1b0t3a2NsTWlZT0JFRnZldVlHVXZ5TUtvMnQxTFdZ?oc=5",
+      "source": "Yahoo Sports",
+      "published": "2026-12-30T12:05:43+00:00",
+      "summary": "Taylor Swift’s dad won Christmas, giving Travis Kelce the ‘best’ gift Yahoo Sports",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift’s Reign Could Face Its Biggest Challenge in 2027",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ2VRMGlKZlp3aG9VeTl0dzZCV0x3QmlFZ2NiVnl2WVM3MzFpVW1xM2ZzZThCM0VLYW03WjJiMmtBTFNoaDdHLUZKZlYzVzVmMGtrdTNmOGIzbDhwWkg4WUNYX1BUZnR3ZFFISVdLQk5yQ2J2Uk1zdXNrZ0loZUlkV1dPeUxmeE0wMUZnOFVn?oc=5",
+      "source": "Newsweek",
+      "published": "2026-12-30T10:00:00+00:00",
+      "summary": "Taylor Swift’s Reign Could Face Its Biggest Challenge in 2027 Newsweek",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift is bringing big business to Kansas City",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVjcwS3hEQ0xlbUJfczIyR0ducVliTVhxbnJHMExfdTUyRWV3RWN2M1VPS29aMERpZ0VYZnlPLUJuODNsc3RmRDV6SWZkRDg0aU9BaFN3N1pwNTYwME11dGhES1FiQS16LWtHRTRuMFFMMnVtRUE1TXRPcG9ueTJKNkJaX2I0NFVzQVRkNXRtazhJdHhKQjlxdVE3VDJSanNENVhLQURGWFNSVWtxZ1HSAa4BQVVfeXFMTlY3MEt4RENMZW1CX3MyMkdHbnFZYk1YcW5yRzBMX3U1MkVld0VjdjNVT0tvWjBEaWdFWGZ5Ty1CbjgzbHN0ZkQ1eklmZEQ4NGlPQWhTdzdacDU2MDBNdXRoREtRYkEtei1rR0U0bjBRTDJ1bUVBNU10T3BvbnkySjZCWl9iNDRVc0FUZDV0bWs4SXR4SkI5cXVRN1QyUmpzRDVYS0FERlhTUlVrcWdR?oc=5",
+      "source": "Good Morning America",
+      "published": "2026-12-30T09:46:25+00:00",
+      "summary": "Taylor Swift is bringing big business to Kansas City Good Morning America",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "What Does Taylor Swift Have to Do With HBO’s ‘Harry Potter’? Paapa Essiedu Reveals Surprising Connection",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwSVVnVGhaM0QyNG0xUmJkbENiNW5yemFjVDctSnFLNlQ3MC1nVG9Jbl9vRUlNbXRsZ0dSTXdrSFk3WkF0MVlYbHFkVVpSRFZIM05lY3I3bm5FdjVSaVNuTk5WNHlySkQwTG9TUERYLXlzRks5SV9MTlpaZllkNEU?oc=5",
+      "source": "Parade Magazine",
+      "published": "2026-12-30T06:48:35+00:00",
+      "summary": "What Does Taylor Swift Have to Do With HBO’s ‘Harry Potter’? Paapa Essiedu Reveals Surprising Connection Parade Magazine",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "The Taylor Swift economy is strong in Kansas City. Her love story with the Chiefs’ Travis Kelce has created a mini industry for boutiques, hair salons and even a look-alike.",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnBoVFJZSnItUmVKSGpvQm96cU5uVWdtQ3dhZHFYbGo4cE10bXI0QWJTYm9ybDViUDdVWmN3cjBrcVl1blBacHJjNDI4Z09NOE1kdFBqN0xuMkZRWkplR01LcDY3OGZ5R3FQSk90aEd3TXlFSGRCMUZNNlpCVXVIdTJPMERNN0w1YVp2U3IteXpBRl9vUnM3eHdQUk1GcF9RTS1QX01iNFNfQ3ZSbUx0OHl6a2piSFFEUUVORFRQTzYyRWZ0Y1hackQ4YVhxQmctOE1r?oc=5",
+      "source": "Facebook",
+      "published": "2026-12-30T06:34:23+00:00",
+      "summary": "The Taylor Swift economy is strong in Kansas City. Her love story with the Chiefs’ Travis Kelce has created a mini industry for boutiques, hair salons and even a look-alike. Facebook",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Ronnie Dunn Reveals What He Told a Young Taylor Swift Long Before She Praised His 'Sage Advice'",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY0FDSXZTZjg4aEd2Y0ZkQTA3ZVJLQlVUZGs2QXNFMWRvWUxOV1VZdU5VU0JrUXhMUDk5SGg5Q2JhblZhOHBfbVdaTThDby1GZnNscWlQZkI1N3BLZ2Q4NXBvVGg5ZWVidW9DRmZJdmRnRkRsODFjYW9CaUZiRTVubkF2N3R5WFBRMmlFdFR0LTdSUkx0QldNVF9iZGh6UFh5cldmMFUxcWZXTnFjSU5WSENOWUluWFhQVXBCWE5odnRaX1VYbFNn?oc=5",
+      "source": "Country Thang Daily",
+      "published": "2026-12-30T04:37:46+00:00",
+      "summary": "Ronnie Dunn Reveals What He Told a Young Taylor Swift Long Before She Praised His 'Sage Advice' Country Thang Daily",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "How Taylor Swift dropped hint she might have secretly attended Chiefs-Patriots game",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbXhkOFBLTHF0LW1HNUlWMTlTczdaN0dnVzBXMHBfVlFMSWtlUk5qODRiTHZ3Um5yWUZTM25FOTFqRFVxc2swQVptbVpTZGJiUGkyZVZrXzU5djllWVUwUVh5T1RiSTlpekVNQ1RJUngzcElnVW1RSmh6Ylp4S0xucW14cm9Bcm9MNTFMdjVqMHF1MmZPd2JsWVZrMmMtYnNjOGsxanI1YmlnT0gxakxrcWtrZWFQLUIzWTJkRUtxUEhRLXhhaHdXOVZncnlHWFJLNjdPSURrcDFENmJLM2tpZC1uOTRhMUJXbWxnajZGNUZodFpV?oc=5",
+      "source": "Sporting News AU",
+      "published": "2026-12-30T03:25:48+00:00",
+      "summary": "How Taylor Swift dropped hint she might have secretly attended Chiefs-Patriots game Sporting News AU",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Breaking Benjamin Took 'Something Wicked' To No. 1 (2026 In Review)",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLWZVZEtRUWNEbmR5bVY0cTM4V0dOakVGcjN2NFhMU0M1NjZidDZ1Y2ZlSFJ1YnBTX3RLWTlBQ0ZLemVMVUtDSklJQmdUb0k5WWNGdVRnQU8yM0x0Q25jZlRPOXF5U2g5dHltZEhkbEZUWkJ0NlBqeEFIeDFDMVNkVW5EZ1pUdndPLVhYdlZJMUJMQUJMbjFnSmIxNzN0SnNEcFAyRkwyWURFbVE?oc=5",
+      "source": "antiMusic",
+      "published": "2026-12-30T03:19:46+00:00",
+      "summary": "Breaking Benjamin Took 'Something Wicked' To No. 1 (2026 In Review) antiMusic",
+      "categories": [
+        "awards_charts"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
+      "title": "BREAKING BENJAMIN announce highly anticipated new album ‘Endless’",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVN4ZVFkVzM1ZmdkX0h5bkVqdjNQZ3dDOUZzSDJBM0E3TEI3bUM3Z0cwbmhsUXNsNVBpdGZsdUNEcDhHVWpMbVJkaDhhQUxKdDdrT3NDYnVqRVdESnBxUGhSbFFZUy11Y2V5QnhrT2hkY2psQlNXNDFTUzdCTHM5N21mQjEwdGZhOEhGdlFmZjFHeTBsdkJKVC0tckN1NE9YcG5n?oc=5",
+      "source": "Metal Planet Music",
+      "published": "2026-12-30T02:24:10+00:00",
+      "summary": "BREAKING BENJAMIN announce highly anticipated new album ‘Endless’ Metal Planet Music",
+      "categories": [
+        "new_release"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
+      "title": "Kylie Kelce Shares Nicknames She Uses for Taylor Swift & Travis Kelce",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZk4xNldhZmZuVzA1NDRkMkxoampvdXRUZm95d3F3ZU1kZVNIYVFSdnU3LV9KdzgwbnNjN3g5UlAzbUFUbXRzOVR5N09VbVNOSVZ0WDM3SDJpNjBaOTg3MVlwTXUtWV9oZnU5TWMxNjUyQkxLeVJyRnlHcS03TndQaVA1MDJxTmhIdlh5UTJtNkt5QVpIRE1FdE4zRU5mRDBvTXk5Sg?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-29T23:21:31+00:00",
+      "summary": "Kylie Kelce Shares Nicknames She Uses for Taylor Swift & Travis Kelce Yahoo",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Kylie Kelce Shares Special Nicknames She Uses for Taylor Swift and Travis Kelce",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeW1ES3FPbnQ5NmgycGxXaVlWZHFwX3ItWWN3MTVYRkM5cGFoaHJjQ2JNNXZzUFVGYzdtcFNCZmc1azVxaXpLQ2hDODgzNTZiWTdzcTg2YjJuM1dUdnBuMHVReUVkakZ6SVlwTmJ6Q3ZJTmF2UUlrNS1tYkNSM09telVncG9BdWNfdTdZdk5IYVBYYnFxdzRJTG82czlLOUo1OHdKME9oRE5QcjRmTUE?oc=5",
+      "source": "E! News",
+      "published": "2026-12-29T23:21:00+00:00",
+      "summary": "Kylie Kelce Shares Special Nicknames She Uses for Taylor Swift and Travis Kelce E! News",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Brooks & Dunn on Early Encounters With Taylor Swift, Their Willie Nelson Lifetime Achievement Honor and NYE Plans",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWp5RTFkR2JUT3IzRWVfZHpSdlkyOU16SWFYQkctU28wLVEtazFQYTg1SUNxemZreUxuNGtiWFpVVWxyVEY3aDRicm1rTlVaUWZOanRJVU1DN1VJWUZKek0zNnJaYU9mOXUtV2puTEtTMzJEOGZ2M3VpckpPcDhSamdCbTg1ekxkbVdBTzRoRlktdW9uUU9QMzNkYzVtUFZaNENGQ29xSXcwZGxFMElUUW13a2VvTkRrZGxiaw?oc=5",
+      "source": "Woman's World",
+      "published": "2026-12-29T22:32:10+00:00",
+      "summary": "Brooks & Dunn on Early Encounters With Taylor Swift, Their Willie Nelson Lifetime Achievement Honor and NYE Plans Woman's World",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Drake Faces Judicial Pushback In Appeal Over Kendrick Lamar’s ‘Not Like Us’",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVlpyaUVfcERXRTVmWmVXUnN2c2dmdlNoNFJNV0k1V0tHVXhkZkFEOUpJY2hRbW5vZjV4UTlQUjlWZ1RocGJxNjRkX1I2bjBTMlpycFhhZjhPRXUzMmhmU0FRMnFOWkhJODl1dmotbkV4TkZZN1RFeDUwZXRyS0tzM1ZNMHlWbTNxUnpnT1dTczRNTkpfQUp1eUdfOA?oc=5",
+      "source": "LEADERSHIP Newspapers",
+      "published": "2026-12-29T22:10:19+00:00",
+      "summary": "Drake Faces Judicial Pushback In Appeal Over Kendrick Lamar’s ‘Not Like Us’ LEADERSHIP Newspapers",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Taylor Swift Reveals How She Stays Updated on Gossip Without Social Media",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeGNGTDFPc1QxaG1GajFjRUQtR3J5MGZPdDN6Y0lVa011RnE1My0wTW5YdTVJcUxuTnEtWlM1T2NMdFhxTlZvMUNfVkE4YVlDWHEtTDhmWEp3eUdla1E5NVN6VjdtSEtCR3ExbGd6cV9VVkR0RjJNQ29QdEh6VjIxUGtxOEtSOVQzbDlKNXJUcjJNN29pMExZc29VS1lnODFxaW1HWXpKUjVZNFFyYTU2Vg?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-29T22:03:25+00:00",
+      "summary": "Taylor Swift Reveals How She Stays Updated on Gossip Without Social Media Yahoo",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift Gets Her Gossip the Same Way People Did Before Social Media — and She Loves It",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVkt1OTZ2UDByenhKSnczLVNHVk16ZEc2d1VoTS1qYlJKMno4dWl2SHkxRnZCdzdxcXhFTDZBblFPbTloejlETW81bGFFQmNHQ3Atc1pfdEZUcEVYNnR0MVNLWEtNdmE5SFprUHlRYVh4WXZVclg3TXhqV0dGaFhUeW9IWjEyRi1xaGtNcl8tMHNCblFqUk5aTkVVTFdzRVJ1cWMxXzZHLWtFTHpmeUZNc0xUOA?oc=5",
+      "source": "Parade Magazine",
+      "published": "2026-12-29T22:03:25+00:00",
+      "summary": "Taylor Swift Gets Her Gossip the Same Way People Did Before Social Media — and She Loves It Parade Magazine",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Breaking Benjamin Announces 2027 Tour With Starset, P.O.D. and Filter",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWTRFYXJMU1ZzeFFTR0xxaEVOajdMUUdaeU1oQ2FQZnd2anBoRE05SWlMMlRncU0yUXl5S0VGeEtkdTR4cUZZZi03cEk3cTM4WVdyODZjNHZ2RTlXMTNUN0NUaWMwd3BwZkd1dTY1SFUyRm56cXBRTmxraw?oc=5",
+      "source": "TicketNews",
+      "published": "2026-12-29T21:59:23+00:00",
+      "summary": "Breaking Benjamin Announces 2027 Tour With Starset, P.O.D. and Filter TicketNews",
+      "categories": [
+        "tour"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
+      "title": "A Taylor Swift Fan Made A Claim That Could Disrupt The NFL",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONUJ4VHpyYjVqa08wVTR5NzVrdFRiWDk2LU1nWE9LRE5tSzB4U3N6VGhZYTc4aXhfMnlXMnM5VlFfdjAzaDJmVHFNd0drRHRjcEpVZmx0VzRFMm9OWnY4QXFKRXdKYUpDaGxsd3p2Yl9FSWhnZzFQRFBHb1dlQVBhVk5XYkVSbFZQUGFPc2RiTDJjVUJpbGFWWFl3ejFNWFQ5V2Rtd0g1V1duZWxwZG5ISlk0OVBaMlE?oc=5",
+      "source": "SheKnows",
+      "published": "2026-12-29T21:35:00+00:00",
+      "summary": "A Taylor Swift Fan Made A Claim That Could Disrupt The NFL SheKnows",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone to Bring Stadium Tour to Australia and New Zealand",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQWFsWUx0MkFsREFHcGgzY2kxNVllWXcySkc3dVNxZ2hONDE4d2gtNG43bFJuLUZRVWRYUTM4cW1tZlY0SmFDc2NETFJidldaVkJHQzhDU2lZc2tiX1FaSmZqMXI1cnlCSXA2WnB3cHpRLVVvaGIyalZta3NUNVN4QWlTWDg5MkF3ODRhemVydGluVXVRWHZVaVlEQmluQzg?oc=5",
+      "source": "TicketNews",
+      "published": "2026-12-29T21:32:19+00:00",
+      "summary": "Post Malone to Bring Stadium Tour to Australia and New Zealand TicketNews",
+      "categories": [
+        "tour"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Post Malone, Megan Moroney Lead 2027 Pilgrimage Festival Lineup",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIQWFqdl9qUzlWeFhtcXMwbk5tRzdScFNPaDFHdkpxYWZZcmRSYUpnTEhuWlJMVGdTQVB4NDlZdHFxU2FEOHpYSjUyV2hIT3FOQlNpRlFTQnNJRXdjSkJRUXRCQjREcUdld2NmLU9PZHRvYlFiUEE?oc=5",
+      "source": "TicketNews",
+      "published": "2026-12-29T21:14:19+00:00",
+      "summary": "Post Malone, Megan Moroney Lead 2027 Pilgrimage Festival Lineup TicketNews",
+      "categories": [
+        "tour"
+      ],
+      "artists": [
+        "Post Malone"
+      ]
+    },
+    {
+      "title": "Master KG defends showing off bank statements by quoting Kendrick Lamar",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU2hJbzhlNHkxSlJweFhfSy1aMVRsRUZ6U0hfbzQ1aEJFNWE1QnVOX1YzM2NDMWp0NHdzTEhVQVFsZy1Ha1dYSUZFbktqSk5lLTRuWnZna1hodDdJaEFkQ3VBQnRPSVlyR3Q2a3NCcC0zOUttQjFIeUdCRmU4R0pMMkttenNlWHNEbWlpMlI2aEZEYkVQeS0tNThtdFV2cDdxcE95a3l2aGdBZ1lpUEFoZldzTk9lNlNTM0YwV2htbzZVQklGZEJKS2ZwaWhTT0tZRE52Q1ktYU9fdw?oc=5",
+      "source": "Briefly News",
+      "published": "2026-12-29T20:47:07+00:00",
+      "summary": "Master KG defends showing off bank statements by quoting Kendrick Lamar Briefly News",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Kendrick Lamar"
+      ]
+    },
+    {
+      "title": "Taylor Swift's football fashion ranked worst to best, from $60,000 looks to vintage Chiefs gear",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ2N1aTBSZ2Z0MFVLbWNqNV9CVHB1bER2OEJkbWtsSEFmZjVSLUFEeTZhQUFrUDFmS1Z1S2RTMUp3NU1obnAwUnBVOUpNcGZLVGNnaUxERWVpcF9sNUJrdW40QlNXZHNkMDJGeGR5bWdqWGp4R29WUnBTay1rMnNSR2VzS0UxaUE?oc=5",
+      "source": "Business Insider",
+      "published": "2026-12-29T20:41:00+00:00",
+      "summary": "Taylor Swift's football fashion ranked worst to best, from $60,000 looks to vintage Chiefs gear Business Insider",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Taylor Swift Questions What Comes After the Party on “New Year’s Day”",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOGlSOTBjQU1ISzRSMFZlRnBDb01XQmhRY0ZWLVJPSjFVakFJaVdMNVFYWnRBSXNKckUzVVFYal9DYTFjUk5veUZWdFF0cUl1bDVDWU12bXJJa01uaDNRdVZoaUJfQjJqUHVYdmh3T3g3OFpVckNLTXd4T3FNcWh1RWl6bWNCR1VBZVZnU0pUWWxlVzZST1UtTXNpUXZOdGVoZkRVNA?oc=5",
-      "source": "Song Meanings at Songfacts",
+      "source": "Songfacts",
       "published": "2026-12-29T19:13:57+00:00",
-      "summary": "Taylor Swift Questions What Comes After the Party on “New Year’s Day” Song Meanings at Songfacts",
+      "summary": "Taylor Swift Questions What Comes After the Party on “New Year’s Day” Songfacts",
       "categories": [
         "other"
       ],
@@ -65,11 +663,11 @@
       ]
     },
     {
-      "title": "The Taylor Swift economy is strong in Kansas City. Her love story with the Chiefs’ Travis Kelce has created a mini industry for boutiques, hair salons and even a look-alike.",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnBoVFJZSnItUmVKSGpvQm96cU5uVWdtQ3dhZHFYbGo4cE10bXI0QWJTYm9ybDViUDdVWmN3cjBrcVl1blBacHJjNDI4Z09NOE1kdFBqN0xuMkZRWkplR01LcDY3OGZ5R3FQSk90aEd3TXlFSGRCMUZNNlpCVXVIdTJPMERNN0w1YVp2U3IteXpBRl9vUnM3eHdQUk1GcF9RTS1QX01iNFNfQ3ZSbUx0OHl6a2piSFFEUUVORFRQTzYyRWZ0Y1hackQ4YVhxQmctOE1r?oc=5",
-      "source": "Facebook",
-      "published": "2026-12-29T19:00:51+00:00",
-      "summary": "The Taylor Swift economy is strong in Kansas City. Her love story with the Chiefs’ Travis Kelce has created a mini industry for boutiques, hair salons and even a look-alike. Facebook",
+      "title": "Taylor Swift’s Personal News Emerges Amid Chiefs’ Travis Kelce Retirement Speculation",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVGtKUS1QNmFLZmJPUDZhZHBHYVB3TmZWSnVaNWNfQUdBN1VHN2lrV1pTc3dWOXdaUjVUS1ltUUhPWWo3a0hTRjJoUTBjRXJFZERadnh6MXc0RF9SbHZPdnBYQW9wbld3RnFONF8tQzlDWjY1Qmk0OEtyaHNOdkNzaVVvNnZzWlN2WHlacHNoOWhrb2dfYlU1c0ZHZ3p1VndOenpHekFzUQ?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-29T19:00:30+00:00",
+      "summary": "Taylor Swift’s Personal News Emerges Amid Chiefs’ Travis Kelce Retirement Speculation Yahoo",
       "categories": [
         "other"
       ],
@@ -78,24 +676,11 @@
       ]
     },
     {
-      "title": "Taylor Swift May Have Secretly Attended Chiefs' Win Over 49ers, According To Swiftie's Viral TikTok",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbkVUTDk1TG4xa1MxZ3ZMOXFLY2s5Mk1qNE44cWVFblZBTFcxSVhWOFlFaDhzNW9MZzZGR0JMRWdqVDhtQnI4bWFfaVZpcGNpZ0Q2TDNPQ0huWlF5dlJEMlg1N0NRVXFVeVF5cE1EdU9OZUxwc1BnYTd3WnlmTjZiUmhWQkUzaE9XWlJ1ZXVLSFlUbXNaZTNzX016blB1SWZQck5KaktaMXhDbGNVMjZtY0dZaVRnT0hO?oc=5",
-      "source": "ClutchPoints",
-      "published": "2026-12-29T18:43:58+00:00",
-      "summary": "Taylor Swift May Have Secretly Attended Chiefs' Win Over 49ers, According To Swiftie's Viral TikTok ClutchPoints",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift's Marriage Fuels Kansas City Business Boom",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdWg2MTN3bVowajJRcGlEYnNVSHFyMGZKaG94bEFIWUgxVnJ6cmhsV2JuSjB3VFZvbXRxZ0xKdnd3dl9EV0hSanpxQW83ekJlX3hYV3lIck1Dak5jZlFETWQzWU1Nek9hTFhRd25BRFR6dExCZXE2RmJtcWFlWlJFWHV1NUR3bDBmUjNyWjIzN0pUcmQtS2xqam1UWnpVX2ZtZWFSNHpHbWdBMEE?oc=5",
-      "source": "BroadwayWorld",
-      "published": "2026-12-29T18:04:05+00:00",
-      "summary": "Taylor Swift's Marriage Fuels Kansas City Business Boom BroadwayWorld",
+      "title": "Video Taylor Swift is bringing big business to Kansas City",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQakpZUmlGNlUwRW50dTgwM3JrUXpIYUxnWXVWbHBlc01sN081NEt3M28yMkdDUThhRnVaUlZHX2Nhd29MbUlwOEpHbVo?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-29T18:19:20+00:00",
+      "summary": "Video Taylor Swift is bringing big business to Kansas City ABC News - Breaking News, Latest News and Videos",
       "categories": [
         "other"
       ],
@@ -130,8 +715,21 @@
       ]
     },
     {
-      "title": "Taylor Swift fan drops major hint that pop star attended Chiefs vs 49ers NFL game",
+      "title": "Taylor Swift fan drops major hint that pop star secretly attended Chiefs vs 49ers NFL game",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX2p2ZXJBb3lRMjZfVmtPaDFiSG9ldHh1OG5mazFWRlF4ejRMSjBsTzd2eHFyMEl1VklVZWYwVlc1LXBVY1oxX25TdEtzWm5HT1VxRkhrVUN5bXRubi1tNkVtZldHenZYMmY5U2wxRE9tMDFKbjF1SlpNLWx5MW8wQzAtQUh2Wl9qS2hyYkR3SGdELUdYSDNBNERZZFh3X3Qycy1hbWt5a29CN3ZCQW5aTGh5eWprczZXOURTaVFodnpWaTZJQVE?oc=5",
+      "source": "Page Six",
+      "published": "2026-12-29T16:52:00+00:00",
+      "summary": "Taylor Swift fan drops major hint that pop star secretly attended Chiefs vs 49ers NFL game Page Six",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Taylor Swift fan drops major hint that pop star attended Chiefs vs 49ers NFL game",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVGdRbDU2UXh2a09faGwwVXNXQzdlQmdFQzlid1ZHR2FrZEphaGpKUjlodi1na0dEenhwLWxqSXRJbERiaUNwN29VT3lFNVlZUzJZSEtkS0p5QWtkZ1pfVlN2YXdiQXN6OEdteml0M2Z6WDdJT1kyWFg3MTROa1loSjY0WFpUc01LYkxiX25wZVFxS09iTzlUdF9JS2lTQUZ6aER1bExIanpsTExOZU1LZ1lGamloQjlKMlVheFpxYU15eE1RREJGeFU3bUt4cUxhMXdKdk5lZmN0Y1VwN3ZOSTE1ZU04SHVBUlp2b3RGNkxSM1dwUEptRF9GZkE?oc=5",
       "source": "Page Six",
       "published": "2026-12-29T16:52:00+00:00",
       "summary": "Taylor Swift fan drops major hint that pop star attended Chiefs vs 49ers NFL game Page Six",
@@ -169,19 +767,6 @@
       ]
     },
     {
-      "title": "Taylor Swift’s Personal News Emerges Amid Chiefs’ Travis Kelce Retirement Speculation",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbU0xS1E3WTRad3h5WENRcjB1d2RsMVozTERNNVAzVERBRGZUMFIxbFhQb0tkZWxEdXJlSkVOTHNKNGtuVmxhdmVleFlsdnZVMndFOEpCckkzWVNXS0U2cll5dWVnV3F1SEt3RXUxWUFqZ0lyWFZleHRPeHBkaGVYc2oyZ3BhZEFxWld4aWRWRHRCVVo0Nk1PX3lKY1NRTUgxdjRxYUtVT2Joc2s?oc=5",
-      "source": "Heavy.com",
-      "published": "2026-12-29T16:14:00+00:00",
-      "summary": "Taylor Swift’s Personal News Emerges Amid Chiefs’ Travis Kelce Retirement Speculation Heavy.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Taylor Swift's Unexpected Kansas City Chiefs Game-Day Move Fuels Fresh Speculation After Insider's Pregnancy Claims",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWHl4cHBnU1BpdDk0QlBuVVlXNE1vLXdDek5NYVdweklYOVk4MDFnUGhHZ050Zk96TFIyc2FDSkJpLUZvRXhaSlZ6MFBjb3p3SFNkd1VCMUppUzZRTzhrOWZuWndlNFdGanREWUlhVFFtX2VPYjl6bnE1b1MzaUlzSjBKQ1hXZkRkUVYydm5QdmRPSGMzU002MHZZUzhjdE5QZDBIZlJYTzB4bVo5OF9oazZEWjNiWDBXT2RvcjMxU1JKeC1BTUlnZmcxaHY4Z3pxaU56U0N5SUNlNy1HZGxhZ01ndnNrWE9W?oc=5",
       "source": "NDTV Sports",
@@ -192,6 +777,19 @@
       ],
       "artists": [
         "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Post Malone (Musician)",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Haml2TjlYcG84Ym5aZXRZdkhwdUR0b1MyUGYxb3FldnZqVU9jZFBjb3dRd3J4dDFlWjJnaFZ5cVloSmVrNVZxSTJaLUJ0ZGJVQlYtQWZ3?oc=5",
+      "source": "Rolling Stone",
+      "published": "2026-12-29T14:09:56+00:00",
+      "summary": "Post Malone (Musician) Rolling Stone",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone"
       ]
     },
     {
@@ -260,6 +858,20 @@
       ]
     },
     {
+      "title": "Post Malone gave Taylor Swift the cutest nickname 😭 | #taylorswift #postmalone",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNN0xHT2xLYmdsZ1VFNHFvZ0xRblU2dFBQNXZ2MU1WVmM1SUVuRVlpNXVnMFd6RllLbXJVSHhuMWVtQW5CWVY5RDhvWVRrdEF4NHkzNXFQeC12SS1iN2ZEX1RBd1ZETlRxdU1JZllSeG04YlF4bGtiUGhIYlZ0aEJiOFk0LVotSDlfNXBBUXRCOWRyaDl1dE9iV2NiR09WcXNTLXRQV2RBOWwyNkloQTVxenI3aENWNV9mSk5JY1JOY3J6RTFiYXI5bVpBRjREMkNx?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-29T01:55:58+00:00",
+      "summary": "Post Malone gave Taylor Swift the cutest nickname 😭 | #taylorswift #postmalone NewsBreak: Local News & Alerts",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Post Malone",
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Travis Kelce's Heated Exchange With Nick Bosa Takes a New Turn Amid Taylor Swift Speculation",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLXNlTjB2MEdBT2VFYnJLblNsa3ZoeXUyVzZYS05wTnVrMGV5dzMtSER2R01JUVZXMnlmeFdzOUZ4ZlhrOGowQWZjVWhBZU9heURhaEg1aHptS0FGM2xDQVM0UjRxODJNQXVJRkRxdzduSVF0eFR2MXBRZ1FDRlc5amdRazBrX3lRQnF3MQ?oc=5",
       "source": "Heavy.com",
@@ -287,10 +899,10 @@
     },
     {
       "title": "Queen’s Brian May Warns This Could Be the ‘Last Christmas’ Fans Know Who’s Really Speaking Online",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZE9uMnpseE9KcS1qbkwyM2xsaVo1T0dLZHZwV3V3V1lLRGdxM3ZERHRrck9SV2ZZYl9lVTJNR3RhZWx2Y0NQLXFCVmhVbHlRMXRwLUJMZDJSMXYzSFNUcnRyQjU2Q044bzd6OHlmaWVTOW93c3NWV0NrUlRnQ2l5QU1SZUtVb3lCX3l0UlBPT3VoNXVMWVVMUDVrRHMwQQ?oc=5",
-      "source": "Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlc2VLWlZUWVBRYkQtNlRfTVZFTUs3d1VCc3FWcThNVVc3SmhYRlVBUWJHTGNFYnhoMlg4WC1Tb1g2c25PY212aVBMVHdBUXltdGl5X2JaTjZTX3EyYldlUUt6blNDVjQ4NEVFemY2MDgwT1hsaHlwcEVVQQ?oc=5",
+      "source": "AOL.com",
       "published": "2026-12-28T23:30:35+00:00",
-      "summary": "Queen’s Brian May Warns This Could Be the ‘Last Christmas’ Fans Know Who’s Really Speaking Online Yahoo",
+      "summary": "Queen’s Brian May Warns This Could Be the ‘Last Christmas’ Fans Know Who’s Really Speaking Online AOL.com",
       "categories": [
         "other"
       ],
@@ -309,6 +921,19 @@
       ],
       "artists": [
         "Taylor Swift"
+      ]
+    },
+    {
+      "title": "Classic 90s Nirvana chaos: Dave Grohl recalling Krist Novoselic’s infamous VMA bass fail and his unexpected champagne recovery with Brian May.",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOcUl3LUl6b3lTMkZIM05nLUxrRW1ZNDBVTW1MZ0hoaFZSYmJJbThSTGdZbjVJVTVWVlZTUmdYdGtLUE4wZWEzQU84WTdFSTZSb0drMjB0QmVnd2ZyczFIc1c3cXBaNUJHWXhVUW5zWmlLcmtJaGRrZnBiNHRKUFFTb3psRzJJWlIxSmZRMWJ1bkFZOVFLblU3cFBDTmRvWFZXN205S2NrSGFuMTVZUDZERzlqRThVZE9vQXpZUXdzd29xZS1NWk1ONTkyeU0tbVJiU3BoVnoycDZVTldKMS1uckQ4eVZlbVpWMUI5TmpxUzNFWm12TTIxeTBGWldwV1U0UFQxY0RxNVNuQXR6TExPRXoybXJ2RHozR2VNM3FwLXplY2tqVHgtVlpR?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T22:06:28+00:00",
+      "summary": "Classic 90s Nirvana chaos: Dave Grohl recalling Krist Novoselic’s infamous VMA bass fail and his unexpected champagne recovery with Brian May. NewsBreak: Local News & Alerts",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
       ]
     },
     {
@@ -338,45 +963,6 @@
       ]
     },
     {
-      "title": "Post Malone, Megan Moroney Lead 2027 Pilgrimage Festival Lineup",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIQWFqdl9qUzlWeFhtcXMwbk5tRzdScFNPaDFHdkpxYWZZcmRSYUpnTEhuWlJMVGdTQVB4NDlZdHFxU2FEOHpYSjUyV2hIT3FOQlNpRlFTQnNJRXdjSkJRUXRCQjREcUdld2NmLU9PZHRvYlFiUEE?oc=5",
-      "source": "TicketNews",
-      "published": "2026-12-28T18:07:48+00:00",
-      "summary": "Post Malone, Megan Moroney Lead 2027 Pilgrimage Festival Lineup TicketNews",
-      "categories": [
-        "tour"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Taylor Swift Lands Three Songs on SoundExchange’s 2026 Top 20",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNenA3UnlMRHNxd3NBNHd3cWlFenlLaW9WbFN3eXZsRnNSUHB2cGFEUDQwZU1zaFlmTFY3ZV9DTV9nNVprc3ZsbDlmZ3UyQ3duVWNidVhYTG03ZE15Z0VVWUE0S20xZFo1eU0tc3VaQXRlQlprVTAtc2pOMy0tLWh5YmJUbmhjMUJtVzltUFBGa05Bdw?oc=5",
-      "source": "The Early Registration",
-      "published": "2026-12-28T18:00:00+00:00",
-      "summary": "Taylor Swift Lands Three Songs on SoundExchange’s 2026 Top 20 The Early Registration",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Breaking Benjamin Announces 2027 Tour With Starset, P.O.D. and Filter",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWTRFYXJMU1ZzeFFTR0xxaEVOajdMUUdaeU1oQ2FQZnd2anBoRE05SWlMMlRncU0yUXl5S0VGeEtkdTR4cUZZZi03cEk3cTM4WVdyODZjNHZ2RTlXMTNUN0NUaWMwd3BwZkd1dTY1SFUyRm56cXBRTmxraw?oc=5",
-      "source": "TicketNews",
-      "published": "2026-12-28T17:56:09+00:00",
-      "summary": "Breaking Benjamin Announces 2027 Tour With Starset, P.O.D. and Filter TicketNews",
-      "categories": [
-        "tour"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
       "title": "The Actual Reason Taylor Swift Didn't Attend Travis Kelce's 1st Home Game of the Season Finally Revealed",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZWx2SWZCYjVfYjdtamRLTm9UeXZJQkNqQmJoUDFVWnR6UXZ4MlRQZ2dmTmY4UVlSZGVId1VodlhnbmxLaEppamUtUWgxMFhiRnY2WmljRjdlNjF5dWJEbnctOHNyTXAtX214RC1wLS1LQjJIMGU4VTRDQTA0NXpyemh4dTktVVB2c3gzaDFfX3VCd0w2QklEVVlBS0w1akhiSVVRNENZakNpRlF1XzQwWFRR?oc=5",
       "source": "StyleCaster",
@@ -391,10 +977,10 @@
     },
     {
       "title": "Taylor Swift not seen at Chiefs game, but Travis Kelce had cool moment with a Swiftie",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZzFCc0VwME1rZV9JZ1lsM2ZMSTgteHVNR3JMWnJ0cmtwWlNUUC1ncXNsN1NsVzVHN2lacWlfWnBKc2w3N2NRa3pYb3NWX0ZERFRfbTBfd2VlN3FzR1EwWk1ONkthNkQtVkU2cVBUdlFuODQ3RV9lTy1NWmxOSndJb2F4MWo1MXBqTVVaM2lHdUx3d9IBkgFBVV95cUxNZVVzekJobFBDdmNXSExfR09qS2VDNVhiMlU1UldfVnU2VVphTXdSUVg2R2UxakJRbURzUHZzdmtqbHhsc1JLU1F6OVQ2S2V1enpFdmNPRGtualBzaUNud0hqOXZNdVdtSURldlVpR0E4VzJJYm44VE1GNG9iaEtjMm0wQzUxbUs1WHNiakNVNzdDdw?oc=5",
-      "source": "Kansas City Star",
-      "published": "2026-12-28T17:08:00+00:00",
-      "summary": "Taylor Swift not seen at Chiefs game, but Travis Kelce had cool moment with a Swiftie Kansas City Star",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNG9vRmFuLXFHUDV6d00wdmRua29ucE44aEk0UFA1WWZjWG1vUG9Ca3FnUllUQy15RWZCay0tZzZnQld4NktpV3hpeEJtaDlNXzdqc1RMUzZZZlFQZFcyM05LNThJTWstSkFXQnQ5NGE3THJ0cDNVdENncGlGQzRhSzhIMDF2SzY5?oc=5",
+      "source": "Yahoo Sports",
+      "published": "2026-12-28T17:08:05+00:00",
+      "summary": "Taylor Swift not seen at Chiefs game, but Travis Kelce had cool moment with a Swiftie Yahoo Sports",
       "categories": [
         "other"
       ],
@@ -429,63 +1015,11 @@
       ]
     },
     {
-      "title": "The Real Reason Taylor Swift Allegedly Skipped Travis Kelce’s Chiefs vs 49ers Game",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNamZIcTQyMUVfY3MwVmtJQmVYWlRnT19CSzVRR1Jwbi1Xb29QY29XOFh0S3RrQVhwXzNGV3RRcmVlZTRQU3dNVVl5OGxjNVZUcU01YzliUERvblliTU9ob1ZsYjRzcUpLSjF4U25NV2RDeXVzNU9PWmlIWkhzamlMdV9vUDkxeGgzSmMzX2pyQmhVaTNKSEZJcHl1bnhMbnlVMjRFTXlB?oc=5",
-      "source": "SheKnows",
-      "published": "2026-12-28T15:51:00+00:00",
-      "summary": "The Real Reason Taylor Swift Allegedly Skipped Travis Kelce’s Chiefs vs 49ers Game SheKnows",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Gets Unexpected Good News Amid Pregnancy Rumors During Rare Chiefs Absence",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSnk3a1hOM0x1ejUweW1lUWVpaHg5UU1iZGxMY0UydENEeGs0Q0dJZVdpNHpGZFdVdUpLUmx6WmhseWZ0aWR3RkNlNFA4NVdnYzU2ZUp0R2ZMUTAxcU1aOURmemhnd050LTlmbk5PVUVpX0RKdkh1ZWdzWG83NVV4QjFKdUFoUjRZTGlFTTNjaTZvVTZnemRZQS00ZWs5R2IxRDBMbFFR?oc=5",
-      "source": "Heavy.com",
-      "published": "2026-12-28T15:12:49+00:00",
-      "summary": "Taylor Swift Gets Unexpected Good News Amid Pregnancy Rumors During Rare Chiefs Absence Heavy.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Travis Kelce Reveals the One Thing Taylor Swift Didn't Know When They Started Dating",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHVZM1ZLVjc4NTRmalVYSkhXOWpDa3FPZ3U0eEFudkRfVS1QbDJzY1dQMVJfb1FYcXp2dkV0OHBIazZuLVlmemdOczdqdDBFUzA4Ny1SMFloZVNXOTQ0bG5LUF92MmtwVDdpdkh2cHoyMkpwS2FnN1dKU0pRY1dHYTNxclpUUHNERkE?oc=5",
       "source": "PureWow",
       "published": "2026-12-28T15:00:00+00:00",
       "summary": "Travis Kelce Reveals the One Thing Taylor Swift Didn't Know When They Started Dating PureWow",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "QUEEN’s BRIAN MAY Says Performing To Mobile Phones Has Changed His Guitar Playing – Have Smartphones Destroyed The Spontaneity Of Live Music?",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQWVV5T3lGVzdmVzd2NFg3RW5ZcVloelJUSmhSMVFRZEVKYkt5VENxSGZ6Ukx4VFEzUnF5QVgtSXVPRnc4X3dRZ1B5RTJhQ21ObkpmQWVmVmZJNWl4NlJNX0g3UjRhTWNJM3ZKVzFmRGU2QXpXWTRQcFN2SS1UZ19uU0E4U192c0RsNnpjaXVxOEhYbVZyUVZZMTQzQzRaQXJYLXh4bFBrN0tyWnNFVXRMSXpkVWdlSTdrNnI5YUpKakNOZmFaY2Z2NFc1RjVQSlgteEZwNHJqU1JpVGhnWG1VN1ZxdDVKdm15aGRuWTZzNWY1XzJLeFZDYUE2N3BNRkFHWGlWdWdhYUlQT18wamEwYjhYMVdRZlQ2X2ZTR0xyeTBXZ2JLaUVPZEdubw?oc=5",
-      "source": "theriffreport.co.uk",
-      "published": "2026-12-28T13:57:03+00:00",
-      "summary": "QUEEN’s BRIAN MAY Says Performing To Mobile Phones Has Changed His Guitar Playing – Have Smartphones Destroyed The Spontaneity Of Live Music? theriffreport.co.uk",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "What falling out? Taylor Swift and Karlie Kloss seem to be closer than ever",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeU5rTzE0VE1qSmhKSFBLbXUyeEJLY3ZUV0wxM21NUFdBbGVvejkzajI4TzM1cEZLY0ZmNDFvdmpydFExNVhSY040bVk1MDBUUjhLMWdjVFVmMF9CRmFWMXhEci01aVBUZF8yRDRrV21PeDlEci1pd3h4LWdIcXRCZHczWVd0UENVa0R1eDQ1dlJrS0dtcG9EdElmSHUtTkFzbG93U2xiYlFnWTlPdHJCTlJQdGRDN0U4SUpwUGlZc9IBxAFBVV95cUxNMjhmUWlZZU9zaFMwNEFhMlhqR01ORkNLUzNZcjlWS0FBaXFEOUY1ek1lbXFJOVd2cXpVTFhOU214eWFCWV9jV3NPUEdkZmpyajE5Qmh2QWhtMXhUQ1I0T2FPdktocDNfV1p2YjVjUGtubWNnQ2ZrTnBWc2hWMmZuUnRKdjRMRE0tRUZuNnRJd09RTWFudmpBbnpMYndkRTBOdHVKRi1wX1otYjhyNWZLdlhfNlU2Q21HcTZMZEE4MzNyZGNt?oc=5",
-      "source": "The Mercury News",
-      "published": "2026-12-28T13:56:55+00:00",
-      "summary": "What falling out? Taylor Swift and Karlie Kloss seem to be closer than ever The Mercury News",
       "categories": [
         "other"
       ],
@@ -507,16 +1041,16 @@
       ]
     },
     {
-      "title": "Fans credit Taylor Swift for what Travis Kelce did vs 49ers in Chiefs win",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUU1LeGw5WVk3eWt3cjVTaTNvREl3Ty16TTRWU3BEdjROV0dLMWVISFFDMmZ6U1paV090VUF6V3VCcGZUUTlKVjEwRU9YZGlxOFdfYVNkbFNDYlAxX2xGOUs3cGJJb2VyNll3Nm42blN4cnJIaHBvd3F1LUxHZEhzT0lTdEhmUQ?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-28T09:57:58+00:00",
-      "summary": "Fans credit Taylor Swift for what Travis Kelce did vs 49ers in Chiefs win Yahoo",
+      "title": "The Last Song Freddie Mercury Never Finished(360P)",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkN6NlVQMnBGek1WdWtTbDNqT1JzbjFNSzVkdHNESWVSd0t6MXJPel8wNl9sbF92VjBwNFU4VDAxNF9lNldmMlVVaXJCRXppNEFaVkRybXpNM1lGUm1YRFB1R1ZadDRjR3VTUzRIYzZlTGVFOHg1NjAwQnJJVWRLTE1PSXpCWFd0cUczU2pxNUt2MFRzVFc1d3lZR2JoQzAzNEtWRUpKcw?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-28T07:15:38+00:00",
+      "summary": "The Last Song Freddie Mercury Never Finished(360P) NewsBreak: Local News & Alerts",
       "categories": [
         "other"
       ],
       "artists": [
-        "Taylor Swift"
+        "Queen"
       ]
     },
     {
@@ -525,19 +1059,6 @@
       "source": "Yahoo Sports",
       "published": "2026-12-28T04:22:00+00:00",
       "summary": "Travis Kelce Praised for Taylor Swift Gesture at Chiefs-49ers Game Yahoo Sports",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "What is the Chiefs' record with Taylor Swift there? 6-1 this season, and why fans track it",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa3o4RXdMWVdJMDNkOUc3dkxpaTdOME5VTGNldFQySWtSeFBJWVFfQnl1WjJUTnVQdkpiWjdrU3ZuM3hDQ3hYSnNqZzl1c3NjLUZVZDgyMkJIM05aYzdBSjIyREFZMVFONm1QYk1ibEJOd0JPaFNBZWJZQTZDZzJyeG5laThMMU1GbExjUG53cUJXc1lrZjFGMVJzcEY5bG5ZVzVRai1fZE1LQWxyYld4b0xvbm4?oc=5",
-      "source": "Nacionale",
-      "published": "2026-12-28T04:19:00+00:00",
-      "summary": "What is the Chiefs' record with Taylor Swift there? 6-1 this season, and why fans track it Nacionale",
       "categories": [
         "other"
       ],
@@ -559,45 +1080,6 @@
       ]
     },
     {
-      "title": "Taylor Swift Skips Chiefs Win Over 49ers Amid Pregnancy Talk",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2FjY3JWQ3dPTkVOWE42cGtBNmVMUmNlSVhmZTFSS1BIOXM1NWw1WjBOYWFITkhUZGpGcDM1VWxnNnpRNkZlamtjYUE0SEVZSmpfOVpQeE9xTEE4dF92WDAwc3h3YlhwUmNGM1dWLWN3RnRETU93N3E5ZDZoNDZtazdrMEtiVjl3dU1SYmxoVEh1clZKaEJhck9HdEtIT1Zz?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-28T02:52:00+00:00",
-      "summary": "Taylor Swift Skips Chiefs Win Over 49ers Amid Pregnancy Talk Yahoo",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Was Taylor Swift at the Chiefs game today? She was not seen at Arrowhead for the 49ers win",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWRuZmQteFVQYW9vS19UN3BUZnhHNDgxckdnTGZjaklQVm81YmlZc254VlU3dmFkbzVPSzJ5MjdKZTNRTmduQmNwWkF0a0kwQ1JISUZ3V0otN2d6N1R1SWgxWmdITGJXSWRnRzdfc0NtNkllaTIyM2hjelpUR2NJT3JrcXlTVnM3QWlxZDBPbGJ5Uk42a2tDNF9xamViUkpYMXg4Mmo3YVdmUQ?oc=5",
-      "source": "Nacionale",
-      "published": "2026-12-28T01:18:00+00:00",
-      "summary": "Was Taylor Swift at the Chiefs game today? She was not seen at Arrowhead for the 49ers win Nacionale",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "BREAKING BENJAMIN announce highly anticipated new album ‘Endless’",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVN4ZVFkVzM1ZmdkX0h5bkVqdjNQZ3dDOUZzSDJBM0E3TEI3bUM3Z0cwbmhsUXNsNVBpdGZsdUNEcDhHVWpMbVJkaDhhQUxKdDdrT3NDYnVqRVdESnBxUGhSbFFZUy11Y2V5QnhrT2hkY2psQlNXNDFTUzdCTHM5N21mQjEwdGZhOEhGdlFmZjFHeTBsdkJKVC0tckN1NE9YcG5n?oc=5",
-      "source": "Metal Planet Music",
-      "published": "2026-12-28T01:02:48+00:00",
-      "summary": "BREAKING BENJAMIN announce highly anticipated new album ‘Endless’ Metal Planet Music",
-      "categories": [
-        "new_release"
-      ],
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
       "title": "Taylor Swift appears to skip supporting husband Travis Kelce during Chiefs’ key win over 49ers",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdVRkWDUwVHdxYUhoRHBUd3h2WE1Fbmoza0lMTnZhOUZsZ1JnaEE1WFg4VnA1OGRmU1diVC1YYmJyVEFPVFB3Y2RuVktsaU5NUWtmT2cwaU1mYmxBWF9ZS09idlZyTFk1Vl94MGlERjFkM0FqXzFCR0RjOGs1SUd4Qm9KT2g1YUpHalRRTW5PWGN4akprNjV5SS0zbDByakJQelp5VEVmdFFaRnhPMFE?oc=5",
       "source": "New York Post",
@@ -616,19 +1098,6 @@
       "source": "Us Weekly",
       "published": "2026-12-28T00:27:35+00:00",
       "summary": "Taylor Swift Seemingly Skips Kansas City Chiefs-San Francisco 49ers Game 2 Days After Christmas Us Weekly",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Disappointing Taylor Swift News Emerges Before Chiefs-49ers Game",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2V6ejR1Y3NrTHpXVVNmNnRLZVA4STNwRDVaeU5yLTBOZlNBVDh2aDY3OXFaaThRSFNvbU1MMWZoZWVzWnI0cU4yamdFYnd5OWc2T1hqMVJka0ZxNWQxT05OX0RGa0tMUEJweFRzN3U5blZHSl9RblFUYmVUc25MVUxRb05aZmhTdERyeDRJSzhGSVRIbGdWMlZ4eWl4OEd1MzJvRjJBdHJDMVdBNXc?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-28T00:24:00+00:00",
-      "summary": "Disappointing Taylor Swift News Emerges Before Chiefs-49ers Game Yahoo",
       "categories": [
         "other"
       ],
@@ -676,11 +1145,11 @@
       ]
     },
     {
-      "title": "Kansas City Chiefs’ all-time record with Taylor Swift in attendance",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZkp3MDJyQ2YxMzVQQ0VBX1V2OXhBLVRQNzg4YWdjUGZZaUo5TFR1dmk2Q2lJcG00VldONzRRc085QWZaLXRDVjc1ajdlTDZidjMyMl9yWVVmV1g5Y0Z6T3dIenkwZkoydTFJN3E1MzVaV2g0cUlLcFRKV25FeUxQNkthcnJTSGJGbExWT0M1NFBoUGd3cXVn?oc=5",
-      "source": "The Big Lead",
-      "published": "2026-12-27T21:15:26+00:00",
-      "summary": "Kansas City Chiefs’ all-time record with Taylor Swift in attendance The Big Lead",
+      "title": "Disappointing Taylor Swift News Emerges Before Chiefs-49ers Game",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzNBeU1aQnZvY3FacWRVejdxZDNEN0NUWDVSOGV4RUY3MG12TlhDNGZCUVVGQkcyUFc5M0Nvek1ldkFvYnFZN1IweEkzZGFnak43WjBxeEdqVGZKWjhrZFpfcUhVN0Q3Z3phNXhuTFk3Xzh3RE91eWk5V1ViMkwxN2s0MG0tcmVPSmUyLV9JS2RKZy1HN2gwQ2JmemRZdUo1cTU2aFRpX0o0QQ?oc=5",
+      "source": "Heavy.com",
+      "published": "2026-12-27T21:27:35+00:00",
+      "summary": "Disappointing Taylor Swift News Emerges Before Chiefs-49ers Game Heavy.com",
       "categories": [
         "other"
       ],
@@ -689,11 +1158,11 @@
       ]
     },
     {
-      "title": "Is Taylor Swift at Chiefs-49ers Game Today? Latest on Travis Kelce’s Wife’s Attendance",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFVrbWdtblRQYTkydjNHM2dfOUhzTUhFWDNhRVRBR0dTOWpPYUxUTnRMVEk0NmxJTEFaTm1hVFVGZFM2TUtnaGN5VlNaN01reHpnRmFJbHBFTjM2d2ZGZ29aa2tSMlNzN2NPQ2x2OUlRMWxNNFpBVlZwS1BqZDctWVVVQ0oxOHd1ckJKYU1PTGRhdVdKRC1CWlAtdTV0T25FVEZJR01yZHYtcE9lS21HcE1EWlB3UXpmczBvUG9n?oc=5",
-      "source": "Athlon Sports",
-      "published": "2026-12-27T21:04:23+00:00",
-      "summary": "Is Taylor Swift at Chiefs-49ers Game Today? Latest on Travis Kelce’s Wife’s Attendance Athlon Sports",
+      "title": "Kansas City Chiefs’ all-time record with Taylor Swift in attendance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZkp3MDJyQ2YxMzVQQ0VBX1V2OXhBLVRQNzg4YWdjUGZZaUo5TFR1dmk2Q2lJcG00VldONzRRc085QWZaLXRDVjc1ajdlTDZidjMyMl9yWVVmV1g5Y0Z6T3dIenkwZkoydTFJN3E1MzVaV2g0cUlLcFRKV25FeUxQNkthcnJTSGJGbExWT0M1NFBoUGd3cXVn?oc=5",
+      "source": "The Big Lead",
+      "published": "2026-12-27T21:15:26+00:00",
+      "summary": "Kansas City Chiefs’ all-time record with Taylor Swift in attendance The Big Lead",
       "categories": [
         "other"
       ],
@@ -715,32 +1184,6 @@
       ]
     },
     {
-      "title": "Is Taylor Swift Going to Travis Kelce’s Chiefs vs. 49ers Game Today? What We Know",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BMzVKc196d3p2TTJDSWluRml1WVN2dU9qRjU0bVNWOHcyMWQyTldsQlpjcklPMFptWVFnYVRWWlM3UnN6M2xLMXB0b3pSTXpnVm9BbkkyakRtYzNnMFBIM2d1Y0hFZw?oc=5",
-      "source": "IMDb",
-      "published": "2026-12-27T20:29:37+00:00",
-      "summary": "Is Taylor Swift Going to Travis Kelce’s Chiefs vs. 49ers Game Today? What We Know IMDb",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Will Taylor Swift be at the Chiefs game today? Latest update on 49ers matchup",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHZ0QzBHV3Vsb2lTeXpYWUdTcXUxY0k1ZGtUa3d2OE82SDJPRGlYNGVacFc5R01OeXpoMVZGaDZQckdOT0VYakFuSmNiN2ZBX1JBZkVxN05NaGRsUTFha0hVUXRNLVdBUFdNVUpPVE9XY2Q2TUVXSkRtZ1ptdzdGMDN4b0l5SXZXc3FpSFJvSDF0QU94UFV2bEZrWVo3czIzQXB0bFFOazR2SUU2RkHSAcIBQVVfeXFMTjhkUkVFY3FDOTFqRlZnaFNuc1g4VmdSODljMEw4X2Zka3dubGJnX2ZYdUZBaWw3T0RUOUpxNk5sWW5seHdMTGYwMUZuNnJkTElucGFxM2xLOEJVaTBHYjlkNjFOTmpfVWdzWjUwdzl4cEM5Q0Rqek5heGVJMTZ1QnBfVlVNRUR5SnFCdjFqVm5nR3ltYnNUSzZjVUF5eEpqSndBZlQ0WVg3dGJrMkJjbjA2SFBBdDB3MWlHc0NaZzM1d2c?oc=5",
-      "source": "Diario AS",
-      "published": "2026-12-27T20:15:07+00:00",
-      "summary": "Will Taylor Swift be at the Chiefs game today? Latest update on 49ers matchup Diario AS",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Staring at Kendrick Lamar on a treadmill for 35 minutes just to pitch Snowfall—and the impression somehow makes it worse.",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcThGY2VVcWRqSl9YWWllU0tZTEtOdU5TT2VxZUZsd042TXFzM0RuMVZsVjVzRl9jbDdQbGZDbUJmQUtPd2dqVVhyc0ZlSHdDcUt4VlUxOWM4eHowN0d1MEllcUF1VmZoVFc5OF9FeGNDQXllQnZkRFF1WGk3MFlNN3N0VXZ6WVNBdXBVZGlrRGRsbk5laU5vMXBBR1NoLTY1R3ZZVXM4OWdoSUZNMDhTMXlpQmxFZFNjS213emVheElmQnFjVUVEdmxiTFM3aFMyNWNYR3I0YV83d0JIbzBTRnNYR19teHV3a2RiOEdQX05xcWNiZTRPQzhtbmhOUm5WWnZuSFRvdDB3R290LVRZ?oc=5",
       "source": "NewsBreak: Local News & Alerts",
@@ -751,32 +1194,6 @@
       ],
       "artists": [
         "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Taylor Swift Fans Not Happy With ‘Gross’ NFL Christmas Game Joke",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOTBHWnRYQnFmMlJBYVdLQXBuek1GSnFQblNBZ08tMzRvNkY0cVY3eDEtZ0pxeHhSNk9ZVWg2M0hZVEdkMHYyb1QzR210c0N5TGNMY3J2YXNkcWRhZ18zeEtEZS1DNE5hZlFxU2ZYdW5HUWhIczVBa29MTEtkSjZjZWhlZ3dGVXM2emVQSTJ2UQ?oc=5",
-      "source": "The Spun",
-      "published": "2026-12-27T19:33:00+00:00",
-      "summary": "Taylor Swift Fans Not Happy With ‘Gross’ NFL Christmas Game Joke The Spun",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Travis Kelce & Taylor Swift Hit With Bizarre ‘Lavender Marriage’ Conspiracy Theory On Social Media",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRU8zUk9zanZvSUtrNGpFZF9lUFBlS2JDYW9OemF5ZDVtN3dlNU14RENVaV8xWEZzR1kwdW9qQ0M0UXNVQVV6VnhOd21PY0xKWjUwem1lbGpwVVdTNV82amZCeDFUakttdzVoTU5YbWt2T1lYVWgwNFFxSl8xUHJuc3NMMEhNREdOajMyRENyYUp6OUxFVEJveWUzckNuQm1ad1lvVVcyUi1RRWxpajB5MkhVUFQ3RXpMNWNhUlM3dmxYdlNLakR6cmF6WkYxZ1VjaG54b1lSRmQ5OThhNHZWMlFDb3lTcGVta3pYYnRET1RWbVE?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-27T19:22:44+00:00",
-      "summary": "Travis Kelce & Taylor Swift Hit With Bizarre ‘Lavender Marriage’ Conspiracy Theory On Social Media NewsBreak: Local News & Alerts",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
       ]
     },
     {
@@ -871,19 +1288,6 @@
       ]
     },
     {
-      "title": "Swifties Are Demanding Answers After an NFL Holiday Segment Crossed the Line With Taylor Swift [VIDEO]",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZ0wyVS1UMzNKM244Z0FnSHR4SDRkWnVnbnh2NmhsSVpBMy1CbjBCMEhMaVFCdXhLZExrWktZRzNrZER1QmpmY2wwc3piWS1GYk5oUGxPdFZPQnlmNkdnR3FDMEpEYzdReUQ3ZFRic1VOUHVmMWNILWUtTTV0R3YxTG1ORGxMRFdmUGVhUFRjNFF4V21YU0twX0J5QVBsV2Z3endtTTJjNTB2WUtYR0cyZE53TXprQ0V3U2FuNkJrSjM4WEpxSHM3OEZjWTlOM2lGZlFjaDhxcWJpUnpkaE1XaTF1ekFRc0dTbkgtamlxY3o5N1NraUxURmk0Zw?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-27T17:24:26+00:00",
-      "summary": "Swifties Are Demanding Answers After an NFL Holiday Segment Crossed the Line With Taylor Swift [VIDEO] NewsBreak: Local News & Alerts",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "When Eddie Van Halen and Brian May Teamed Up for a Secret Jam in 1983(720P_HD)",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYW5MZXlnSlgwZ1hzUjB3S0UtcmwtdkozRTZpeV93ZUdRZXFNTFdUd1NXTlJ0TzJTZGJtMHZtbHNRSW9VclV6eTJhVUxtbExaT2hFS2Y1dkFSWGRhWlkwdjhTODFPbHpPQzl3N21Jb3Ricy1fRXdKbEdhN0Q0U08ybHNIdjJtNHdWWEFhdFpYY2ZFVG05Y2RVR09oYmUtNzc0V3RWa3FfQWx5NnpXd1NLR0FXOVpfZmpMdEpFazNjMGdwTHNsWFJaNmlYTmtfcVFwbFJTMG1XVFRlQQ?oc=5",
       "source": "NewsBreak: Local News & Alerts",
@@ -923,6 +1327,19 @@
       ]
     },
     {
+      "title": "Brian May Quit Science for Queen. His Father Stopped Speaking to Him(720P_HD)",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaEktTDh6ZFZBSnFMTVhaMWdhdURPRUxDdVhaOFFuSTlmMUFIZE9QWS1uLUJhZUFNdHl3VGpDc1JjV0twVWFMeURMaUE0MWw4d3VuZkRjejNXeGNaRzl0c3pJeVZ2VDMwbG5ibEFiU1JLZFV1alZnM1I2NjNXeDcwTEsyWmU1YzhlVmVfbmhLUy1JQmg0bUpQMnpXUm1QUTh6eFR4YzBObWpJbldEd2pBcGRzTjI3R2RoYmJMdGxOc0pUSmhIX1BCdU1QdzF0LXF3eVFzYzlUN3p5aFB3dUlMZg?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-27T15:03:04+00:00",
+      "summary": "Brian May Quit Science for Queen. His Father Stopped Speaking to Him(720P_HD) NewsBreak: Local News & Alerts",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Queen"
+      ]
+    },
+    {
       "title": "Axl Rose performs “Bohemian Rhapsody” with Queen and Elton John at the Freddie Mercury Tribute Concert.",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rRXhwTV9qNkh0MXVreWRYMURXMFpNYmRlVlpjRFNPb25mYllDaDBoMGNvNUxrZEt2dFVDTjFGV3NkVVdPV2xlUE1TOXJqUUZGZDVZS2JOUkFpM3dWQXIxREpwc2ZyRURNWHB6ZF9UN21JZw?oc=5",
       "source": "Complex",
@@ -949,42 +1366,16 @@
       ]
     },
     {
-      "title": "Will Taylor Swift be at the Chiefs vs 49ers? What we know about her attendance this Sunday at Arrowhead Stadium",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVHgtLW5lZWtXSF9uSXF0Y1JTRkJJMFVxMmgxRG9uRFdJaDhQbkc5ck1hRW1DZER4TnhmSHBxSHJWalV0ZmUySmxGRVllc2FvMks5UXc2UUplMmhPZTkyRDNRa0xxTmt6X1hvZ0cwQ2FUcjgyNEV6aEJ5bUFvdWlmT2doMXRKZ2JDMEp5Sm9QQkJTaWxxUXhKQ3kwWnN1TC04TkNwVWtueGlnZkc1d0J0UGNSTnpQVnRCRlZaOHRLU3JYNzNDY2p0eEkzR2VOUWhwZF9EdGtoWWxIZVpPZ1dDMUsyanhrOExja1R1aXhkdF90dDA3SmdZcnBkVDJDdnV3dnRRRtIBhAJBVV95cUxQYUcyZF84SW1lSjZoTGo3MmVqTkc1Unl2NnlTdUNtZFZKTUM5YTNMUjdCQ0w2WURaVEl5UXI4al9SdkttMjlGZHlqWXFjUVlJdEtZdjV1R3V3ZkNHbzN1WEk2NmFqRVRnUzU2UmxxTWZOcEJEQTBmNFMwcHI4RTJ1TjR2bmE0N2VRdmVBSWJIaFFiV2JwNGpCMkRramtBN0NqaHp1Q0RzRGVlbHJWWnRiVzE5bGpFYVJEbF96RzlRenVMamo0NWU4VHc5dmhrbnFPVGR2VU11bXp4REtCdXBjVUhoRnZQOVA5SzNCUlIxVHN0c19qaGFScnVGdmkyaHRzbXM3cA?oc=5",
-      "source": "MARCA",
-      "published": "2026-12-27T13:41:16+00:00",
-      "summary": "Will Taylor Swift be at the Chiefs vs 49ers? What we know about her attendance this Sunday at Arrowhead Stadium MARCA",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Lesser-Known Details About The Day Freddie Mercury Passed",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVW5KZzdLZWhOYlQtUEFuSnhaODVwaXdxWi1hMFBmMXZRMndXWVZQaFJJZ2F5Mk5zUTdSWmktSmVDc2xqbnZzeG51UFlpbGJkQ29ZVWk1ZlI1aFpMT3ZuUDBYa0I5TUFYN1JvOW9GX3g0R3EzODJLNl9CclFlVlQwYlRRZy16QWVqa2FSRXZlXzJoZ18z?oc=5",
-      "source": "Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORTlSUHh2dFpBY2lFTDVxVjFnaFc3N3Z0RFNzOUtOV3Z0UUJuUTBpdVJpeDQ1RTgwZGI5NEFyWG1iOHVacDVaTC1mVWxvSmVTbTBFOXdBY3R6cEJOZEhzanJHQzFxYjhrQnNrdHNTM09sYVBHY0FSUTJIdHpjSmh3OTZtYnZiS1ZPZ044QURmbVhDakdCV0U4X2FYVWI0YVJKaVBvM0JTSXFNUHliSm4xZQ?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
       "published": "2026-12-27T13:15:00+00:00",
-      "summary": "Lesser-Known Details About The Day Freddie Mercury Passed Yahoo",
+      "summary": "Lesser-Known Details About The Day Freddie Mercury Passed NewsBreak: Local News & Alerts",
       "categories": [
         "other"
       ],
       "artists": [
         "Queen"
-      ]
-    },
-    {
-      "title": "What Is the Chiefs' Record With Taylor Swift in Attendance?",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYUMtbWQ3WWZTdU1PaE9mUFZyYkZrQzV3QjJjUVVzWnNxOTdFTWJKZHAtOGhYZHdJbV85bnFwb1JsNGxPMUlrNjJUUDd0eG0tcllmWjJxUy0xMVFESkU2eUU3c1czQWQ2NTg3emV1TUN3OEZDR1ZKRWlNd0lZU3QyV1dfazkySFFoeTU3WTIxdjdvUVF0?oc=5",
-      "source": "Yahoo Sports",
-      "published": "2026-12-27T12:18:00+00:00",
-      "summary": "What Is the Chiefs' Record With Taylor Swift in Attendance? Yahoo Sports",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
       ]
     },
     {
@@ -1066,6 +1457,19 @@
       ]
     },
     {
+      "title": "I Still Can't Believe Taylor Swift Is Involved In MGK And Dakota Johnson's Meet-Cute",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWXBnenIxWmZkdm9PVkdFRmNJQlJXRmFzY1dwQVZlZGQwakxoY1I4TGV1X1JNN1lONWZaTHUtY2xGUDY5a1pTQm1hUnJ5VjV4YVVrbXc4S3JfMTZ4LXNteEY3T0YyLW5MT1pmZ0hQV25ObFdER3kwbWNYOFh0QWdZTkxCdEhYRzFqZWUyckd4UkR4QzA?oc=5",
+      "source": "Cinemablend",
+      "published": "2026-12-27T00:21:00+00:00",
+      "summary": "I Still Can't Believe Taylor Swift Is Involved In MGK And Dakota Johnson's Meet-Cute Cinemablend",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
       "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EOUN4U1VZZkxLeW1UNDc1Z3BLd1NkZTZBcUp0aVBNSm9Wc2FRNHoxU2E4SnktYkpoZUE5czJ0ZHREa1EtbGZJTzcwNFB6bmpPODlYVi1tcUM1ekk?oc=5",
       "source": "BBC",
@@ -1105,19 +1509,6 @@
       ]
     },
     {
-      "title": "Why 2026 was a year of being honored for songwriting for Taylor Swift",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlhhN2tOeGZhMG5qVDJ4RWpvMTE0aWJ0eXdfSUJwNnNjb0F1WTZrNlVXTkhlNkNsX1UxcFlqUUEwUFVURTNNc1JQajh0WVRQVEdBS2JtN1loQlF4cEg1Q09FRlNaMDNaRW1MZThVdk9XbkJfMjJqNzlfOXdPNlY1bWxhLUlFeGs1ekR0YUdldEVjTk5aQUJESXJIeG1zUHJ2SGc?oc=5",
-      "source": "Deseret News",
-      "published": "2026-12-26T21:16:21+00:00",
-      "summary": "Why 2026 was a year of being honored for songwriting for Taylor Swift Deseret News",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "The Last Song Freddie Mercury Never Finished(720P_HD)",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYkUxa3RpUmE1SHNTSG10enpsRFU2SXZiUGdMWDFocTFQMlkzY0t3M2xJM1E2ZWdqcnFJanlLMHFZSjJQdzVDeE9sWVNxLVUxWGphZHlrR3VzM1ZmakJZZ2tiRkFkMDlrdFU5MnFXS19BZndoMDZJWGkwdXNwMndYenc1WGRRVFN3SHF3eC0tdF8zSEN4VFJ1eERGV1gyVEFHclpmMUg3YndmWGM?oc=5",
       "source": "NewsBreak: Local News & Alerts",
@@ -1136,19 +1527,6 @@
       "source": "Louder",
       "published": "2026-12-26T18:00:00+00:00",
       "summary": "Why Kendrick Lamar’s To Pimp A Butterfly is a prog rock album Louder",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Drake Faces Judicial Pushback In Appeal Over Kendrick Lamar’s ‘Not Like Us’",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVlpyaUVfcERXRTVmWmVXUnN2c2dmdlNoNFJNV0k1V0tHVXhkZkFEOUpJY2hRbW5vZjV4UTlQUjlWZ1RocGJxNjRkX1I2bjBTMlpycFhhZjhPRXUzMmhmU0FRMnFOWkhJODl1dmotbkV4TkZZN1RFeDUwZXRyS0tzM1ZNMHlWbTNxUnpnT1dTczRNTkpfQUp1eUdfOA?oc=5",
-      "source": "LEADERSHIP Newspapers",
-      "published": "2026-12-26T17:32:45+00:00",
-      "summary": "Drake Faces Judicial Pushback In Appeal Over Kendrick Lamar’s ‘Not Like Us’ LEADERSHIP Newspapers",
       "categories": [
         "other"
       ],
@@ -1209,24 +1587,11 @@
       ]
     },
     {
-      "title": "Kendrick Lamar won a Pulitzer for 'DAMN.' and fans are shook",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92ZkNTU1pqN283ajMtRWVaYUY4NS10b1REQUZDU08wWFFBMWdoc3p0TEw1WmhZdlQ4aF8zczJ1UUxBT1pfa1E2SHdTanFOQmNESE9ydV93TW9tTmRtalpZQWtURjZmNndWQ2FXM0VKQlFlWXRidG5B?oc=5",
-      "source": "Mashable",
-      "published": "2026-12-25T23:00:00+00:00",
-      "summary": "Kendrick Lamar won a Pulitzer for 'DAMN.' and fans are shook Mashable",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Brian May",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ic09aQllDZEJkenkyd3NKYUNuS1d3RGFaX3dsUk5DekFZX2htQ2pwZVBKaURVTVZ3STNEeWs2NXRpYVBmRlFQNUpieVhNZjRWLWxYZjUzcmhxZEVQcERhek0yZW1VWEhjZXNRMmoxOGp5MXhmMWc?oc=5",
-      "source": "IMDb",
-      "published": "2026-12-25T22:06:15+00:00",
-      "summary": "Brian May IMDb",
+      "title": "Freddie Mercury Tried to Warn the Crowd Then THIS Happened 😳 (720P_HD)",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc2g3OTRRZkMtV19qTWlGMjQ3aTlKZG1IeTZGX0hSakI3QXVLbTVhTERaTGhDVV82UzVvTGx1M2NiUTR6QTZYT3JSQXZVd0lCQ09TWXJ0ZXpKLXIxZnNBSmY1RUp6U0lLN2lmNzFvYlgzbDdmUTVQdkFCV1FJWmFyNEk4WG9qaWw5bWZ2dTJIMVFXZmZ4akh2NmlYX09NdzFfazMwdVkyVWFRNmNLT0J3NUF5UUVGZ3VwdEx5OUpTOWE3eWY1VklEWQ?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-26T06:32:53+00:00",
+      "summary": "Freddie Mercury Tried to Warn the Crowd Then THIS Happened 😳 (720P_HD) NewsBreak: Local News & Alerts",
       "categories": [
         "other"
       ],
@@ -1271,19 +1636,6 @@
       ],
       "artists": [
         "Queen"
-      ]
-    },
-    {
-      "title": "Taylor Swift detail is hiding on Caitlin Clark’s next Nike shoe",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcmFERTRyT2k0clN6RTNmdmdWZHYtWjJiY0hlakFjN0o0Vm1OTThQRTBSaGJIRkxOa3Q4M3JraXJZbG5fVk42TGo5MmhGMzZObUZsY2lyYVBpYmV4TGRtSjRMOWRDZ1ZBOXVlS2JTYVdKMndFTjl2VnVDa1lQdGpBYWhBTEpCWkhWS013NG5RRmxWY2Qt?oc=5",
-      "source": "Lyndy's Sports Annuals",
-      "published": "2026-12-25T19:03:00+00:00",
-      "summary": "Taylor Swift detail is hiding on Caitlin Clark’s next Nike shoe Lyndy's Sports Annuals",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
       ]
     },
     {
@@ -1339,11 +1691,11 @@
       ]
     },
     {
-      "title": "Inside Freddie Mercury’s wardrobe: The stories behind 8 iconic costumes",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4bkNBMXNjVkdCd2E5Y2JRNUhxTmVieXgyYndocm5PMTY2N2s0WTZJREJFaGJiYmJ2TG01c3lYQnJ3M052ZnNieUJ0UWZXM2FrYjlGdWxfY3lOU0ozRnRz?oc=5",
-      "source": "Vogue Adria",
-      "published": "2026-12-25T13:21:04+00:00",
-      "summary": "Inside Freddie Mercury’s wardrobe: The stories behind 8 iconic costumes Vogue Adria",
+      "title": "Brian May Doubted Freddie Could Sing It Then He Took One Shot of Vodka and Made History(720P_HD)",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNLTdZNzQ0RGMwVElqVmEwVVkxc2VsU0NkV1pHaWFBUWhheS1MZGhCTnptZmtGWEFzcXlwcjM0bmtXR3U2WXFsYklUUEFVRDFSZlFYMWctbWxDQTdsQmJtTFJRbldNOGNMUk9STF9DTlNVbXNvZl9xazQ3WUNGTlhuVHBJYmI3aXVLZGxiemt0djZMc1lGTjhNTDNlY2E2WDN4S3NfVWFwS3dDNjE3QlJydHhJeDQ3WjdyZ2x4Yk1MQmZsc0FGeDI4cFVVN1hQTERUc2NZa2JQc3kyTk1oNDU2QmJqOFhrVjNyMmhzbEMwTWY1QQ?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published": "2026-12-25T10:33:44+00:00",
+      "summary": "Brian May Doubted Freddie Could Sing It Then He Took One Shot of Vodka and Made History(720P_HD) NewsBreak: Local News & Alerts",
       "categories": [
         "other"
       ],
@@ -1352,11 +1704,11 @@
       ]
     },
     {
-      "title": "Brian May Doubted Freddie Could Sing It Then He Took One Shot of Vodka and Made History(720P_HD)",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNLTdZNzQ0RGMwVElqVmEwVVkxc2VsU0NkV1pHaWFBUWhheS1MZGhCTnptZmtGWEFzcXlwcjM0bmtXR3U2WXFsYklUUEFVRDFSZlFYMWctbWxDQTdsQmJtTFJRbldNOGNMUk9STF9DTlNVbXNvZl9xazQ3WUNGTlhuVHBJYmI3aXVLZGxiemt0djZMc1lGTjhNTDNlY2E2WDN4S3NfVWFwS3dDNjE3QlJydHhJeDQ3WjdyZ2x4Yk1MQmZsc0FGeDI4cFVVN1hQTERUc2NZa2JQc3kyTk1oNDU2QmJqOFhrVjNyMmhzbEMwTWY1QQ?oc=5",
+      "title": "Brian May amazes everyone on the Bohemian Rhapsody set 🎸",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYTEwNzBHdjZUcnF1TDhzQmtFSTNyUUNlWnc2QWkzWlo2R0dBTmkyb0N4MHpzTEhMaTVfczAzWEJmaWpwZ05EY1ZyeHcwcWVCZkJPZDZZWEZyeVpVRFNGWE10cGhPaGUzUkNXaWQtLXdxWHF0LWl4eWtIR3RLTm42dlhPVnhyeVVmMUZ4MnNlLWFCYTQ5Vzd2SFQwbmhSR3JOYm1yR1V3cmp1aW9ZdEszNUFlb3VhN0k?oc=5",
       "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-25T10:33:44+00:00",
-      "summary": "Brian May Doubted Freddie Could Sing It Then He Took One Shot of Vodka and Made History(720P_HD) NewsBreak: Local News & Alerts",
+      "published": "2026-12-25T08:39:26+00:00",
+      "summary": "Brian May amazes everyone on the Bohemian Rhapsody set 🎸 NewsBreak: Local News & Alerts",
       "categories": [
         "other"
       ],
@@ -1404,6 +1756,19 @@
       ]
     },
     {
+      "title": "Breaking Benjamin Revisited Welcome To Rockville With 'Something Wicked' Lyric Video (2026 In Review)",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQkhrVkptNGZCUnpFQVdBaGR5MW9VWXByVUYybDA3V0drNWhrWHdyRnJnYWxNTENtdzlZY3dVZ2M4cE9kZEUwWmpYdmVhSUxiaFNQODdacFlkRUlxQjAwRkpLcXVTck5MV0p3czctcnhrUVJXRXhLdG8xT0NvMU9QRFBXUE9tM0ppcU15WTR3VWVLOTlGb1JfNG9BNmg2dmVLSUlJbFQ4Nl94cGJKakZFaWtlSWF5bW5Qam5DZHB2RklYRDJYU1BNOE5tVzNpWFZ1ZG5nNjVOLVJUUQ?oc=5",
+      "source": "antiMusic",
+      "published": "2026-12-25T03:40:06+00:00",
+      "summary": "Breaking Benjamin Revisited Welcome To Rockville With 'Something Wicked' Lyric Video (2026 In Review) antiMusic",
+      "categories": [
+        "other"
+      ],
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
       "title": "As it was by post Malone",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLWs1SGlMV1gwUW9pRS1sT09zV2dNak9yTE9sZ243dWI4Q3F0dE9OZFFDUVlkeWxqVnFrWERvMUd1dnBrdlgxREdBZXl4NlpUZ3gyX3Q1Yk9Bd3RQd08yY0NfWC03cVh6NnZ3SEFUWUZFM29kQUNCU19RY2RNVzdRYnNGNA?oc=5",
       "source": "NewsBreak: Local News & Alerts",
@@ -1427,19 +1792,6 @@
       ],
       "artists": [
         "Queen"
-      ]
-    },
-    {
-      "title": "Tim thinks he's Post Malone",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHp1cUhEWmdEZzdPZEY3cWY4N1lFYjBBX3IxSURfTzZJQXpscXgwVGIxbkNPRWc0ZHhUaVMteS1BZkl0ZUUyMlJENzhjRVJ4cjBuRDlPazhQU012ZS0wc0VxRWlTUkdaWXpnRlhkU1VKSHZMaW5td2VQR1hwR1NCazl3RmVCSVk5WVVhZHBWZVY2RmFBRE9aNjNn?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-24T17:34:11+00:00",
-      "summary": "Tim thinks he's Post Malone NewsBreak: Local News & Alerts",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
       ]
     },
     {
@@ -1599,19 +1951,6 @@
       ]
     },
     {
-      "title": "Taylor Swift gifts Arrowhead Stadium staff holiday tips after Chiefs loss",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMzNMNFBwSnBMem1yN1JFMlVraURIMHl1aWxTNl9VaDNHQXVlYWRDVTFtOERKT05rMmEwZUQwQzFrN0d2YUJuRGtEU3ZNdGRacHg2dFhpSHRfUlozZ3l2YjcyVVpGNmtZelRVeVVydUhDeGZYUGgzSHVjSDZvX0VrWlhQNDlZUS1ZZ1ZVNmtYdUJlRDBrQzRfVjJOSHdHWnpMLUE5OGNBUQ?oc=5",
-      "source": "The Independent",
-      "published": "2026-12-23T22:48:00+00:00",
-      "summary": "Taylor Swift gifts Arrowhead Stadium staff holiday tips after Chiefs loss The Independent",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
       "title": "Kendrick Lamar's pgLang Walks Away From 'South Park' Duo's Untitled Comedy",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGJLNHh0dnBsOElqMVNSUFc2TEJIVjk2V1EyNVRfM1g4V0JPOXhjZDF1bWIzZ3BseVBsNlhuVExDYm5vdUVfUlQ5V1BEYUxFeXpvZUI0Y1BadTRrbThBV25HeVJzZTBYTXlWUWMwdWJfT1AzRDJ4c1FvM3NIME10VVE0WjI0bklrX2xwTkxrTi1VQ0xGeHlRZG8ybE9nQmdpcGc?oc=5",
       "source": "Yahoo",
@@ -1664,37 +2003,11 @@
       ]
     },
     {
-      "title": "Taylor Swift doles out holiday cash to Chiefs stadium crew",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV3JwMkd2WW1FbjlNaU5zYjFFV2pmbE9LckFUWWo3ZDdhb2hCM3pob0RVWU9vZzUwcjNFV0JfcXlmX2JBY3IzS2FvNmk5NU1sN1VVTXhjNlQzRVpPcnowUzBWankwQ2k2OFNQWVM2dTlnTzBxOUJxamFFTmtWbkFQM0syTUNQY0FPT0JKMndlVTdGLV80dDBvWGNSVjR4LVJhYnc?oc=5",
-      "source": "New York Daily News",
-      "published": "2026-12-23T20:37:55+00:00",
-      "summary": "Taylor Swift doles out holiday cash to Chiefs stadium crew New York Daily News",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Surprised Arrowhead Stadium Employees with $100 Cash Gifts",
+      "title": "Taylor Swift Gifts $100 to Several Arrowhead Stadium Employees (Report)",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXJ5UURBcFZSM2JHaEpLUkZUdTk0R2h6NGZRZkR4emlkOXgza0ZkWkdKeUN3bFdsODNrOXJjOGU1dVBzMkdGSXl3aXk4U0d2OFZNdGdicC1EZlFTSGI4SmNNbmROWHhxV0VIMEREM2FaS1JtXzVYdTB3RlBLdmJoWWNUdmVhZDkxNjBTYjJGNEVOaWx4SUpKOWFvMWdQTkx6M0E?oc=5",
       "source": "Extra",
       "published": "2026-12-23T20:10:33+00:00",
-      "summary": "Taylor Swift Surprised Arrowhead Stadium Employees with $100 Cash Gifts Extra",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift gives money and gifts to Kansas City Chiefs’ stadium workers",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc2xOS3owNmgzX1NOeVN0SGF2TktQOFJpTFZXS2VvdV9SUEwzbWVTZmV3ckhWenRlYnRWSTEtNU9VRXItcXpPRnBaZkh4ZEtONkswWkdvNDBEekZiSzl5cUgxUi1TX1dRNVQyaW5zQW5LM25icmNjSVcyMjQ5aWNGdUxQb3FZVlIzRkRMby12WlbSAZYBQVVfeXFMTktlMnFQSHNRZ05jUUU0cUltdVEyeGhna3liblZ5aU9odS1ERG9NZHZlSjJrWms2OW94MGIxempja2oydjIxZGdEV2dfU0QzUmtLWWJtYV9WYW1SU3Nza0V2TEtzQlRoUVdhbkx5anI1YThzckkwNjRqV1d0bVU3eEVaRHJadENMOUFhY2hfQmZaVVVRWGRn?oc=5",
-      "source": "NewsNation",
-      "published": "2026-12-23T20:02:51+00:00",
-      "summary": "Taylor Swift gives money and gifts to Kansas City Chiefs’ stadium workers NewsNation",
+      "summary": "Taylor Swift Gifts $100 to Several Arrowhead Stadium Employees (Report) Extra",
       "categories": [
         "other"
       ],
@@ -1710,409 +2023,6 @@
       "summary": "Charlamagne Tha God Tells Drake to Forget Kendrick Lamar Feud: 'Let It Go' Yahoo",
       "categories": [
         "legal_drama"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Taylor Swift surprises Chiefs stadium workers with hundreds of dollars in Christmas tips",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNek1WQWFKa1RaMXYxTVdmWE5rdlRJaFIxZzNfaWxMQmkyekwzQzVaQ2FrdXBlN1VGaGNIVkJBZzZrSm5IUnBzTmNiVzBaMlpnS2dJVFNZeU95MjdmVkx4dVFmTUZpOHE2cmRIRHBiaXExMlZYd3FBTWV3UlBsdGdsRzQtdXg?oc=5",
-      "source": "Entertainment Weekly",
-      "published": "2026-12-23T18:24:06+00:00",
-      "summary": "Taylor Swift surprises Chiefs stadium workers with hundreds of dollars in Christmas tips Entertainment Weekly",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Caitlin Clark’s New Taylor Swift-themed Nikes Are Coming Out Soon — Here’s the Best Look Yet",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN1JhOFI0WU05bUgzb3BnY2NFbjg5SjJMeS1iSVNVYVItakZqUm92UURHRHNfN0x1RHRPeHpRLUZpUGFpRWRMRDdLaF8zVk9FOFpjb0VzSUcyU3BpUDRxaGVGa3p6Z1ViQ3VYSGJuYklkTW0xVXY5UDFKeHJ4M0RQVWRoSlVmdzNmZDR5N19DVnBiWkkxUXR4bGFXa0c3cFRKZmVsdXhPd0xleHlrLXY2WnFjdWhsRzJQYzNRX2p3?oc=5",
-      "source": "WWD",
-      "published": "2026-12-23T18:20:30+00:00",
-      "summary": "Caitlin Clark’s New Taylor Swift-themed Nikes Are Coming Out Soon — Here’s the Best Look Yet WWD",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift's Missing Engagement Ring Fuels Debate as Fans Go After Each Other for 'Vile' Claims",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVTQ1aUxFelBQR01YRVVfZzZJNnhrSTdIMGhmSUhRRmNGYXllM0c4WExkZ0V5VDBsbDNqQUQ3V0gza0c0ZGhlWk1kTHNxVHhMUlNaZi1zSDI3bHR4bHNwLUdzczRQZnJVYW51ZnNBNGlfWUN3WlcxMmpqTXlwYjNXYmJrQmFNcVBldy1EN1E3NGc5OFc2a2lqVA?oc=5",
-      "source": "StyleCaster",
-      "published": "2026-12-23T17:04:10+00:00",
-      "summary": "Taylor Swift's Missing Engagement Ring Fuels Debate as Fans Go After Each Other for 'Vile' Claims StyleCaster",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift Surprises Arrowhead Stadium Workers With Cash Gifts After Chiefs Loss",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVDl1OHpZUFkyMmJGeWZOSzdscW9WajZtYlh5d3Y2d1lHRFRJY05hX0VRZ2RTY204ZWF0VFJwbGpGYl9jV25RRDRidlZmbWU1UGJDcTBjMWJxQ2ZCdC1Ia0ZVd0E3UFFxY0ZxaUtvRENBVW1EX1VRT3Qta2h3dzJqLTVzTHRiQVJyOGVJMU1KbFpBY2ZWcnNr?oc=5",
-      "source": "E! News",
-      "published": "2026-12-23T16:05:00+00:00",
-      "summary": "Taylor Swift Surprises Arrowhead Stadium Workers With Cash Gifts After Chiefs Loss E! News",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Adam Lambert on What Queen Wanted From Him When Singing Freddie Mercury: 'They Didn't Want an Impersonator'",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSW5yYlZRME9GRlYwLVpxMlpuby1qLXE5SWN0LTZOV1hlNFBCUm1MSzZMLWlvLUFRMmhHYlQtSllERXptOGwxR3dPSzdMY3ZhMGU1aFo2NUhvQmVMTHdQX2pfcFlweFB4UllVMFR1TUNHT2FyQ1BhMS1NRmJuZzYtbHFYTUxhSlBsaGlCem5tU3dzN1FhTmJCQnhKRkNIcWhyVGFUaFNWYlBVOFAxN1pOUjhvYVFLTWVmOFhpV2xhWGNmdlVKb09EU0Y5dmNZVmdEU3kxNUtJdmswb2ctbjJlZEp0THFwcG4zbjZ0YTBpYWg?oc=5",
-      "source": "Ultimate Guitar",
-      "published": "2026-12-23T15:38:17+00:00",
-      "summary": "Adam Lambert on What Queen Wanted From Him When Singing Freddie Mercury: 'They Didn't Want an Impersonator' Ultimate Guitar",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Taylor Swift Surprises Chiefs' Arrowhead Stadium Workers With $100 Bills",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONUVmSmoyMGpUMC1PN2ltZElTLVhaczhUdTFldG1kUjhRaURsR0FBMW5ucEZLRXktSWNJd3hCTGFXUG1FdXNwN0dXNkxLVkgzOGZyUV9xVEV6VVhrSERKMXVKai04bWoya0lzZ0xiNG1aVDYzS1ZxWldzRkRvSkQ4aWI1STRZVFUxTGsw?oc=5",
-      "source": "TMZ",
-      "published": "2026-12-23T15:28:22+00:00",
-      "summary": "Taylor Swift Surprises Chiefs' Arrowhead Stadium Workers With $100 Bills TMZ",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Here’s How Much Taylor Swift Secretly Gifted Kansas City Chiefs Workers for Christmas",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdUlZZl9EN1hmOTd4Vi15SWpWX28tMVFfWlJuemNUWUFvWHZsX09GVFI0aWMzZzd2NFdHSHFtZHBNYks5OGJIUzdFTnRIQTVVWVZvdVZyRUZ4RDBDaGRTcnZMQUstWVlUQWx4XzJfcW5yVjdwYktJN2tVdzROLVpxSnZPUmhYTHJodWN2WFFHd1pCaGRwTzhUb0hR?oc=5",
-      "source": "InStyle",
-      "published": "2026-12-23T14:18:56+00:00",
-      "summary": "Here’s How Much Taylor Swift Secretly Gifted Kansas City Chiefs Workers for Christmas InStyle",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Freddie Mercury and Brian May fought over one of his most celebrated guitar solos",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa0Zmbm1weUZIUmxqX3V5blJrdVRDT28xRlpLZ1plSlJQc3QxaDNDeHhtR094d1hLaF9kM3dhV213NlB5SG9SS0xZdXJNbmw4aVZEODBtWlFVRDlFYWNVZFdoQTJkVmQ2VG0zRkwyUExGd1J2a00xbzd1MlRiVzNjSk53aEFMMFdzSlJUbThUN0ZsakU?oc=5",
-      "source": "Guitar Player",
-      "published": "2026-12-23T14:13:25+00:00",
-      "summary": "Freddie Mercury and Brian May fought over one of his most celebrated guitar solos Guitar Player",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Imani Imani records “slideee” in behind-the-scenes studio footage shared by pgLang fans. : Kendrick Lamar",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jbi1XQlVOWjR1SFZLZmw1OUVQSTJTU2JyT3VXRThCYUI2T2FBbkE0SlV3VjJhOHB5Rk9CczloNkNTQTZ0a3dNQkc0RktqYzRaTlR0djZMdmFlV2V4cjBZa0NxVmExNkFSX0prYWg0eFZHOURNZGI0VQ?oc=5",
-      "source": "Complex",
-      "published": "2026-12-23T14:10:02+00:00",
-      "summary": "Imani Imani records “slideee” in behind-the-scenes studio footage shared by pgLang fans. : Kendrick Lamar Complex",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Taylor Swift Fuels Pregnancy Rumors in Festive Red Coat at Chiefs Game",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObEpKYzQ5bkpsZl94cllXU0p5Q2NTSlFVTEFMYzRGbTRZeTBkdEFhUk5QT2xHTHZWVDlzNjlUbXlDNmhnZUM3aF9Wam5OUHAybVRYWmtIdlFNMWNHM3pGcTVaRWhDb2hGYTl3RHlSRnZ0R3pjMHI1bjVYNnh4QmQ1V0lYR29BbF81ek1ydklENzVaZkRLd2liU243N0kwMFV4SUFxdXJSbE0zOThFdU4tdUVn?oc=5",
-      "source": "Sports Illustrated",
-      "published": "2026-12-23T14:00:01+00:00",
-      "summary": "Taylor Swift Fuels Pregnancy Rumors in Festive Red Coat at Chiefs Game Sports Illustrated",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift gifts Arrowhead workers holiday surprise",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd2FCMENta3pjbHNZMDZGYkt4eGd2aXVSRDFmUzRob0otNk9JbDlWbDI4WjdVdE11MjhxQy0zS3IyUXJHRm4zdWdPOUFKZHBFVWVBcWRwUUJtSFNVZ3lPbXNLM0xYWURYbEtSMzQ1Z0d6bnJCMXNaaVBaeG56N3RpUXJJVWTSAYoBQVVfeXFMTXNzMmsySzlvSmdkS1dwMl9MdTExM29kRUM1YXFsOFMyOEQ4RWlCQVhmSW1ablFYWkNGNU1XYTlXSVhNdk5nb2dmcmdxcGFFcmJfeVhUN2lEMU5vVDVQSVFhdEFCRVplUGw0bXFmNmpRSFQ0VHdhX0piT1BCY3JvWUJ5LU43VnFQZExn?oc=5",
-      "source": "FOX4KC.com",
-      "published": "2026-12-23T13:11:17+00:00",
-      "summary": "Taylor Swift gifts Arrowhead workers holiday surprise FOX4KC.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Why brick, warm wood and gold work together in Taylor Swift’s Nashville kitchen",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3otYkhJYmFmRHNHbEYtSmZ1RFJPNjdLZkZ3dVkzczZtWUUxNmdIMzFsTTltSWtPZ3YxNnhtaEFJc25pQVZvMUNqUGxqcGViYmpMRlpxanZEdFd4d3U2cnZhV3ZmZGJNbnFHT3NldjByYi1tZ19vWk1fNHhkbmJ6UGpCNkRxSmxVQ01tOHhmc2xQMzRfNlFDb3FSM014U21SZ255TWJoTTROV0ExMG1r?oc=5",
-      "source": "Earth.com",
-      "published": "2026-12-23T13:00:00+00:00",
-      "summary": "Why brick, warm wood and gold work together in Taylor Swift’s Nashville kitchen Earth.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift surprises Arrowhead Stadium staff with generous holiday gifts after Chiefs loss",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSVFJeDlqa0RVdjJsMTl4SHkwNGVoV0UydUdTdzVUMVUtSG10VmhfUnRXaHh4TUhHMlBWSGhVZkFqeTlrT01mN0oySC1fNEpyWXdfakVkQVRPbnpWcDBlZXg0TXU3ZUxLcEh6M3JGaWYxTWNmQWd3cXYzbmJUN3hxMmtDZW9VRUJTQk04dUswS1dQWUxfVTlUa0dETlR3b21oMm5idnlKT1pucXNUb0dodnZFekNVSDF2VzRHU3ZSVzl6emtSTXBfSmNvYkcxSjdMLUFpdg?oc=5",
-      "source": "Page Six",
-      "published": "2026-12-23T12:20:00+00:00",
-      "summary": "Taylor Swift surprises Arrowhead Stadium staff with generous holiday gifts after Chiefs loss Page Six",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Four books to read if you love music: Freddie Mercury’s lyrics, Lata’s voice and life inside Hole",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYzdCemQ3M3RoejdlWjl3VGR5dTk2S0NFcldGUjN5ZG1kNHZqa193dk9Xa08zbFV5LTZJaHZJRmRxNlFuQkRKbmg4SldFTG8yT29BTWkyTFRNQkJJRWxpbVQ4TjFUcFQyOUxTc2YtczVVVmxiT2docmN4RllqZGkyWXMzQVdkS2h1VjBFMzNFUlU0Y2g4Y21rclNaRVVkWlpFRUNtajFmZDhGS2pz0gGzAUFVX3lxTE1lU1RtaFMtMHdUMzc1Q1VjYk4ySmdudzJ5elBZbF9xNExwQjNHUVhsVDBzMGVhTjBRcVFseWIxRldDb0owWjYwWHJnMEtwYjNvV2E2cXFNbzE0bTVybWt5eGszSjlic1JCeUxJVjJwNk9VS1JyUjJNZEJyRUVOVldaNnhYOEd3dmU3RkNZdlQ3ZjJLQmVpMHg2Tk1GS3VqOUI1WXRKeHZTUmRDZ3MxX0o5UTZr?oc=5",
-      "source": "The Indian Express",
-      "published": "2026-12-23T11:59:59+00:00",
-      "summary": "Four books to read if you love music: Freddie Mercury’s lyrics, Lata’s voice and life inside Hole The Indian Express",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Taylor Swift hands out cash to stadium workers",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBscjFzVHhlY05TQzlrSG5Ca1k1cDVJRlJQZEVUcVZUbU1JV0V2M1I5Z1JOMWY4cXlsUGJUZTB3R0hDRTU2SVU4OEFOa1Q0RFJUdzZPYU9FMGtGUUROTkd0ek1kNzdyX180SzUwSHoyS2xzM3JrTnpVb9IBfkFVX3lxTE5rRjlHcEJGdENlcUVhdjc3V2VJaTVHRER2Y29nT05hUWg1cUc3Sy1WdjlPc2IwTnF5Q25pTDB6eHVsbXpYektZRDlFUUhPajhEajRDOG9SeU56aS1FS2l5bGZkalB1UDRNQ2hKTlBIRlNCMjYtSVdLVm1CVUdwdw?oc=5",
-      "source": "FOX 8 News",
-      "published": "2026-12-23T11:14:15+00:00",
-      "summary": "Taylor Swift hands out cash to stadium workers FOX 8 News",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Ozzy Osbourne thought Post Malone was a ‘postman’ before unlikely collaboration",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMF9iY2NIdlZIWUprVkZNTkFYTFphTzlTeVl5di1xZkRZQnRnZ0xxeXZJSmNEVTA4NGp3MDJ3dFJKUnJVN3B4d1p0U1A1UFBDMVAyYzNfSUlXYzduNjFrS3NnSmVlRU1ZSFRsNGMyZDBEUlRESmVSWHVGNGdaR01CTUFqRQ?oc=5",
-      "source": "AOL.com",
-      "published": "2026-12-23T10:20:10+00:00",
-      "summary": "Ozzy Osbourne thought Post Malone was a ‘postman’ before unlikely collaboration AOL.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "The strange intimacy of celebrity estate sales, from Diane Keaton’s nail clippers to Freddie Mercury’s mustache comb",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMmNEbWdyNzh6RWZZMFBkbVVmRUQ4cnZIeG8ySmhoSTNuRkVJLXRHM25qQTRWMklEMTJrc2NFTHVCaDk0NFMyOThEanZ0RUZUYnpaZUdMT01OUU5uaDJRdUctYzhZMWZoMFJiUGdqNE9MR3dTX0JkUk43M0ZydlpUVVhMQQ?oc=5",
-      "source": "CNN",
-      "published": "2026-12-23T09:25:05+00:00",
-      "summary": "The strange intimacy of celebrity estate sales, from Diane Keaton’s nail clippers to Freddie Mercury’s mustache comb CNN",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "The great, the fine, the Post Malone. Indianapolis 2026 concert highs and lows",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNakQ0Z2ticlpXZkFMMHVWQkpRZzU2NU0wa1cyZi1vc2RHZm9uaUlEOFNVVDZ2Mm1HSlhhNk95R1BIb1ZRYlJrWXFXdWM0V3cwYzA1VzdmQmJRdXpyOU1PczREeUc5X3Z5TF9MY29rZGVGeWRTdXJjR0g0eDh4M2dNdE5xQWlxYS02NnQ4SHhrenV6a0RLdFFMTEZ6MmFiZWVxWGktUzNPdmJrZUQ4QTZfcEpOZERXUEpzMVhsOUFjRl9pVExGS2s0YWhzYjE?oc=5",
-      "source": "IndyStar",
-      "published": "2026-12-23T09:21:00+00:00",
-      "summary": "The great, the fine, the Post Malone. Indianapolis 2026 concert highs and lows IndyStar",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Watch: OZZY Performs with POST MALONE At The American Music Awards on ABC",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXYzMDRNRm51QzlGaXlWcEFlbmU1aEhOOE5hOTNJNHlWXzV6emltQjU5Sml4NkVoRloyX0RBdmRiajkwU2Ria2ttNUtkU1pEQ285S2tuVzdMVzI4TGxUWnZvNy1nc3R6T1VkTWppMS1RRWNYbENFbFZuMFIxWEJMTmQxQ2VveWxMdHVTM01ndW5MUDdWd0RnU0hYbnAwazFhd3hSWW5Ccw?oc=5",
-      "source": "Metal Injection",
-      "published": "2026-12-23T08:00:00+00:00",
-      "summary": "Watch: OZZY Performs with POST MALONE At The American Music Awards on ABC Metal Injection",
-      "categories": [
-        "awards_charts"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Kendrick Lamar",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvQTA1RUhrVXoyMFBob0RiWW9aU1ZFQkgwQUF6aEpCYkNkb2VrblpYOHhhSFpHdHJQN0ZGb3hOT3NSNHJIdlJydkRyUl9MUXVzRWhHUXRsZkFYTGlXZkdXWVQtdGM?oc=5",
-      "source": "Rolling Stone",
-      "published": "2026-12-23T06:47:02+00:00",
-      "summary": "Kendrick Lamar Rolling Stone",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Kendrick Lamar"
-      ]
-    },
-    {
-      "title": "Taylor Swift Reportedly Gave Cash Gifts to Chiefs Stadium Employees After Loss vs. Patriots",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZnRUSEdhN2ZHMVh2bnBNVDVXSFFxRy10Ukh3Z0xhTzRadlY3bUR3V05raC1OUndqT1hGaHkwM2wtMnVKb0dvREFJQ1pKZlRmY0VMcXRnZklfcHlOWE1TS1BuUW9nbHZxRThDX0xyVmJOajdKRmNodklDTlh3X1U3QlBiemNNY2JMZGJwUldRVWRpd09VQlJHT2p0MlctZ1AxcE5CVlc4VUpCN2dVaWhfSl90OHhiMkJNMTlaMWRXbnhoTkl4TGlVN1dCMGw?oc=5",
-      "source": "Bleacher Report",
-      "published": "2026-12-23T04:24:59+00:00",
-      "summary": "Taylor Swift Reportedly Gave Cash Gifts to Chiefs Stadium Employees After Loss vs. Patriots Bleacher Report",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift surprised stadium workers with a cash gift after Chiefs game",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSFJDTUJmMjlXd3k1cm40enZCd3AtS1JUVEFqNXVDdnhtRlgxdGk1WEpER0tFMnpOR0l6eV9YS2tMdTYyUHFZU2tPcGY3NGh1Z1c0LWd3OWNPdm92WkxObXZhREd1Z0dIek90RlNtNGZvRlExOEM0UmdMMmxUb09XLXdUR0xDWlU5TG1mdlhSa0NzUdIBkgFBVV95cUxQUFl3dWhVaDhHdFl2em5HTTJOWDdSWGx2NzRHX2FFMUpJdC1KX2FFOUl2UHhrSWFyelV0MXNuNG9DMWl4cnFZNG9OcmFjS084T0ZxemQyczBqNUY5WnpKdDJRUnhQYTJrNzMyOTV5S0RSVV9nT1JQd2NuejBKeWNQX3pWajZkXzAtLVlZN0o4aDVZdw?oc=5",
-      "source": "Kansas City Star",
-      "published": "2026-12-23T03:55:50+00:00",
-      "summary": "Taylor Swift surprised stadium workers with a cash gift after Chiefs game Kansas City Star",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift gets Arrowhead Stadium workers surprise cash gift after Chiefs’ ‘MNF’ contest",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVnp0VXY0ZjJPdWNpWjlRdTdkQTJmYndtT2RTeWZhQk5aWTB3Z241ZHZRVWQxT0NDUXF3aVZ2aUdqRTRaUnFhSzh0NWpvTkVtZUVTTUJNR1d2WlRRVEFha1J0VlRsa3NtdERjWjM3U3hIZ3dyb0NkakRKNk1ub0tGd2hJbGk3X0FqWV9aU3JtelJQVFhIMThpUXIwZ2VjYUVkWnJjNi1RbTNSTzZzN3ZKOE5qRC02dw?oc=5",
-      "source": "New York Post",
-      "published": "2026-12-23T03:30:00+00:00",
-      "summary": "Taylor Swift gets Arrowhead Stadium workers surprise cash gift after Chiefs’ ‘MNF’ contest New York Post",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "“Quite Alarming”: Queen Drummer Recalls What Freddie Mercury Sounded Like Before He Became One of Rock’s Greatest Singers",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdFFvV3lPUTJEcU1DbVB5Nk9tWG9NMzRsU25SN01ZWmFlYkRlWU1LclV6Y2w5QVhncnVfcXRHQUUtLVNWSlhtOGs2cEhtdVdWTHBFSVFrb3l2bG92VF9jMEo5TFpsaWdNa3Rlb1FaaGNTSTR5WTQ4VkZLdzZIdWx1cE94U18tcWJLZWs5d3VnOTl4aXc0UXpEcHBCUW91VktHUmNFRFdoZzY5TXh3TUVDNXozQWJsSmNncmthd2VSVHE0UnJCTURoTUFISGVWSlhqbFJwd2VBMnNoSGRGNjFES3ZpQ1B4d0ZiLWdiQnNhal9hVHpQeDhoYWFPcjAtVVRCazhrTy1XNUFHb05xbUV5QVU4dXA?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-23T02:38:36+00:00",
-      "summary": "“Quite Alarming”: Queen Drummer Recalls What Freddie Mercury Sounded Like Before He Became One of Rock’s Greatest Singers NewsBreak: Local News & Alerts",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Taylor Swift Surprises Arrowhead Stadium Crew Workers with Cash Gifts After Chiefs Game",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR3FPcnJEVlZJTjVNRVVHYzRkbnYtcWtxYzVmLWo4U3l5blNhaWE1QW4tSG9rcFVtNmJkYzM2TlQ2SEtORDBRZVNzQTZrbl9zbU1ETVIwMEhUWUFLV2hySlF0U0FNelZWVGtabDNpRld3SVhucmpFOTAybFZWaVVkcnpKWjM2VkVnWGxZVzMtWVlfcnEwR1Rv?oc=5",
-      "source": "People.com",
-      "published": "2026-12-23T01:23:55+00:00",
-      "summary": "Taylor Swift Surprises Arrowhead Stadium Crew Workers with Cash Gifts After Chiefs Game People.com",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Taylor Swift reacts to Travis Kelce's missed catch during Chiefs game – See the moment",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSlUtb0xsQVJ4cFNJRW8tTmpHRURpNjJ2bXk3R2xIUWsxNTVJQjhpSXRqTTlxbkRYd003eVR0QWpWRFdGTTBOY0NJRjhPem1uM19iZHh1eEMwYzNiMjVQSndINFI0M0RxZWljX3BnYlJlLWRxUGZxaFpUa25UdFNnbkZnVnF6ZTJJZk03Ym5KOGZIOVgxSkZEdUY1T0UtWVdpRW1NWWRFZjVBUWJPSTE5eTJJZk9WbWlTZWZjdkl2M3gtS01pRF9B?oc=5",
-      "source": "USA Today",
-      "published": "2026-12-23T00:45:00+00:00",
-      "summary": "Taylor Swift reacts to Travis Kelce's missed catch during Chiefs game – See the moment USA Today",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Post Malone – Maintain",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vMzdOYUI5ckl0emQzMjAyY2RlakUzOHk2V3VaMS1SbG13MG54TVFLOU9BQVZNNU9jQjFRUGZYdU1TUzBBa3I2VHhfSzVZY1ZULS1pVEZNNEdvamhwVmVHelQzdFlVczFE?oc=5",
-      "source": "TrendyHipHop",
-      "published": "2026-12-23T00:00:00+00:00",
-      "summary": "Post Malone – Maintain TrendyHipHop",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Taylor Swift’s choreographer awkwardly addresses pregnancy rumors: ‘I can’t really speak to it’",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYjgtNUhZbTdUcnFWbi1NUER4d3JjVlN5c1RVS2FFOTNRYnMwMkMzSzlrWlJGVW9uU0dFelg2RHdYUVN2RVlELVJSaDVCR0szOGF0SVlGYjB2UkhFa1pQTDBNckk3Mld4WVB3bDVjeDJqclNzd1dhZW9Kd0NMdTFnclRnWQ?oc=5",
-      "source": "Entertainment Weekly",
-      "published": "2026-12-22T23:52:40+00:00",
-      "summary": "Taylor Swift’s choreographer awkwardly addresses pregnancy rumors: ‘I can’t really speak to it’ Entertainment Weekly",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "‘The Gilded Age’ Star Kelley Curran Plays Taylor Swift to Prep for Carrie Coon Scenes",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQktJeVpoYWQ2TEc0VUktSy0zMEJwM1FCSlZEbnZZZmY5LTNKdEQwVkt1MC1maWtCZjIwTllwb1gzQTJETllGUkNORjNFbXE1aERiM1VsOHM0YnVsQUxrTF9JRVVCMU9pUVFOSUFfbVlXZWI4R0ZxSzQ5RDVURDdobzAzSnVEcWF2U3o0YUt2MlZ6R0U3OV94Ti1PZ29OU0J3ZzVZZHR2UUF5OGtjTnYzSUx0RQ?oc=5",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-22T22:52:37+00:00",
-      "summary": "‘The Gilded Age’ Star Kelley Curran Plays Taylor Swift to Prep for Carrie Coon Scenes The Hollywood Reporter",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "That clip of Post Malone quietly singing Tongue Tied by Grouplove stands out because it isn’t a performance. #ThePawfectMoment #OddlySatisfying",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQdk52OWJvSXRwV2d1dmU0M1FaY2ZMa19aMXVnT3kwaE1ab2ZRdnRVVWw1eUk4eVBZNzNYQjRJNGQtZGJMTzJSazlGR0FyMFRhRS14LTRFbEcxcGlYc1BXT2tPOE80ekRGVC03eFRqVGUwWEhSbG9FbG9rZ2l6Y0RIclZ6V19fMklzUENyYkVzYkNqbkdEM0x0Vm5MTklSdkdpaklYSkR3dUJzV0VIRkxCZWs4bndSakRrQTg4QW9XQ2JLaGYweDhvcEpNa1p0Z0R6SzR2Z0Z0Mk45NThlWmtyZGVmenJyMXRtSTJKbHFoWDJEYmU2NDI3RnVHZ0dhRk1NU0JJVGxVV3ExWFJQQlNTcHZidDZkWjFmMnFpVzRTSHM3ZUk?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-22T22:48:55+00:00",
-      "summary": "That clip of Post Malone quietly singing Tongue Tied by Grouplove stands out because it isn’t a performance. #ThePawfectMoment #OddlySatisfying NewsBreak: Local News & Alerts",
-      "categories": [
-        "other"
-      ],
-      "artists": [
-        "Post Malone"
-      ]
-    },
-    {
-      "title": "Kendrick Lamar and Dave Free Exit Film With ‘South Park’ Creators",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ1JEOFZaZFNacXM4Y3ZwckxISmExM2k4NzVkTklBdkhfNW0tcWZBNkk4LTlzVHcza2FGb3VXY2MxVlp6M2VYeVIzSHRMVDM5RzBSeURtbzBjT0FRWDVjU1BfcnVka19lS3NZenJRQkxOdTNqaGpEd0JhUFZldmpuY1VzaW9MTmVxVE9ZbTlTUEdXR0VZM21xYldURHNBQ0l5MFl4X1hoeWI5MjJXT0dHZG40Vm9EQlJET3UwcFItZUVmRTdtaTUw?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "published": "2026-12-22T22:02:53+00:00",
-      "summary": "Kendrick Lamar and Dave Free Exit Film With ‘South Park’ Creators NewsBreak: Local News & Alerts",
-      "categories": [
-        "other"
       ],
       "artists": [
         "Kendrick Lamar"
